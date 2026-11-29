@@ -1,5 +1,5 @@
 {
-"updatedAt": "2026-11-22T23:22Z",
+"updatedAt": "2026-11-29T23:24Z",
 "from": "2016",
 "fields": [
 "publication-number",
@@ -49,6 +49,77 @@
 ],
 "failed": {},
 "notices": [
+{
+"pn": "823635-2026",
+"date": "2026-11-26",
+"title": "Poland – Vehicle-fleet management services – Świadczenie usługi polegającej na uruchomieniu, zarządzaniu oraz kompleksowej eksploatacji systemu rowerów miejskich w Stalowej Woli",
+"type": "cn-standard",
+"buyer": "Sport i Rekreacja Stalowa Wola Sp. z o.o.",
+"city": "Stalowa Wola",
+"cc": "POL",
+"place": "PL824",
+"cpv": [
+"22460000",
+"34000000",
+"34431000",
+"35120000",
+"48151000",
+"48220000",
+"50111100"
+],
+"value": 3295355.89,
+"cur": "PLN",
+"award": 3295355.89,
+"awardCur": "PLN",
+"framework": "none",
+"nature": "services",
+"procedure": "open",
+"deadline": "2027-01-08",
+"desc": "1. Przedmiotem zamówienia jest świadczenie usługi polegającej na uruchomieniu, zarządzaniu oraz kompleksowej eksploatacji systemu rowerów miejskich w Stalowej Woli. 2. Przedmiot zamówienia obejmuje zamówienie podstawowe (gwarantowane) jak i zamówienie objęte prawem opcji tj.: 1) Funkcjonowanie 15 stacji rowerowych w uzgodnionej lokalizacji – zamówienie podstawowe (gwarantowane) oraz możliwość zwiększenia o 5 stacji rowerowych (zamówienie objęte prawem opcji). Zamawiający ma prawo do bezpłatnego przeniesienia dwóch stacji. 2) Zapewnienie 150 szt. rowerów: 125 rowerów standardowych, 10 rowerów dziecięcych, rower typu tandem 5 sztuk, 10 rowerów z fotelikiem dziecięcym – zamówienie podstawowe (gwarantowane) oraz możliwość opcji zwiększenia o 20 sztuk rowerów standardowych (zamówienie objęte prawem opcji). 3) Zapewnienie funkcjonowania w systemie 90% sprawnych rowerów. 4) Przygotowanie stacji rowerowej (dla 12 szt. rowerów) wraz z instalacją stojaków rowerowych i totemów informacyjnych w terminie umożliwiającym rozpoczęcie funkcjonowania systemu od 01.04.2027 r. 5) Wsparcie logistyczne oraz odpowiedzialność za system relokacji rowerów (tylko nocny). Zamawiający ma prawo do zgłoszenia dwóch dodatkowych bezpłatnych relokacji raz w roku. 6) Uruchomienie i funkcjonowanie 7 dni w tygodniu całodobowego BOK. 7) Zabezpieczenie rowerów w sezonie poza eksploatacyjnym. 8) Odpowiedzialność za domenę oraz aplikację, 9) Możliwość umieszczenia reklam na wszystkich rowerach, pozostawienie ramy w rowerach na umieszczenie herbu Miasta Stalowa Wola oraz logo Sport i Rekreacja Stalowa Wola Sp. z o.o. 3. Zamawiający zastrzega, iż wykonawcy winni w ramach oferty wycenić wszystkie elementy składowe zadania tj. zadanie podstawowe oraz część objętą prawem opcji. Nie wycenienie którejś z elementów składowych zadania (zamówienie podstawowe lub część objętą prawem opcji) i nie ujęciu jej w ofercie, będzie skutkować odrzuceniem oferty na podstawie art. 226 ust. 1 pkt 5 ustawy Pzp jako oferta niezgodna z warunkami zamówienia. 4. Szczegółowy zakres zamówienia określony został w załączniku nr 2 – Szczegółowy Opis Przedmiotu Zamówienia stanowiącego załącznik do SWZ. 5. Zamawiający nie wymaga przeprowadzenia przez Wykonawcy wizji lokalnej lub sprawdzenia przez niego dokumentów niezbędnych do realizacji zamówienia na miejscu u Zamawiającego. 6. Wykonawca stosownie do art. 95 ust. 1 ustawy Pzp zobowiązany będzie do: 1) Zatrudnienia przez Wykonawcę lub Podwykonawcę na podstawie umowy o pracę osób ",
+"url": "https://ted.europa.eu/en/notice/-/detail/823635-2026",
+"hits": [
+"rower miejski",
+"roweru miejskiego",
+"rowery miejskie"
+],
+"docs": "https://ezamowienia.gov.pl/mp-client/search/list/ocds-148610-eddfaf9a-f4a5-4324-94d3-216c4ca792c0",
+"crit": {
+"type-lot": [
+"price",
+"quality",
+"quality",
+"quality"
+],
+"name-lot": {
+"pol": [
+"Najniższa łączna cena ofertowa",
+"Termin usuwania awarii i usterek rowerów, stacji i sprzętu",
+"Moduł raportowania usterek i sprzętu",
+"Uniwersalny uchwyt na smartfon i sprzętu"
+]
+},
+"description-lot": {
+"pol": [
+"Najniższa łączna cena ofertowa",
+"Termin usuwania awarii i usterek rowerów, stacji i sprzętu",
+"Moduł raportowania usterek i sprzętu",
+"Uniwersalny uchwyt na smartfon i sprzętu"
+]
+},
+"number-lot": [
+"60",
+"20",
+"10",
+"10"
+],
+"number-weight-lot": [
+"per-exa",
+"per-exa",
+"per-exa",
+"per-exa"
+]
+}
+},
 {
 "pn": "804026-2026",
 "date": "2026-11-19",
@@ -75682,109 +75753,6 @@
 "url": "https://ted.europa.eu/en/notice/-/detail/420662-2016",
 "hits": [
 "közbringa"
-]
-},
-{
-"pn": "417044-2016",
-"date": "2016-11-26",
-"title": "France-Saint-Étienne: Occupational clothing, special workwear and accessories",
-"type": "cn-standard",
-"buyer": "Saint-Étienne Métropole",
-"city": "Saint-Étienne",
-"cc": "FRA",
-"place": "FRK25",
-"cpv": [
-"18100000",
-"44511000"
-],
-"nature": "supplies",
-"procedure": "open",
-"url": "https://ted.europa.eu/en/notice/-/detail/417044-2016",
-"hits": [
-"vélo en libre-service",
-"vélos en libre-service"
-]
-},
-{
-"pn": "413786-2016",
-"date": "2016-11-24",
-"title": "Poland-Radom: Fleet management, repair and maintenance services",
-"type": "corr",
-"buyer": "Miejski Ośrodek Sportu i Rekreacji w Radomiu Sp.z.oo.",
-"city": "Radom",
-"cc": "POL",
-"place": "PL921",
-"cpv": [
-"22460000",
-"34000000",
-"34431000",
-"35120000",
-"48151000",
-"48220000",
-"50111000"
-],
-"nature": "services",
-"procedure": "open",
-"url": "https://ted.europa.eu/en/notice/-/detail/413786-2016",
-"hits": [
-"rower miejski",
-"roweru miejskiego",
-"rowery miejskie"
-]
-},
-{
-"pn": "412913-2016",
-"date": "2016-11-23",
-"title": "Norway-Oslo: Construction work",
-"type": "can-standard",
-"buyer": "Kultur- og idrettsbygg Oslo KF [The Municipal Undertaking for Culture and Sports Facilities Oslo]",
-"city": "Oslo",
-"cc": "NOR",
-"place": "NO081",
-"cpv": [
-"31500000",
-"31600000",
-"37411200",
-"42500000",
-"43310000",
-"43320000",
-"44100000",
-"45000000"
-],
-"award": 453404737.0,
-"awardCur": "NOK",
-"nature": "works",
-"procedure": "open",
-"url": "https://ted.europa.eu/en/notice/-/detail/412913-2016",
-"hits": [
-"public bicycle"
-]
-},
-{
-"pn": "410307-2016",
-"date": "2016-11-22",
-"title": "Poland-Radom: Fleet management, repair and maintenance services",
-"type": "corr",
-"buyer": "Miejski Ośrodek Sportu i Rekreacji w Radomiu Sp. z. o.o.",
-"city": "Radom",
-"cc": "POL",
-"place": "PL921",
-"cpv": [
-"22460000",
-"34000000",
-"34431000",
-"35120000",
-"48151000",
-"48220000",
-"50111000"
-],
-"nature": "services",
-"procedure": "open",
-"url": "https://ted.europa.eu/en/notice/-/detail/410307-2016",
-"hits": [
-"rower miejski",
-"roweru miejskiego",
-"rowery miejskie"
 ]
 }
 ]
