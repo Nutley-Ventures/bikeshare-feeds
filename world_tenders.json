@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-11-28T07:55Z",
- "since": "2026-11-07",
+ "updatedAt": "2026-11-29T07:55Z",
+ "since": "2026-11-08",
  "sources": {
   "uk-fts": {
    "ok": true,
-   "found": 2,
-   "at": "2026-11-28T07:55Z",
-   "secs": 25
+   "found": 0,
+   "at": "2026-11-29T07:55Z",
+   "secs": 21
   },
   "uk-cf": {
    "ok": true,
@@ -21,10 +21,12 @@
    "secs": 8
   },
   "br-pncp": {
-   "ok": false,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "at": "2026-11-28T07:55Z",
-   "found": 0
+   "ok": true,
+   "partial": true,
+   "note": "Slow portal: read part of it this run and carries on next run",
+   "at": "2026-11-29T07:55Z",
+   "found": 0,
+   "secs": 421
   },
   "co-secop": {
    "ok": true,
@@ -48,20 +50,34 @@
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-11-28T07:55Z",
-   "found": 4,
-   "secs": 468
+   "at": "2026-11-29T07:55Z",
+   "found": 5,
+   "secs": 443
   }
  },
  "state": {
   "br-pncp": {
-   "next_page": 666
+   "next_page": 17
   },
   "es-place": {
    "done_to": "2026-11-22"
   }
  },
  "notices": [
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20845887",
+   "date": "2026-11-28",
+   "title": "Suministro de dos motocicletas MAXI SCOOTER para el servicio de la Policía Local y Agentes de Movilidad del Excmo. Ayuntamiento de Cuenca.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cB2O9kaR7v5t5r0ngvMetA%3D%3D",
+   "cc": "ESP",
+   "value": 2479339.0,
+   "cur": "EUR",
+   "buyer": "Junta de Gobierno del Ayuntamiento de Cuenca",
+   "type": "tender",
+   "text": "Id licitación: 87/2026; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Cuenca; Importe: 24793.39 EUR; Estado: EV",
+   "seen": "2026-11-29T07:55Z"
+  },
   {
    "src": "es-place",
    "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20068020",
