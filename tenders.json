@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-27T13:41Z",
- "since": "20261106",
+ "updatedAt": "2026-11-30T04:31Z",
+ "since": "20261109",
  "backfilled": true,
  "queries": 116,
  "failed": {},
@@ -18,6 +18,90 @@
   "place-of-performance"
  ],
  "notices": [
+  {
+   "pn": "829952-2026",
+   "date": "2026-11-30",
+   "title": "Germany – Financial leasing services – Dienstrad-Leasing bei der Stadtverwaltung Troisdorf",
+   "type": "cn-standard",
+   "buyer": "Stadt Troisdorf",
+   "cc": "DEU",
+   "place": "DEA2C",
+   "cpv": [
+    "34422000",
+    "34430000",
+    "66114000"
+   ],
+   "deadline": "2026-12-09",
+   "url": "https://ted.europa.eu/en/notice/-/detail/829952-2026",
+   "hits": [
+    "Dienstrad-Leasing",
+    "Fahrradleasing",
+    "cpv",
+    "cpv-motor"
+   ],
+   "seen": "2026-11-30T04:31Z"
+  },
+  {
+   "pn": "830532-2026",
+   "date": "2026-11-30",
+   "title": "Germany – Financial leasing services – Rahmenvereinbarung Dienstradleasing",
+   "type": "cn-standard",
+   "buyer": "Medizinischer Dienst Sachsen-Anhalt KdöR",
+   "cc": "DEU",
+   "place": "DEE03",
+   "cpv": [
+    "34422000",
+    "34430000",
+    "66114000"
+   ],
+   "deadline": "2026-12-31",
+   "url": "https://ted.europa.eu/en/notice/-/detail/830532-2026",
+   "hits": [
+    "Dienstradleasing",
+    "cpv",
+    "cpv-motor"
+   ],
+   "seen": "2026-11-30T04:31Z"
+  },
+  {
+   "pn": "830404-2026",
+   "date": "2026-11-30",
+   "title": "Romania – Motor scooters – Achiziția a 160 mopede electrice cu 3 roți, prin contract de furnizare (RCA 1 an,taxe de înmatriculare și 4 revizii cu consumabile incluse), livrare într-o singură tranșă.",
+   "type": "cn-standard",
+   "buyer": "C.N.POSTA ROMANA S.A.",
+   "cc": "ROU",
+   "place": "RO321",
+   "cpv": [
+    "34421000",
+    "50115000",
+    "66516100"
+   ],
+   "value": 8171840.0,
+   "cur": "RON",
+   "deadline": "2026-12-28",
+   "url": "https://ted.europa.eu/en/notice/-/detail/830404-2026",
+   "hits": [
+    "cpv-motor"
+   ],
+   "seen": "2026-11-30T04:31Z"
+  },
+  {
+   "pn": "828701-2026",
+   "date": "2026-11-30",
+   "title": "Germany – Miscellaneous business and business-related services – Main-Kinzig Kreis und Kommunales Center für Arbeit AöR - Vergabe einer Rahmenvereinbarung zum Dienstfahrrad-Leasing",
+   "type": "cn-standard",
+   "buyer": "Kreisausschuss des Main-Kinzig Kreises",
+   "cc": "DEU",
+   "place": "DE719",
+   "cpv": [
+    "79900000"
+   ],
+   "url": "https://ted.europa.eu/en/notice/-/detail/828701-2026",
+   "hits": [
+    "Fahrradleasing"
+   ],
+   "seen": "2026-11-30T04:31Z"
+  },
   {
    "pn": "824745-2026",
    "date": "2026-11-27",
@@ -8310,117 +8394,6 @@
    "url": "https://ted.europa.eu/en/notice/-/detail/535702-2026",
    "hits": [
     "shared mobility"
-   ],
-   "seen": "2026-11-19T07:45Z"
-  },
-  {
-   "pn": "531534-2026",
-   "date": "2026-07-31",
-   "title": "Germany – Financial leasing services – Rahmenvereinbarung zum Fahrradleasing für die Beschäftigten des Landkreises Fulda",
-   "type": "cn-standard",
-   "buyer": "Kreisausschuss des Landkreises Fulda - Zentrale Vergabestelle",
-   "cc": "DEU",
-   "place": "DE732",
-   "cpv": [
-    "34422000",
-    "34431000",
-    "66114000"
-   ],
-   "deadline": "2026-09-01",
-   "url": "https://ted.europa.eu/en/notice/-/detail/531534-2026",
-   "hits": [
-    "Fahrradleasing",
-    "cpv",
-    "cpv-motor"
-   ],
-   "seen": "2026-11-19T07:45Z"
-  },
-  {
-   "pn": "532222-2026",
-   "date": "2026-07-31",
-   "title": "Germany – Software-related services – Vergabe von Dienstleistungen zur Einrichtung und zum Betrieb einer Monitoring- und Koordinationsplattform für Bike- und weitere Sharing-Angebote sowie einer anbieterunabhängigen Bürger-Meldeplattform",
-   "type": "cn-standard",
-   "buyer": "Münchner Verkehrs- und Tarifverbund GmbH",
-   "cc": "DEU",
-   "place": "DE212",
-   "cpv": [
-    "72253200",
-    "72260000",
-    "72263000",
-    "72267100"
-   ],
-   "deadline": "2026-09-02",
-   "url": "https://ted.europa.eu/en/notice/-/detail/532222-2026",
-   "hits": [
-    "shared mobility"
-   ],
-   "seen": "2026-11-19T07:45Z"
-  },
-  {
-   "pn": "527613-2026",
-   "date": "2026-07-30",
-   "title": "Spain – Repair, maintenance and associated services of vehicles and related equipment – Implantación puesta en servicio, gestión y operación para el servicio de préstamos de bicicletas de pedaleo asistido medioambientalmente sostenible en la ciudad de Málaga.",
-   "type": "cn-standard",
-   "buyer": "Junta de Gobierno del Ayuntamiento de Málaga",
-   "cc": "ESP",
-   "place": "ES617",
-   "cpv": [
-    "34422000",
-    "34432000",
-    "50100000",
-    "50111100"
-   ],
-   "value": 33234163.54,
-   "cur": "EUR",
-   "deadline": "2026-08-31",
-   "url": "https://ted.europa.eu/en/notice/-/detail/527613-2026",
-   "hits": [
-    "cpv",
-    "cpv-motor"
-   ],
-   "seen": "2026-11-19T07:45Z"
-  },
-  {
-   "pn": "528587-2026",
-   "date": "2026-07-30",
-   "title": "Romania – Road construction works – Executie lucrări - rest de executat pentru obiectivul „Modernizarea si pietonizarea zonei centrale Fagaras” Cod SMIS 335546",
-   "type": "cn-standard",
-   "buyer": "PRIMARIA MUNICIPIULUI FAGARAS",
-   "cc": "ROU",
-   "place": "RO122",
-   "cpv": [
-    "45100000",
-    "45112700",
-    "45233120"
-   ],
-   "value": 500370.96,
-   "cur": "RON",
-   "deadline": "2026-09-07",
-   "url": "https://ted.europa.eu/en/notice/-/detail/528587-2026",
-   "hits": [
-    "bike sharing",
-    "bike-sharing"
-   ],
-   "seen": "2026-11-19T07:45Z"
-  },
-  {
-   "pn": "529164-2026",
-   "date": "2026-07-30",
-   "title": "France – Social work services – PRESTATIONS DE FORMATION PROFESSIONNELLE AU BÉNÉFICE DES ALLOCATAIRES DU RSA EN GUADELOUPE – PROGRAMME DÉPARTEMENTAL 2025 - 21 Lots",
-   "type": "cn-social",
-   "buyer": "Conseil Départemental de la Guadeloupe",
-   "cc": "FRA",
-   "place": "FRY10",
-   "cpv": [
-    "80000000",
-    "80530000",
-    "85310000",
-    "85320000"
-   ],
-   "deadline": "2026-08-04",
-   "url": "https://ted.europa.eu/en/notice/-/detail/529164-2026",
-   "hits": [
-    "vélos à assistance électrique"
    ],
    "seen": "2026-11-19T07:45Z"
   }

@@ -1,69 +1,139 @@
 {
- "updatedAt": "2026-11-29T07:55Z",
- "since": "2026-11-08",
+ "updatedAt": "2026-11-30T04:34Z",
+ "since": "2026-11-09",
  "sources": {
   "uk-fts": {
    "ok": true,
    "found": 0,
-   "at": "2026-11-29T07:55Z",
-   "secs": 21
+   "at": "2026-11-30T04:34Z",
+   "secs": 8
   },
   "uk-cf": {
    "ok": true,
    "found": 1,
-   "at": "2026-11-27T13:45Z",
+   "at": "2026-11-30T04:34Z",
    "secs": 28
   },
   "ca-seao": {
    "ok": true,
    "found": 2,
-   "at": "2026-11-27T13:45Z",
-   "secs": 8
+   "at": "2026-11-30T04:34Z",
+   "secs": 6
   },
   "br-pncp": {
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-11-29T07:55Z",
-   "found": 0,
-   "secs": 421
+   "at": "2026-11-30T04:34Z",
+   "found": 2,
+   "secs": 423
   },
   "co-secop": {
    "ok": true,
    "found": 2,
-   "at": "2026-11-27T13:45Z",
-   "secs": 10
+   "at": "2026-11-30T04:34Z",
+   "secs": 12
   },
   "fr-boamp": {
    "ok": true,
-   "found": 10,
-   "at": "2026-11-27T13:45Z",
-   "secs": 13
+   "found": 8,
+   "at": "2026-11-30T04:34Z",
+   "secs": 12
   },
   "de-doe": {
    "ok": true,
-   "found": 17,
-   "at": "2026-11-27T13:45Z",
-   "secs": 20
+   "found": 29,
+   "at": "2026-11-30T04:34Z",
+   "secs": 16
   },
   "es-place": {
    "ok": true,
-   "partial": true,
-   "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-11-29T07:55Z",
-   "found": 5,
-   "secs": 443
+   "found": 8,
+   "at": "2026-11-30T04:34Z",
+   "secs": 205
   }
  },
  "state": {
   "br-pncp": {
-   "next_page": 17
+   "next_page": 107
   },
   "es-place": {
-   "done_to": "2026-11-22"
+   "done_to": "2026-11-29"
   }
  },
  "notices": [
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-9f6fec61-b398-4c77-aaed-5d67c3347f12",
+   "date": "2026-11-29",
+   "title": "Fahrrad-Leasing",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=e53e2239-d579-4a94-acd7-f12f2726528f",
+   "buyer": "F&W Fördern & Wohnen AöR",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "F&W beabsichtigt den Abschluss einer Rahmenvereinbarung über das Leasing von verschiedenen Fahrrädern für ihre Mitarbeitenden.",
+   "seen": "2026-11-17T11:37Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-26095968",
+   "date": "2026-11-29",
+   "title": "Wartung Lastenradverleihflotte für 36 Monate",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26095968",
+   "buyer": "Zentrale Vergabestelle Aachen",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Wartung Lastenradverleihflotte für 36 Monate",
+   "seen": "2026-11-30T04:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-9a31478f-2487-4520-a591-674145db41e8",
+   "date": "2026-11-29",
+   "title": "Rahmenvereinbarung Dienstradleasing",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=aa632eab-779d-46f1-b8c9-61148a8759b1",
+   "buyer": "Medizinischer Dienst Sachsen-Anhalt KdöR",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Der Medizinische Dienst Sachsen-Anhalt ist ein unabhängiger Gutachterdienst. Im gesetzlichen Auftrag unterstützt und berät er die gesetzlichen Kranken- und Pflegekassen in sozialmedizinischen und pflegerischen Fragen. Der Medizinische Dienst Sachsen-Anhalt ist eine Körperschaft des öffentlichen Rec",
+   "seen": "2026-11-30T04:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-b55babbc-fc90-4d4d-854c-0c094fd19c65",
+   "date": "2026-11-29",
+   "title": "Dienstrad-Leasing bei der Stadtverwaltung Troisdorf",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26687e31-4910-4f10-87a7-ed54954dbfc7",
+   "buyer": "Stadt Troisdorf",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Die Stadt Troisdorf bietet bereits ein Dienstrad-Leasingmodell an und möchte dieses fortführen. Sie beabsichtigt, ihren Beschäftigten (sowohl Tarifangestellten als auch Beamten) ein zeitgemäßes Dienstrad-Leasing anzubieten. Während bestehende Strukturen verstetigt werden sollen, dient die Maßnahme p",
+   "seen": "2026-11-30T04:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-1b527eac-e17e-4202-ab04-a187e0e2355b",
+   "date": "2026-11-29",
+   "title": "WIE 872 - Garten- und Landschaftsbau, Außenanlagen",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=6f0b87e8-0294-4652-b8fe-fc9b94d31c17",
+   "buyer": "degewo Nord Wohnungsgesellschaft mbH",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "- ca. 370 m² Dränage- u. Wasserspeicherelemente DN 25- DN 60 inkl. Trenn-, Schutzlagen, Vliese - ca. 300 m³ Auffüllungen gefährlich, lösen, lagern, transportieren - ca. 50 m³ Boden, nicht gefährlich lösen, lagern, entsorgen - ca. 300 m³ Boden liefern - ca. 400 m³ Natursteinschottertragschicht 0/32 -",
+   "seen": "2026-11-30T04:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-8b7ed2b3-9d57-442c-9c70-77dd6ff1c455",
+   "date": "2026-11-29",
+   "title": "Freianlagen BA1 inkl. vorgezogene Maßnahmen BA2",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=a6488435-83c5-4de4-83d6-7a015fd2f002",
+   "buyer": "Landratsamt Landshut Kreiseigener Hochbau",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Baustelleneinrichtung, Vorarbeiten und Erdarbeiten - ca. 300 m Schutzzaun. - Baumschutzmaßnahmen einschließlich Wurzelvorhang, Kronenpflege und gegebenenfalls temporärer Baumsicherung. - Rodung von ca. 550 m² Hecken- und Strauchflächen; Rückbau von ca. 220 m² Asphaltflächen, 150 m Maschendrahtzaun s",
+   "seen": "2026-11-30T04:34Z"
+  },
   {
    "src": "es-place",
    "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20845887",
@@ -77,6 +147,42 @@
    "type": "tender",
    "text": "Id licitación: 87/2026; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Cuenca; Importe: 24793.39 EUR; Estado: EV",
    "seen": "2026-11-29T07:55Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-26092382",
+   "date": "2026-11-28",
+   "title": "Hagedornplatz Bolzplatz",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26092382",
+   "buyer": "Landeshauptstadt Dresden",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "a) Öffentlicher Auftraggeber (Vergabestelle) Name und Anschrift: Landeshauptstadt Dresden, GB Umwelt und Klima, Recht und Ordnung, Amt f. Stadtgrün u. Abfallwirtschaft Postfach 120020 01001 Dresden Telefon: +49 351 488-7092 Fax: E-Mail: zvb-vob@dresden.de Internet: https://www.dresden.de b) Verga",
+   "seen": "2026-11-30T04:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-551540ea-9681-44fd-8c40-136814557f85",
+   "date": "2026-11-28",
+   "title": "Main-Kinzig Kreis und Kommunales Center für Arbeit AöR - Vergabe einer Rahmenvereinbarung zum Dienstfahrrad-Leasing",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=22c9087f-01ef-42b7-a475-86dcfce28993",
+   "buyer": "Kreisausschuss des Main-Kinzig Kreises",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Main-Kinzig Kreis und Kommunales Center für Arbeit AöR - Vergabe einer Rahmenvereinbarung zum Dienstfahrrad-Leasing",
+   "seen": "2026-11-30T04:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-1d72ca9a-8e3c-40cc-990f-6acb65c929ba",
+   "date": "2026-11-28",
+   "title": "Umbau Vst Leuna Werke Süd",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=add74759-69b1-49bf-a728-b069ffd04ae9",
+   "buyer": "DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11)",
+   "cc": "DEU",
+   "type": "award",
+   "text": "Hauptmassen: alle Mengen ca. Angaben  Bahnsteigkante BSK 51 und Fertigteilfundamente 350 m  Flächenbefestigungen mit Betonwerksteinplatten, BLS, Betonsteinpflaster 1.100 m2  Bahnsteigbeschilderung statisch, unbeleuchtet  Herstellung Geländer als Absperrungen 10 m  Wetterschutzhaus Vanda Kate",
+   "seen": "2026-11-30T04:34Z"
   },
   {
    "src": "es-place",
@@ -105,6 +211,116 @@
    "type": "tender",
    "text": "Id licitación: 30970/2025; Órgano de Contratación: Alcaldía del Ayuntamiento de Castro-Urdiales; Importe: 386784.26 EUR; Estado: PUB",
    "seen": "2026-11-28T07:55Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-7e16efa6-6bb3-4718-8556-d6235a4bd59f",
+   "date": "2026-11-27",
+   "title": "Dienstrad-Leasing für Mitarbeitende der DAK-Gesundheit",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=c397c156-585c-40b0-8048-e3c5489d4247",
+   "buyer": "DAK-Gesundheit",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Im Rahmen einer Dienstradüberlassung stellt die DAK-G ihren bestellberechtigten Mitarbeitenden auf Wunsch ein Fahrrad ohne oder mit Motorunterstützung bis 25 km/h - sog. Pedelecs - oder ein Spezialrad (wie Dreirad, Tandem, Rollstuhlfahrrad und E-Bike für Mitarbeitende mit Beeinträchtigungen (im Fo",
+   "seen": "2026-11-17T11:37Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-173f13e5-b03e-4387-848f-d71fe9e7feb0",
+   "date": "2026-11-27",
+   "title": "RV Fahrradleasing für die Landeshauptstadt Dresden",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=b51f3205-5291-4d99-aeed-af015bbd6fd8",
+   "buyer": "Landeshauptstadt Dresden, GB Wirtschaft, Digitales, Personal und Sicherheit, Haupt- und Personalamt",
+   "cc": "DEU",
+   "type": "award",
+   "text": "Rahmenvereinbarung für die Bereitstellung von fabrikneuen Fahrrädern im Wege des Leasings (Teilamortisierungsleasing) zur dienstlichen und privaten Nutzung einschließlich Versicherungs-, Schulungs- und Serviceleistungen (insbesondere Abwicklung der Bestell-, Rückgabe- und Schadenabwicklungsprozesse,",
+   "seen": "2026-11-17T11:37Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-96c63c62-900c-4851-b277-2a86e828c34e",
+   "date": "2026-11-27",
+   "title": "Cafeterianeubau Schule an der Niers - TGA-Planung (HLS)",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=5e3b83e6-5b80-4da4-85b1-55f0acaa10dd",
+   "buyer": "Kreis Viersen - Abteilung 11/1",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Planungsleistung für den Neubau einer Cafeteria mit Verteiler-bzw. Frischeküche mit Ausgabetheke, Speisesaal für ca. 80 - 100 Kinder, Kühl-, Trocken- und Abfalllager, Putzmittelraum, Personalraum mit WC, eigenem Hausanschluss-/Haustechnikraum, einem zusätzlichen Lager für Spielgeräte und Fahrräder a",
+   "seen": "2026-11-30T04:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-168aa557-076b-49eb-a075-92589aa18080",
+   "date": "2026-11-27",
+   "title": "Cafeterianeubau Schule an der Niers - TGA-Planung (ELT)",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=c67c4aeb-2eb2-477f-9264-fc398f94c41c",
+   "buyer": "Kreis Viersen - Abteilung 11/1",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Planungsleistung für den Neubau einer Cafeteria mit Verteiler-bzw. Frischeküche mit Ausgabetheke, Speisesaal für ca. 80 - 100 Kinder, Kühl-, Trocken- und Abfalllager, Putzmittelraum, Personalraum mit WC, eigenem Hausanschluss-/Haustechnikraum, einem zusätzlichen Lager für Spielgeräte und Fahrräder a",
+   "seen": "2026-11-30T04:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-faf45661-5fa5-4e99-be5e-339a08c21e83",
+   "date": "2026-11-27",
+   "title": "VE 3130 Schlosserarbeiten inkl. Fahrradständer",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=8794c361-8d67-4c42-aa5a-42891aab1dae",
+   "buyer": "HafenCity Hamburg GmbH",
+   "cc": "DEU",
+   "value": 225689.0,
+   "cur": "EUR",
+   "type": "tender",
+   "text": "Die HafenCity Hamburg GmbH plant die Realisierung eines Bürogebäudes in Holzskelettbauweise am Standort \"Am Dalmannkai\" als Null Emissionsbürogebäude mit einer Bruttogrundfläche von insgesamt ca. 8.600 m². Das Null-Emissionsbürogebäude soll in der Gesamtbilanz aus Errichtung, Betrieb und Rückbau, CO",
+   "seen": "2026-11-30T04:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-ff3e1de6-202b-4ea1-9097-713aa5913d56",
+   "date": "2026-11-27",
+   "title": "Leasing von Dienstfahrrädern",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=21beefcd-e322-4850-8f1b-977d61ca009f",
+   "buyer": "Landkreis Schweinfurt",
+   "cc": "DEU",
+   "type": "award",
+   "text": "Gegenstand der Vergabe ist der Abschluss einer Rahmenvereinbarung über das Leasing von Dienstfahrrädern für die Beschäftigten sowie kommunalen Beamtinnen und Beamten des Landkreises Schweinfurt, des Tourismus-Zweckverbandes Schweinfurt 360° und des Zweckverbandes Musikschule Schweinfurt",
+   "seen": "2026-11-30T04:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-8dbce0ce-227f-465c-9787-9d6a3dcefb21",
+   "date": "2026-11-27",
+   "title": "Bike-Leasing",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=a21bf316-464f-409d-91c5-971625897747",
+   "buyer": "Kreis Rendsburg - Eckernförde",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Gegenstand der Ausschreibung ist der Abschluss einer Rahmenvereinbarung mit einem Auftragnehmer (AN) über das Leasing von Fahrrädern, den damit einhergehenden Dienstleistungen sowie im Rahmen eines Zusatzangebots Inspektion / Wartung und Vollkaskoversicherung inkl. 24h-Mobilitätsgarantie der Fahr",
+   "seen": "2026-11-30T04:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-26087720",
+   "date": "2026-11-27",
+   "title": "Los 19 Freianlagen Hort Irxleben Gemeinde Hohe Börde",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26087720",
+   "buyer": "Gemeinde Hohe Börde",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "a) Öffentlicher Auftraggeber (Vergabestelle) Name und Anschrift: Gemeinde Hohe Börde Bördestraße 8 39167 Hohe Börde OT Irxleben Telefon: +49 39204781613 Fax: +49 39204781420 E-Mail: schindler@hohe-boerde.de Internet: https://www.hoheboerde.de b) Vergabeverfahren: Öffentliche Ausschreibung, VOB/A",
+   "seen": "2026-11-30T04:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-5d2a93de-99fa-4ef2-b894-081e56793f1a",
+   "date": "2026-11-27",
+   "title": "Freianlagen",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=4671012f-e50e-46f0-8d27-8b5d79b9548d",
+   "buyer": "Thüringer Landesamt für Bau und Verkehr",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Umfang der Leistung: -500 m² Rasennarbe schälen -1.300 m² Abbruch Betonpflaster -1.500 m³ Bodenaushub -90 m Einbau Entwässerung DN150 -80 m Einbau Hochbord - 300 m² Einbau Pflaster - 450 m² Einbau Rasenplatte -1.300 m² Einbau Asphalt - 1.300 m² Asphalt mit Epoxidharz - 15 Stück Fahrradbügel - 600 m²",
+   "seen": "2026-11-30T04:34Z"
   },
   {
    "src": "es-place",
@@ -169,6 +385,48 @@
    "type": "tender",
    "text": "Die AOK Hessen plant die Sanierung und Neuordnung des bestehenden Verwaltungsstandortes in der Neckarstraße 9, 64283 Darmstadt. Ziel der Maßnahme ist die Anpassung des Standortes an moderne und flexible Arbeitsstrukturen sowie die umfassende bauliche und energetische Ertüchtigung des bestehenden Geb",
    "seen": "2026-11-27T13:45Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19162799",
+   "date": "2026-11-26",
+   "title": "Red de Alumbrado Público con Sistema Solar para Iluminación del Carril Bici existente en la carretera RM-F34, en el tramo comprendido entre la Glorieta del antiguo Aeropuerto hasta calle Cataluña - Santiago de la Ribera - San Javier. Plan de Recuperación Transformación y Resilencia -Financiado por U",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7nxHaTECo0FPpzdqOdhuWg%3D%3D",
+   "cc": "ESP",
+   "value": 152320.0,
+   "cur": "EUR",
+   "buyer": "Alcaldia del Ayuntamiento de San Javier",
+   "type": "tender",
+   "text": "Id licitación: 22508/2025; Órgano de Contratación: Alcaldia del Ayuntamiento de San Javier; Importe: 152320 EUR; Estado: RES",
+   "seen": "2026-11-17T11:37Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20417484",
+   "date": "2026-11-26",
+   "title": "Obras de carril-bici en la Avda. Albert Einstein para conectar la senda fluvial del Piles, la senda de Peñafrancia y el carril-bici de la Avda. de la Pecuaria por procedimiento abierto simplificado con varios criterios de adjudicación",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ajUg0%2BhLtKWFlFRHfEzEaw%3D%3D",
+   "cc": "ESP",
+   "value": 30668636.0,
+   "cur": "EUR",
+   "buyer": "Alcaldía del Ayuntamiento de Gijón",
+   "type": "tender",
+   "text": "Id licitación: 12059E/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Gijón ; Importe: 306686.36 EUR; Estado: ADJ",
+   "seen": "2026-11-30T04:34Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20757710",
+   "date": "2026-11-26",
+   "title": "Servicios de Dirección de Obra y Coordinación de Seguridad y Salud de las obras contempladas en el proyecto Modificación del carril bici del Paseo Alameda, en el tramo Puente del Reino Puente de Monteolivete, en el barrio de Penya-roja en el distrito de Camins al Grau.-",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ZSnPPnLfAnpLAIVZdUs8KA%3D%3D",
+   "cc": "ESP",
+   "value": 236419.0,
+   "cur": "EUR",
+   "buyer": "Concejalía Delegada de Contratación del Ajuntament de València",
+   "type": "tender",
+   "text": "Id licitación: 04101/2026/148-SEROB; Órgano de Contratación: Concejalía Delegada de Contratación del Ajuntament de València; Importe: 23641.9 EUR; Estado: EV",
+   "seen": "2026-11-30T04:34Z"
   },
   {
    "src": "uk-fts",
@@ -383,20 +641,6 @@
    "type": "tender",
    "text": "Aufstellen von Fahrradanlehnbügeln in Iserlohn-Letmathe",
    "seen": "2026-11-23T04:21Z"
-  },
-  {
-   "src": "es-place",
-   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19162799",
-   "date": "2026-11-20",
-   "title": "Red de Alumbrado Público con Sistema Solar para Iluminación del Carril Bici existente en la carretera RM-F34, en el tramo comprendido entre la Glorieta del antiguo Aeropuerto hasta calle Cataluña - Santiago de la Ribera - San Javier. Plan de Recuperación Transformación y Resilencia -Financiado por U",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7nxHaTECo0FPpzdqOdhuWg%3D%3D",
-   "cc": "ESP",
-   "value": 152320.0,
-   "cur": "EUR",
-   "buyer": "Alcaldia del Ayuntamiento de San Javier",
-   "type": "tender",
-   "text": "Id licitación: 22508/2025; Órgano de Contratación: Alcaldia del Ayuntamiento de San Javier; Importe: 152320 EUR; Estado: ADJ",
-   "seen": "2026-11-17T11:37Z"
   },
   {
    "src": "es-place",
@@ -949,18 +1193,6 @@
   },
   {
    "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-7e16efa6-6bb3-4718-8556-d6235a4bd59f",
-   "date": "2026-11-15",
-   "title": "Dienstrad-Leasing für Mitarbeitende der DAK-Gesundheit",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=53efce5b-13c8-4e19-a242-b0602349f4b0",
-   "buyer": "DAK-Gesundheit",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Im Rahmen einer Dienstradüberlassung stellt die DAK-G ihren bestellberechtigten Mitarbeitenden auf Wunsch ein Fahrrad ohne oder mit Motorunterstützung bis 25 km/h - sog. Pedelecs - oder ein Spezialrad (wie Dreirad, Tandem, Rollstuhlfahrrad und E-Bike für Mitarbeitende mit Beeinträchtigungen (im Fo",
-   "seen": "2026-11-17T11:37Z"
-  },
-  {
-   "src": "de-doe",
    "id": "de-doe:ocds-mnwr74-7fc644fd-c340-4c0e-b44b-e6869936ff82",
    "date": "2026-11-15",
    "title": "DLR Standort Zittau, GI Neubau Bürogeb. Versuchshalle DI, Dacharbeiten Fahrradunterstand (26-0060_B)",
@@ -1019,18 +1251,6 @@
    "cc": "DEU",
    "type": "tender",
    "text": "Fahrradleasing",
-   "seen": "2026-11-17T11:37Z"
-  },
-  {
-   "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-9f6fec61-b398-4c77-aaed-5d67c3347f12",
-   "date": "2026-11-14",
-   "title": "Fahrrad-Leasing",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=4677342d-f33d-41bb-aa7d-a0262996ab3b",
-   "buyer": "F&W Fördern & Wohnen AöR",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "F&W beabsichtigt den Abschluss einer Rahmenvereinbarung über das Leasing von verschiedenen Fahrrädern für ihre Mitarbeitenden.",
    "seen": "2026-11-17T11:37Z"
   },
   {
@@ -1163,18 +1383,6 @@
    "cc": "DEU",
    "type": "tender",
    "text": "Fahrradleasing im Rahmen der Entgeltumwandlung für die Beschäftigten der Stadtverwaltung Recklinghausen einschließlich Bereitstellung und Abwicklung des Leasingmodells",
-   "seen": "2026-11-17T11:37Z"
-  },
-  {
-   "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-173f13e5-b03e-4387-848f-d71fe9e7feb0",
-   "date": "2026-11-12",
-   "title": "RV Fahrradleasing für die Landeshauptstadt Dresden",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=6a78b106-0fe6-4bb4-a050-87f3788d098b",
-   "buyer": "Landeshauptstadt Dresden, GB Wirtschaft, Digitales, Personal und Sicherheit, Haupt- und Personalamt",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Rahmenvereinbarung für die Bereitstellung von fabrikneuen Fahrrädern im Wege des Leasings (Teilamortisierungsleasing) zur dienstlichen und privaten Nutzung einschließlich Versicherungs-, Schulungs- und Serviceleistungen (insbesondere Abwicklung der Bestell-, Rückgabe- und Schadenabwicklungsprozesse,",
    "seen": "2026-11-17T11:37Z"
   },
   {
