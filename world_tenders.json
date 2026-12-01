@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-11-30T08:21Z",
- "since": "2026-11-09",
+ "updatedAt": "2026-12-01T09:14Z",
+ "since": "2026-11-10",
  "sources": {
   "uk-fts": {
    "ok": true,
    "found": 0,
-   "at": "2026-11-30T08:21Z",
-   "secs": 10
+   "at": "2026-12-01T09:14Z",
+   "secs": 8
   },
   "uk-cf": {
    "ok": true,
@@ -24,9 +24,9 @@
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-11-30T08:21Z",
+   "at": "2026-12-01T09:14Z",
    "found": 1,
-   "secs": 424
+   "secs": 448
   },
   "co-secop": {
    "ok": true,
@@ -48,20 +48,50 @@
   },
   "es-place": {
    "ok": true,
-   "found": 1,
-   "at": "2026-11-30T08:21Z",
-   "secs": 355
+   "partial": true,
+   "note": "Slow portal: read part of it this run and carries on next run",
+   "at": "2026-12-01T09:14Z",
+   "found": 2,
+   "secs": 588
   }
  },
  "state": {
   "br-pncp": {
-   "next_page": 180
+   "next_page": 198
   },
   "es-place": {
    "done_to": "2026-11-29"
   }
  },
  "notices": [
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21027166",
+   "date": "2026-11-30",
+   "title": "suministro de bicicletas de ciclo indoor con destino al Polideportivo municipal",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1Hu%2By3WGcuRPpzdqOdhuWg%3D%3D",
+   "cc": "ESP",
+   "value": 9900.0,
+   "cur": "EUR",
+   "buyer": "Alcaldía del Ayuntamiento de Noreña",
+   "type": "tender",
+   "text": "Id licitación: 80069H; Órgano de Contratación: Alcaldía del Ayuntamiento de Noreña; Importe: 9900 EUR; Estado: PUB",
+   "seen": "2026-12-01T09:14Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21027234",
+   "date": "2026-11-30",
+   "title": "Servicios de Dirección de Obra y Coordinación de Seguridad y Salud de las obras contempladas en el Proyecto de construcción de carril bici por la calle Campos Crespo -tramo Tres Cruces-José Roca Coll, Pio XI y Cuenca, tramo Manuel Simó - Nicolás Factor. Presupuestos Participativos 2022-2023. Propues",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xuHa1cQuqoadkQsA7ROvsg%3D%3D",
+   "cc": "ESP",
+   "value": 4750482.0,
+   "cur": "EUR",
+   "buyer": "Concejalía Delegada de Contratación del Ajuntament de València",
+   "type": "tender",
+   "text": "Id licitación: 04101/2026/264-SEROB; Órgano de Contratación: Concejalía Delegada de Contratación del Ajuntament de València; Importe: 47504.82 EUR; Estado: PUB",
+   "seen": "2026-12-01T09:14Z"
+  },
   {
    "src": "de-doe",
    "id": "de-doe:ocds-mnwr74-9f6fec61-b398-4c77-aaed-5d67c3347f12",
@@ -1166,6 +1196,21 @@
    "type": "tender",
    "text": "The procurement is for the establishment, operation and management of a public e-scooter hire scheme within the Dorchester, Weymouth, Chickerell and Portland areas. The successful provider will supply, deploy, maintain and manage an e-scooter fleet and all associated services required to deliver a s",
    "seen": "2026-11-17T12:09Z"
+  },
+  {
+   "src": "br-pncp",
+   "id": "br-pncp:90152950000124-1-000136/2026",
+   "date": "2026-11-16",
+   "title": "[Portal de Compras Públicas] - CONCESSÃO REAL DE USO DE ÁREAS PÚBLICAS, compreendendo quiosques e áreas destinadas à instalação de trailers/lancherias ou similares na Orla da Lagoa, bem como a locação de pontos para bicicletas e de área destinada à exploração de atividades de esporte aquático REMANE",
+   "url": "https://pncp.gov.br/app/editais/90152950000124/2026/136",
+   "buyer": "MUNICIPIO DE ARAMBARE",
+   "cc": "BRA",
+   "place": "Arambaré, RS",
+   "value": 6050.0,
+   "cur": "BRL",
+   "deadline": "2026-12-09",
+   "type": "tender",
+   "seen": "2026-12-01T09:14Z"
   },
   {
    "src": "de-doe",
