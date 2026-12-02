@@ -1,69 +1,82 @@
 {
- "updatedAt": "2026-12-02T09:13Z",
+ "updatedAt": "2026-12-02T11:13Z",
  "since": "2026-11-11",
  "sources": {
   "uk-fts": {
    "ok": true,
    "found": 1,
-   "at": "2026-12-02T09:13Z",
-   "secs": 22
+   "at": "2026-12-02T11:13Z",
+   "secs": 21
   },
   "uk-cf": {
    "ok": true,
-   "found": 1,
-   "at": "2026-11-30T04:34Z",
-   "secs": 28
+   "found": 2,
+   "at": "2026-12-02T11:13Z",
+   "secs": 29
   },
   "ca-seao": {
    "ok": true,
-   "found": 2,
-   "at": "2026-11-30T04:34Z",
-   "secs": 6
+   "found": 7,
+   "at": "2026-12-02T11:13Z",
+   "secs": 9
   },
   "br-pncp": {
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-02T09:13Z",
+   "at": "2026-12-02T11:13Z",
    "found": 0,
-   "secs": 433
+   "secs": 447
   },
   "co-secop": {
    "ok": true,
-   "found": 2,
-   "at": "2026-11-30T04:34Z",
-   "secs": 12
+   "found": 3,
+   "at": "2026-12-02T11:13Z",
+   "secs": 9
   },
   "fr-boamp": {
    "ok": true,
-   "found": 8,
-   "at": "2026-11-30T04:34Z",
-   "secs": 12
+   "found": 10,
+   "at": "2026-12-02T11:13Z",
+   "secs": 16
   },
   "de-doe": {
    "ok": true,
-   "found": 29,
-   "at": "2026-11-30T04:34Z",
-   "secs": 16
+   "found": 31,
+   "at": "2026-12-02T11:13Z",
+   "secs": 18
   },
   "es-place": {
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-02T09:13Z",
+   "at": "2026-12-02T11:13Z",
    "found": 2,
-   "secs": 488
+   "secs": 498
   }
  },
  "state": {
   "br-pncp": {
-   "next_page": 211
+   "next_page": 223
   },
   "es-place": {
    "done_to": "2026-11-29"
   }
  },
  "notices": [
+  {
+   "src": "fr-boamp",
+   "id": "fr-boamp:26-116222",
+   "date": "2026-12-02",
+   "title": "M-2026-02 - Valorisation de l'entrée Est de l'itinéraire Coeur de France à vélo-canal de Berry- Marseilles-lès-Aubigny",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116222",
+   "buyer": "Syndicat du Canal de Berry (18)",
+   "cc": "FRA",
+   "deadline": "2027-01-07",
+   "type": "tender",
+   "place": "18",
+   "seen": "2026-12-02T11:13Z"
+  },
   {
    "src": "uk-fts",
    "id": "uk-fts:ocds-h6vhtk-06f54f",
@@ -77,6 +90,94 @@
    "type": "award",
    "text": "The requirement is for a Single Contractor to provide a cleaning service that maintains a safe, comfortable and hygienic environment for the OfS’s staff and visitors for the Bristol Office. The requirements include General Cleaning, Window Cleaning (Internal & External), External Cleaning Services (",
    "seen": "2026-11-25T11:43Z"
+  },
+  {
+   "src": "uk-cf",
+   "id": "uk-cf:9db924a1-e651-44f4-aeef-0b337110c561",
+   "date": "2026-12-01",
+   "title": "Childcare Vouchers, Cycle to Work &amp; Gym Discounts",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/9db924a1-e651-44f4-aeef-0b337110c561",
+   "buyer": "Milton Keynes Council",
+   "cc": "GBR",
+   "value": 26888.0,
+   "cur": "GBP",
+   "deadline": "2026-03-20",
+   "type": "award",
+   "text": "Childcare Vouchers, Cycle to Work &amp; Gym Discounts",
+   "seen": "2026-12-02T11:13Z"
+  },
+  {
+   "src": "fr-boamp",
+   "id": "fr-boamp:26-116366",
+   "date": "2026-12-01",
+   "title": "Accord-cadre relatif à la location de vélos à assistance électrique, accessoires et remorques pour les stages de Géodata Paris à Forcalquier",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116366",
+   "buyer": "I.G.N.",
+   "cc": "FRA",
+   "deadline": "2026-12-16",
+   "type": "tender",
+   "place": "4, 84, 5, 83, 6, 13, 26",
+   "seen": "2026-12-02T11:13Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-837717e8-2b63-4088-8edc-360e2e87e4fc",
+   "date": "2026-12-01",
+   "title": "Jobrad-Fahrradleasing II",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=0f02b707-0da9-467f-8757-99629f4ed451",
+   "buyer": "Stadt Pforzheim - Zentrale Vergabestelle",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Leasing von Fahrrädern und Überlassung an die Beschäftigten der Stadt Pforzheim im Rahmen einer Entgeltumwandlung",
+   "seen": "2026-12-02T11:13Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-3f8d4889-aedc-407a-b268-ebb967921d9e",
+   "date": "2026-12-01",
+   "title": "Cafeterianeubau Schule an der Niers - Tragwerksplanung",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=c0c82b1d-7f83-4fd9-b729-ed1c55236487",
+   "buyer": "Kreis Viersen - Abteilung 11/1",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Planungsleistung für den Neubau einer Cafeteria mit Verteiler-bzw. Frischeküche mit Ausgabetheke, Speisesaal für ca. 80 - 100 Kinder, Kühl-, Trocken- und Abfalllager, Putzmittelraum, Personalraum mit WC, eigenem Hausanschluss-/Haustechnikraum, einem zusätzlichen Lager für Spielgeräte und Fahrräder a",
+   "seen": "2026-12-02T11:13Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-a8f3b2c1-9d4e-4b7a-8c2f-1e5d6a7b8c9d",
+   "date": "2026-12-01",
+   "title": "Dienstradleasing für die Mitarbeitenden der Stadt Ahaus",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=8815b2d1-5802-4e48-97f3-676ec4639b07",
+   "buyer": "Stadt Ahaus",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Dienstradleasing für die Mitarbeitenden der Stadt Ahaus",
+   "seen": "2026-12-02T11:13Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-dc90c35b-b222-42de-902f-0b6e634cc209",
+   "date": "2026-12-01",
+   "title": "Abschluss einer Rahmenvereinbarung für das Dienstrad-Leasing",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=ceb91d33-d403-4eab-b147-d264b1a9995c",
+   "buyer": "Stadtverwaltung Landau",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Abschluss einer Rahmenvereinbarung für das Dienstrad-Leasing",
+   "seen": "2026-12-02T11:13Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-715138cc-86e5-4606-b39a-f913ea31a548",
+   "date": "2026-12-01",
+   "title": "Rahmenvereinbarung für das Dienstradleasing der Stadt Delmenhorst",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=055a0984-8a08-4496-9945-199f1ea5665d",
+   "buyer": "Stadt Delmenhorst",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Die Stadt Delmenhorst möchte eine Rahmenvereinbarung über das Leasing von Fahrrädern für seine ca. 1430 Mitarbeitenden abschließen. Die Stadt Delmenhorst bietet ihren Tarifbeschäftigten bereits seit dem 01.01.2023 die Möglichkeit ein Dienstfahrrad im Wege der Entgeltumwandlung zur dienstlichen sowi",
+   "seen": "2026-12-02T11:13Z"
   },
   {
    "src": "es-place",
@@ -105,6 +206,30 @@
    "type": "tender",
    "text": "Id licitación: 04101/2026/264-SEROB; Órgano de Contratación: Concejalía Delegada de Contratación del Ajuntament de València; Importe: 47504.82 EUR; Estado: PUB",
    "seen": "2026-12-01T09:14Z"
+  },
+  {
+   "src": "ca-seao",
+   "id": "ca-seao:ocds-ec9k95-20186985",
+   "date": "2026-11-30",
+   "title": "Fabrication, entreposage et livraison de la signalétique du Réseau vélo Yamaska",
+   "url": "https://seao.gouv.qc.ca/",
+   "buyer": "Corporation d'aménagement récréotouristique de la Haute-Yamaska (C.A.R.T.H.Y.) inc.",
+   "cc": "CAN",
+   "deadline": "2026-12-17",
+   "type": "tender",
+   "seen": "2026-12-02T11:13Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-b1593712-d2f4-4d78-a086-8503e02b42a2",
+   "date": "2026-11-30",
+   "title": "Neugestaltung der Freianlagen, Kanalsanierung, E-Mobilität, Klaus-Groth-Straße 17-27, 21337 Lüneburg (Vergabenummer O9611-e-003/26-047)",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=e1a7839a-4d27-4063-8f28-8518af8a849c",
+   "buyer": "Bundesanstalt für Immobilienaufgaben",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Die Maßnahme betrifft die Liegenschaft Klaus-Groth-Straße 17-27 im Nord-Osten der Stadt Lüneburg, die im Besitz der Bundesanstalt für Immobilienaufgaben ist. Die gesamte Baumaßnahme hat eine Fläche von ca. 6.270 qm und erstreckt sich über die Flurstücke 8/26, 8/27, 8/28, 8/29 und 8/30. Auf dem Grund",
+   "seen": "2026-12-02T11:13Z"
   },
   {
    "src": "de-doe",
@@ -537,6 +662,18 @@
    "seen": "2026-11-27T13:45Z"
   },
   {
+   "src": "ca-seao",
+   "id": "ca-seao:ocds-ec9k95-20185961",
+   "date": "2026-11-25",
+   "title": "Acquisition de vélos stationnaires de cardiovélo",
+   "url": "https://seao.gouv.qc.ca/",
+   "buyer": "Cégep Beauce-Appalaches.",
+   "cc": "CAN",
+   "deadline": "2026-12-14",
+   "type": "tender",
+   "seen": "2026-12-02T11:13Z"
+  },
+  {
    "src": "uk-fts",
    "id": "uk-fts:ocds-h6vhtk-06ce49",
    "date": "2026-11-24",
@@ -623,6 +760,32 @@
    "type": "tender",
    "text": "Rufanlage innen und außen - Tür-Kontroll-System inkl. Unterputzmontage - Codeschlossmodul für Tür-Kontroll-System - Versorgungs- und Steuergerät für Videoanlage - 80 Stck. Audio Innenstation zum Freisprechen Beleuchtung und Videoüberwachung - 2 Wanddurchbrüche inkl. Brandschutzabschottung - 2 Stck.",
    "seen": "2026-11-25T11:43Z"
+  },
+  {
+   "src": "ca-seao",
+   "id": "ca-seao:ocds-ec9k95-20185182",
+   "date": "2026-11-23",
+   "title": "Pour l'approvisionnement des roues de la flotte de vélos BIXI",
+   "url": "https://seao.gouv.qc.ca/",
+   "buyer": "Bixi Montréal",
+   "cc": "CAN",
+   "deadline": "2027-01-12",
+   "type": "tender",
+   "seen": "2026-12-02T11:13Z"
+  },
+  {
+   "src": "co-secop",
+   "id": "co-secop:CO1.REQ.11416345",
+   "date": "2026-11-23",
+   "title": "Cotización Adquisición de bicicletas para el Grupo de Policía comunitaria de la Policía Metropolitana de Neiva",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11269243",
+   "buyer": "MENEV",
+   "cc": "COL",
+   "place": "Neiva, Huila",
+   "cur": "COP",
+   "type": "Evaluación",
+   "text": "Adquisición de bicicletas para el Grupo de Policía comunitaria de la Policía Metropolitana de Neiva, orientadas a optimizar el servicio de vigilancia, movilidad y control en el territorio, en el marco de los objetivos institucionales de Seguridad y Convivencia Ciudadana.",
+   "seen": "2026-12-02T11:13Z"
   },
   {
    "src": "de-doe",
