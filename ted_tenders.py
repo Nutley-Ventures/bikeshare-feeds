@@ -65,6 +65,16 @@ PHRASES = [
     "förmånscykel", "förmånscyklar", "cykelförmån", "sykkelleasing", "cycle to work", "bike to work scheme",
     "leasing rowerów", "leasing bicicletas", "leasing biciclette",
 ]
+# Concession contracts: the operator funds and runs the system (and picks the bikes). These notices often say
+# "concession" plus "bikes" without any sharing phrase, so each pair is searched as two full-text terms together.
+CONCESSION_PAIRS = [
+    ("concession", "vélos"), ("concession", "vélo"), ("délégation de service public", "vélos"),
+    ("délégation de service public", "vélo"), ("concession", "bicycles"), ("concession", "bike"),
+    ("Konzession", "Fahrrad"), ("Konzession", "Fahrräder"), ("Konzession", "Bikesharing"), ("Konzession", "Fahrradvermietsystem"),
+    ("concesión", "bicicletas"), ("concessione", "biciclette"), ("concessione", "bike sharing"), ("concessão", "bicicletas"),
+    ("concessie", "fietsen"), ("concessie", "deelfietsen"), ("koncesja", "rowery"), ("koncesja", "rower"),
+    ("koncese", "kola"), ("koncesszió", "kerékpár"), ("koncesija", "koles"),
+]
 # Motor scooters and cycles with auxiliary motors (34420000, 34421000, 34422000): e-scooters, mopeds and some e-bikes.
 CPV_MOTOR = "classification-cpv IN (34420000 34421000 34422000)"
 FIELDS_FULL = ["publication-number", "publication-date", "notice-title", "notice-type", "buyer-name", "buyer-country",
@@ -156,7 +166,8 @@ def main():
         back = KEEP_DAYS
     since = (now.date() - dt.timedelta(days=back)).strftime("%Y%m%d")
     date = f"publication-date>={since}"
-    queries = [("cpv", f"{CPV} AND {date}"), ("cpv-motor", f"{CPV_MOTOR} AND {date}")] + [(p, f'FT~("{p}") AND {date}') for p in PHRASES]
+    queries = [("cpv", f"{CPV} AND {date}"), ("cpv-motor", f"{CPV_MOTOR} AND {date}")] + [(p, f'FT~("{p}") AND {date}') for p in PHRASES] \
+        + [(f"{c} + {b}", f'FT~("{c}") AND FT~("{b}") AND {date}') for c, b in CONCESSION_PAIRS]
 
     fields, found, errors = FIELDS_FULL, {}, {}
     probe, err = search(queries[0][1], fields)

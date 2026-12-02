@@ -35,6 +35,16 @@ PHRASES = [
     "sdílení jízdních kol", "zdieľané bicykle", "kerékpármegosztó", "közbringa", "izposoja koles", "javni bicikli",
     "dijeljenih bicikala", "biciclete partajate", "închiriere biciclete", "споделени велосипеди", "κοινόχρηστα ποδήλατα",
 ]
+# Concession contracts: the operator funds and runs the system (and picks the bikes). These notices often say
+# "concession" plus "bikes" without any sharing phrase, so each pair is searched as two full-text terms together.
+CONCESSION_PAIRS = [
+    ("concession", "vélos"), ("concession", "vélo"), ("délégation de service public", "vélos"),
+    ("délégation de service public", "vélo"), ("concession", "bicycles"), ("concession", "bike"),
+    ("Konzession", "Fahrrad"), ("Konzession", "Fahrräder"), ("Konzession", "Bikesharing"), ("Konzession", "Fahrradvermietsystem"),
+    ("concesión", "bicicletas"), ("concessione", "biciclette"), ("concessione", "bike sharing"), ("concessão", "bicicletas"),
+    ("concessie", "fietsen"), ("concessie", "deelfietsen"), ("koncesja", "rowery"), ("koncesja", "rower"),
+    ("koncese", "kola"), ("koncesszió", "kerékpár"), ("koncesija", "koles"),
+]
 CPV = "classification-cpv IN (34430000 34431000 34432000 34420000 34421000)"
 # A bicycle-supply notice only counts if its text points to a public sharing scheme.
 SHARE = re.compile("|".join([
@@ -213,15 +223,16 @@ def main():
         return kept
 
     # 2. phrase searches over the whole period; split by year if a search hits the page cap
-    for p in PHRASES:
-        q = f'FT~("{p}") AND publication-date>={start}'
+    terms = [(p, f'FT~("{p}")') for p in PHRASES] + [(f"{c} + {b}", f'FT~("{c}") AND FT~("{b}")') for c, b in CONCESSION_PAIRS]
+    for p, ft in terms:
+        q = f'{ft} AND publication-date>={start}'
         res, err = search(q, fields)
         if err:
             failed[p] = err
         if len(res) >= 2000:
             res = []
             for y in range(int(FROM), now.year + 1):
-                r2, e2 = search(f'FT~("{p}") AND publication-date>={y}0101 AND publication-date<{y + 1}0101', fields)
+                r2, e2 = search(f'{ft} AND publication-date>={y}0101 AND publication-date<{y + 1}0101', fields)
                 res += r2
                 if e2:
                     failed[f"{p} {y}"] = e2

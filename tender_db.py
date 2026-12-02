@@ -21,7 +21,7 @@ HYB = re.compile(r"hybrid|hybride|hibrid|ibrid")
 DOCKW = re.compile(r"docking|\bdocks?\b|station[- ]based|bornes|anclaje|stalli|stojak|dokovac|stellplatz|ancoragem|terminal")
 SUPPLY = re.compile(r"\bsupply|deliver|purchase|procure|acquisition|fourniture|achat|suministro|adquisicion|compra|fornitura|acquisto|lieferung|beschaffung|kauf|dostaw|zakup|dodavk|nakup|szallit|beszerz|hankin|leverans|levering|nabav|furnizar|aquisic|προμηθει")
 OPER = re.compile(r"operat|exploitation|gestion|gestione|betrieb|betreib|obslug|provoz|uzemelt|palvelu|drift|exploatar|exploracao|upravljan|servizio di|service public|maintenance and operation|management of the")
-CONC = re.compile(r"concession|concesion|concessione|konzession|koncesj|koncesi|koncesszi|concessao")
+CONC = re.compile(r"delegation de service public|concession|concesion|concessione|konzession|koncesj|koncesi|koncesszi|concessao")
 CARGO = re.compile(r"cargo bikes?|cargo-?bikes?|velos? cargo|lastenrad|lastenfahr|bicicletas? de carga|bakfiets|rower\w* cargo|nakladn\w* kol")
 IOT = re.compile(r"\biot\b|\bgps\b|\bgsm\b|telemat|smart lock|connected lock|cadenas connecte|candado inteligente|tracking|geolocali|lokaliz|\bnfc\b|bluetooth|\blte\b|\bsim\b")
 SWAP = re.compile(r"(removable|swappable|interchangeable|replaceable) batter|batterie amovible|bateria extraible|batteria estraibile|wechselakku|herausnehmbar|battery swap|akumulator\w* wymienn")
@@ -106,6 +106,10 @@ MICROW = re.compile(r"bike.?shar|bikesharing|bicycle.?shar|cycle hire|e-?scooter
 NOTW = re.compile(r"\b(tyres?|tires?|pneu|pneumatiques|reifen|opon|neumaticos)\b|polic|polizei|policia|politie|gendarm|\bmotor vehicles?\b|motorcycles?|sports? goods|sportartikel|cartograph|\bmaps?\b|landscap|road ?works|resurfac|asphalt|pedestrian|pietonizare|fietsenstalling|bike (racks?|shelters?|lockers?)|abris? (a|velo)|stojak|wiaty|dienstrad|jobrad|fietslease|salary sacrifice|cycle to work|childrens? bikes|kinderfahrrad|spare parts|ersatzteile|pieces detachees|recambios|uniform")
 
 
+# Whole-word bike terms for concessions ("velo" alone would match "developpement").
+CONC_BIKE = re.compile(r"\bvelos?\b|velo ?(en )?libre|velopartage|bicycl|\bbikes?\b|bike ?shar|bicicl|biciclet|fahrrad|\brad(er)?\b|leihrad|mietrad|rower|\bkol[ao]\b|kerekpar|fiets|pedelec|e-?bike")
+
+
 def relevance(n):
     """core: a bikeshare or micromobility tender; wider: one part of a bigger project (works, design, advertising); drop: not bikeshare or micromobility."""
     hits = set(n.get("hits", []))
@@ -115,6 +119,9 @@ def relevance(n):
     t = norm(n.get("title", "") + " " + n.get("desc", ""))
     strong = bool(MICROW.search(t)) or bool(BIKEW.search(t) and SHAREW.search(t) and re.search(r"shar|hire|libre|partag|compart|condivis|verleih|vermiet|leih|deel|kaupunki|bysyk|miejsk|publiczn|sdilen|megoszt|izposoj|dijelj|inchiri|public bike|city ?bike|rental|location|alquiler|noleggio|wypozycz", t))
     cpv = n.get("cpv", [])
+    # Concession contracts (bikeshare or a transport network that includes the bikes) are always in scope.
+    if CONC.search(t) and CONC_BIKE.search(t) and not NOTW.search(t) and not re.search(r"restaura|buvette|\bcafe\b|snack|guinguette", t):
+        return "core"
     if not strong:
         # Older TED notices often carry only "City: Bicycles". If a bikeshare phrase search found one with a bicycle CPV,
         # keep it but mark it for checking.
