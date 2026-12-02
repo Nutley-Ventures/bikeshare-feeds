@@ -1,0 +1,2684 @@
+{
+ "823635-2026": {
+  "doc": "https://ezamowienia.gov.pl/mp-client/search/list/ocds-148610-eddfaf9a-f4a5-4324-94d3-216c4ca792c0",
+  "city": "Stalowa Wola",
+  "date": "2026-11-26",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "804026-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204830",
+  "city": "Ploiesti",
+  "date": "2026-11-19",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "806293-2026": {
+  "doc": "https://www.tenderned.nl/aankondigingen/overzicht/449927",
+  "city": "Rotterdam",
+  "date": "2026-11-19",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "791700-2026": {
+  "doc": "https://www.tenderned.nl/aankondigingen/overzicht/449097",
+  "city": "Leiden",
+  "date": "2026-11-13",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "785672-2026": {
+  "doc": "https://www.vhodne-uverejneni.cz/profil/00291471",
+  "city": "Uherské Hradiště",
+  "date": "2026-11-11",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "<urlopen error timed out>"
+ },
+ "770748-2026": {
+  "doc": "https://eojn.hr/tender-eo/112315",
+  "city": "Koprivnica",
+  "date": "2026-11-05",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "763978-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100213851",
+  "city": "Gheorgheni",
+  "date": "2026-11-04",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "765063-2026": {
+  "doc": "https://comunelaquila.tuttogare.it/gare/dettaglio.php?codice=993",
+  "city": "L&#039;Aquila",
+  "date": "2026-11-04",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "737358-2026": {
+  "doc": "https://ezamowienia.gov.pl/mp-client/search/list/ocds-148610-141f61a2-d7e9-419f-a177-4172fc54cf9a",
+  "city": "Szczecin",
+  "date": "2026-10-26",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "728356-2026": {
+  "doc": "https://www.vhodne-uverejneni.cz/profil/00291471",
+  "city": "Uherské Hradiště",
+  "date": "2026-10-21",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "<urlopen error timed out>"
+ },
+ "721809-2026": {
+  "doc": "https://vergabemarktplatz.brandenburg.de/VMPSatellite/notice/CXP9YM1H3JW/documents",
+  "city": "Frankfurt(Oder)",
+  "date": "2026-10-19",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "HTTP Error 404: Not Found"
+ },
+ "719333-2026": {
+  "doc": "https://toimittaja-asiointi.tampere.fi",
+  "city": "Tampere",
+  "date": "2026-10-19",
+  "files": [],
+  "checked": "2026-12-02",
+  "skipped": [
+   "https://asiointipalveluohje.z6.web.core.windows.net/Toimittajapalvelun ohje.pdf: URL can't contain control characters. '/Toimittajapalvelun ohje.pdf' (found at l"
+  ],
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "718547-2026": {
+  "doc": "https://tendsign.com/doc.aspx?MeFormsNoticeId=101863",
+  "city": "Stavanger",
+  "date": "2026-10-16",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "714245-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204830",
+  "city": "Ploiesti",
+  "date": "2026-10-15",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "714384-2026": {
+  "doc": "https://www.tenderned.nl/aankondigingen/overzicht/444513",
+  "city": "Rotterdam",
+  "date": "2026-10-15",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "674507-2026": {
+  "doc": "https://www.tenderned.nl/aankondigingen/overzicht/442284",
+  "city": "Rotterdam",
+  "date": "2026-10-01",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "664892-2026": {
+  "doc": "https://ezamowienia.gov.pl/mp-client/search/list/ocds-148610-141f61a2-d7e9-419f-a177-4172fc54cf9a",
+  "city": "Szczecin",
+  "date": "2026-09-28",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "657300-2026": {
+  "doc": "https://www.tenderarena.cz/profily/HlavniMestoPraha",
+  "city": "Praha - Staré Město",
+  "date": "2026-09-24",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "656354-2026": {
+  "doc": "https://toimittaja-asiointi.tampere.fi",
+  "city": "Tampere",
+  "date": "2026-09-23",
+  "files": [],
+  "checked": "2026-12-02",
+  "skipped": [
+   "https://asiointipalveluohje.z6.web.core.windows.net/Toimittajapalvelun ohje.pdf: URL can't contain control characters. '/Toimittajapalvelun ohje.pdf' (found at l"
+  ],
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "652331-2026": {
+  "doc": "https://vergaben.llv.li/Detail/253320",
+  "city": "Schaan",
+  "date": "2026-09-22",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "646973-2026": {
+  "doc": "https://tendsign.com/doc.aspx?MeFormsNoticeId=100015",
+  "city": "LUND",
+  "date": "2026-09-21",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "643312-2026": {
+  "doc": "https://www.tender24.de/NetServer/TenderingProcedureDetails?function=_Details&TenderOID=54321-Tender-1a09f1602df-3343b4c4a6a8b7e4",
+  "city": "Karlsruhe",
+  "date": "2026-09-18",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "633555-2026": {
+  "doc": "https://www.synapse-entreprises.com",
+  "city": "Crillon le Brave",
+  "date": "2026-09-15",
+  "files": [
+   {
+    "name": "BON_DE_COMMANDE_LISTE_DES_MARCHES.pdf",
+    "url": "https://www.synapse-entreprises.com/images/stories/BON_DE_COMMANDE_LISTE_DES_MARCHES.pdf",
+    "bytes": 36805
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "629972-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204830",
+  "city": "Ploiesti",
+  "date": "2026-09-14",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "627981-2026": {
+  "doc": "https://www.acingov.pt/acingovprod/2/zonaPublica/zona_publica_c/donwloadProcedurePiece/MTE0MTg3MA",
+  "city": "Lisboa",
+  "date": "2026-09-11",
+  "files": [
+   {
+    "name": "pecas_procedimento_UKRK3hO3Yl.zip",
+    "url": "https://www.acingov.pt/acingovprod/2/zonaPublica/zona_publica_c/donwloadProcedurePiece/MTE0MTg3MA",
+    "bytes": 1442029
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "626114-2026": {
+  "doc": "https://zakazky.koprivnice.cz/",
+  "city": "Kopřivnice",
+  "date": "2026-09-11",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "621247-2026": {
+  "doc": "https://s2c.mercell.com/today/228227",
+  "city": "Rotterdam",
+  "date": "2026-09-09",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ "610162-2026": {
+  "doc": "https://www.enarocanje.si/api/datoteka/get?id=NjExNzcyO1BvcHJhdmVrIFJEXzMuOS4yMDI2LnppcA",
+  "city": "Celje",
+  "date": "2026-09-04",
+  "files": [
+   {
+    "name": "Popravek RD_3.9.2026.zip",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=NjExNzcyO1BvcHJhdmVrIFJEXzMuOS4yMDI2LnppcA",
+    "bytes": 19196
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "608013-2026": {
+  "doc": "https://vergaben.llv.li/Detail/253320",
+  "city": "Schaan",
+  "date": "2026-09-03",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "582368-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204830",
+  "city": "Ploiesti",
+  "date": "2026-08-24",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "571661-2026": {
+  "doc": "https://vergaben.llv.li/Detail/253320",
+  "city": "Schaan",
+  "date": "2026-08-18",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "569513-2026": {
+  "doc": "https://www.tenderned.nl/aankondigingen/overzicht/436387",
+  "city": "Leiden",
+  "date": "2026-08-18",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "564447-2026": {
+  "doc": "https://www.enarocanje.si/api/datoteka/get?id=NTg3ODI4OzJfUmF6cGlzbmEgZG9rdW1lbnRhY2lqYS56aXA",
+  "city": "Celje",
+  "date": "2026-08-14",
+  "files": [
+   {
+    "name": "2_Razpisna dokumentacija.zip",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=NTg3ODI4OzJfUmF6cGlzbmEgZG9rdW1lbnRhY2lqYS56aXA",
+    "bytes": 502590
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "550848-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204830",
+  "city": "Ploiesti",
+  "date": "2026-08-10",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "539897-2026": {
+  "doc": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1848400",
+  "city": "Manosque",
+  "date": "2026-08-04",
+  "files": [
+   {
+    "name": "depot-pli.pdf",
+    "url": "https://www.marches-publics.info/kiosque/depot-pli.pdf",
+    "bytes": 1768351
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "492879-2026": {
+  "doc": "https://app.artifik.no/procurements/6838",
+  "city": "Oslo",
+  "date": "2026-07-16",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "484121-2026": {
+  "doc": "https://enteparconazionaleaspromonte.tuttogare.it/gare/dettaglio.php?codice=34",
+  "city": "Marsico Nuovo",
+  "date": "2026-07-14",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "480035-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204830",
+  "city": "Ploiesti",
+  "date": "2026-07-13",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "478583-2026": {
+  "doc": "https://www.acingov.pt/acingovprod/2/zonaPublica/zona_publica_c/donwloadProcedurePiece/MTExOTM5Mw",
+  "city": "Lisboa",
+  "date": "2026-07-10",
+  "files": [
+   {
+    "name": "pecas_procedimento_nPRtwCtUMH.zip",
+    "url": "https://www.acingov.pt/acingovprod/2/zonaPublica/zona_publica_c/donwloadProcedurePiece/MTExOTM5Mw",
+    "bytes": 2408194
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "474636-2026": {
+  "doc": "https://www.acingov.pt/acingovprod/2/zonaPublica/zona_publica_c/donwloadProcedurePiece/MTExODkzOA",
+  "city": "Lisboa",
+  "date": "2026-07-09",
+  "files": [
+   {
+    "name": "pecas_procedimento_OTPwhmembK.zip",
+    "url": "https://www.acingov.pt/acingovprod/2/zonaPublica/zona_publica_c/donwloadProcedurePiece/MTExODkzOA",
+    "bytes": 2492190
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "471223-2026": {
+  "doc": "https://www.synapse-entreprises.com",
+  "city": "Crillon le Brave",
+  "date": "2026-07-08",
+  "files": [
+   {
+    "name": "BON_DE_COMMANDE_LISTE_DES_MARCHES.pdf",
+    "url": "https://www.synapse-entreprises.com/images/stories/BON_DE_COMMANDE_LISTE_DES_MARCHES.pdf",
+    "bytes": 36805
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "450010-2026": {
+  "doc": "https://www.subreport.de/E17678699",
+  "city": "Dresden",
+  "date": "2026-07-01",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "443627-2026": {
+  "doc": "https://tarjouspalvelu.fi/hkl?id=607969&tpk=1ffecd84-e29e-4d47-b9f7-6e8d82a3f41a",
+  "city": "Helsinki",
+  "date": "2026-06-29",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "435671-2026": {
+  "doc": "https://umopole.logintrade.net/zapytania_email,230747,34872383974ad1a30cb57d20a88f5aa4.html",
+  "city": "Opole",
+  "date": "2026-06-25",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "425630-2026": {
+  "doc": "https://www.simap.ch/fr/redirect?context=eyJwYWdlIjoicHJvamVjdCIsInJvbGUiOm51bGwsIm9yZ0lkIjpudWxsLCJwcm9qZWN0SWQiOiI1NWM0MTU1Yy1hMTk1LTRkNzMtOThmYy1iNjczZmU1MzM4ZGUiLCJsb3RJZCI6bnVsbCwic3Vic2NyaXB0aW9uSWQiOm51bGx9",
+  "city": "Genève 8",
+  "date": "2026-06-22",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "424523-2026": {
+  "doc": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1833127",
+  "city": "Le Mans",
+  "date": "2026-06-19",
+  "files": [
+   {
+    "name": "depot-pli.pdf",
+    "url": "https://www.marches-publics.info/kiosque/depot-pli.pdf",
+    "bytes": 1768351
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "421578-2026": {
+  "doc": "https://umopole.logintrade.net/zapytania_email,230747,34872383974ad1a30cb57d20a88f5aa4.html",
+  "city": "Opole",
+  "date": "2026-06-19",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "408731-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204830",
+  "city": "Ploiesti",
+  "date": "2026-06-15",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "398003-2026": {
+  "doc": "https://umopole.logintrade.net/zapytania_email,230747,34872383974ad1a30cb57d20a88f5aa4.html",
+  "city": "Opole",
+  "date": "2026-06-10",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "393241-2026": {
+  "doc": "https://www.tenderned.nl/aankondigingen/overzicht/428136",
+  "city": "ZEIST",
+  "date": "2026-06-09",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "395040-2026": {
+  "doc": "https://www.enarocanje.si/api/datoteka/get?id=NTU0MzU2O0pOX2RvYmF2YV9wb3N0YWpfaW5fa29sZXNfS1JzS09MRVNPTS56aXA",
+  "city": "Kranj",
+  "date": "2026-06-09",
+  "files": [
+   {
+    "name": "JN_dobava_postaj_in_koles_KRsKOLESOM.zip",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=NTU0MzU2O0pOX2RvYmF2YV9wb3N0YWpfaW5fa29sZXNfS1JzS09MRVNPTS56aXA",
+    "bytes": 29423883
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "378437-2026": {
+  "doc": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6NAiFibUASc%2FbjW6njtWLw%3D%3D",
+  "city": "Mislata (Valencia)",
+  "date": "2026-06-03",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "378928-2026": {
+  "doc": "https://platformazakupowa.pl/transakcja/1293753",
+  "city": "Grudziądz",
+  "date": "2026-06-03",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+ },
+ "372110-2026": {
+  "doc": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6NAiFibUASc%2FbjW6njtWLw%3D%3D",
+  "city": "Mislata (Valencia)",
+  "date": "2026-06-01",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "366084-2026": {
+  "doc": "https://www.contratacion.euskadi.eus",
+  "city": "Bilbao",
+  "date": "2026-05-28",
+  "files": [
+   {
+    "name": "BOE-A-2017-12902-E.pdf",
+    "url": "https://boe.es/boe_euskera/dias/2017/11/09/pdfs/BOE-A-2017-12902-E.pdf",
+    "bytes": 12619569
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "354469-2026": {
+  "doc": "https://www.tenderned.nl/aankondigingen/overzicht/426026",
+  "city": "Rotterdam",
+  "date": "2026-05-26",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "350136-2026": {
+  "doc": "https://platformazakupowa.pl/transakcja/1293753",
+  "city": "Grudziądz",
+  "date": "2026-05-21",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+ },
+ "338673-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204830",
+  "city": "Ploiesti",
+  "date": "2026-05-18",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "338880-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100207859",
+  "city": "Baia Sprie",
+  "date": "2026-05-18",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "335049-2026": {
+  "doc": "https://hacienda.navarra.es/sicpportal/mtoBuscadorAnuncios.aspx",
+  "city": "Pamplona",
+  "date": "2026-05-18",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "338185-2026": {
+  "doc": "https://platformazakupowa.pl/transakcja/1293753",
+  "city": "Grudziądz",
+  "date": "2026-05-18",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+ },
+ "336120-2026": {
+  "doc": "https://www.enarocanje.si/api/datoteka/get?id=NTI4OTkyO0tPTsSMTkEgVkVSWklKQSBaQSBPQkpBVk8gUEVDSUtMIDIuemlw",
+  "city": "Ptuj",
+  "date": "2026-05-18",
+  "files": [
+   {
+    "name": "KON_NA VERZIJA ZA OBJAVO PECIKL 2.zip",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=NTI4OTkyO0tPTsSMTkEgVkVSWklKQSBaQSBPQkpBVk8gUEVDSUtMIDIuemlw",
+    "bytes": 13561421
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "333588-2026": {
+  "doc": "https://umopole.logintrade.net/zapytania_email,230747,34872383974ad1a30cb57d20a88f5aa4.html",
+  "city": "Opole",
+  "date": "2026-05-15",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "327750-2026": {
+  "doc": "https://www.enarocanje.si/api/datoteka/get?id=NTI4NDIwO1BvcHJhdmVrIHogZG5lIDExLjA1Li56aXA",
+  "city": "Velenje",
+  "date": "2026-05-13",
+  "files": [
+   {
+    "name": "Popravek z dne 11.05..zip",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=NTI4NDIwO1BvcHJhdmVrIHogZG5lIDExLjA1Li56aXA",
+    "bytes": 432928
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "321985-2026": {
+  "doc": "https://www.contratacion.euskadi.eus",
+  "city": "Bilbao",
+  "date": "2026-05-11",
+  "files": [
+   {
+    "name": "BOE-A-2017-12902-E.pdf",
+    "url": "https://boe.es/boe_euskera/dias/2017/11/09/pdfs/BOE-A-2017-12902-E.pdf",
+    "bytes": 12619569
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "312447-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204830",
+  "city": "Ploiesti",
+  "date": "2026-05-07",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "314762-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100207587",
+  "city": "Mioveni",
+  "date": "2026-05-07",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "307588-2026": {
+  "doc": "https://toimittaja-asiointi.tampere.fi",
+  "city": "Tampere",
+  "date": "2026-05-05",
+  "files": [],
+  "checked": "2026-12-02",
+  "skipped": [
+   "https://asiointipalveluohje.z6.web.core.windows.net/Toimittajapalvelun ohje.pdf: URL can't contain control characters. '/Toimittajapalvelun ohje.pdf' (found at l"
+  ],
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "297235-2026": {
+  "doc": "https://tarjouspalvelu.fi/hkl?id=611669&tpk=1bc62628-d218-431c-a007-f32ea3199dc2",
+  "city": "Helsinki PL 100",
+  "date": "2026-04-30",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "299399-2026": {
+  "doc": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1812029",
+  "city": "Colomiers",
+  "date": "2026-04-30",
+  "files": [
+   {
+    "name": "depot-pli.pdf",
+    "url": "https://www.marches-publics.info/kiosque/depot-pli.pdf",
+    "bytes": 1768351
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "293621-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204830",
+  "city": "Ploiesti",
+  "date": "2026-04-29",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "284532-2026": {
+  "doc": "https://www.enarocanje.si/api/datoteka/get?id=NTI1NjQ3O1NwcmVtZW1iYSAyMy40LnppcA",
+  "city": "Velenje",
+  "date": "2026-04-27",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "file too large (43 MB): download by hand"
+ },
+ "281628-2026": {
+  "doc": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WL83L625LSk%2B1TMyIiZmzw%3D%3D",
+  "city": "Avilés, Asturias",
+  "date": "2026-04-24",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "272055-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204830",
+  "city": "Ploiesti",
+  "date": "2026-04-21",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "268229-2026": {
+  "doc": "http://intercenter.regione.emilia-romagna.it/search_bandi?getId=BANDO_GARA_PORTALE@13152069",
+  "city": "Bologna",
+  "date": "2026-04-20",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "264837-2026": {
+  "doc": "https://platformazakupowa.pl/transakcja/1293753",
+  "city": "Grudziądz",
+  "date": "2026-04-17",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+ },
+ "244897-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204830",
+  "city": "Ploiesti",
+  "date": "2026-04-10",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "246025-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204834",
+  "city": "Ploiesti",
+  "date": "2026-04-10",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "241135-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204834",
+  "city": "Ploiesti",
+  "date": "2026-04-09",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "234742-2026": {
+  "doc": "https://www.e-licitatie.ro",
+  "city": "Ploiesti",
+  "date": "2026-04-07",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "235706-2026": {
+  "doc": "https://www.enarocanje.si/api/datoteka/get?id=NDkxMjk0O1JEIFRSQUpOT1NUTkEgTU9CSUxOT1NULnppcA",
+  "city": "Velenje",
+  "date": "2026-04-07",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "file too large (274 MB): download by hand"
+ },
+ "226653-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100206554",
+  "city": "Targoviste",
+  "date": "2026-04-01",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "207786-2026": {
+  "doc": "https://ezamowienia.gov.pl/mp-client/tenders/ocds-148610-a01651d4-ddc9-4e9a-8bd6-7ca85f2ca60e",
+  "city": "Ostrowiec Świętokrzyski",
+  "date": "2026-03-26",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "203855-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204830",
+  "city": "Ploiesti",
+  "date": "2026-03-25",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "205050-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204834",
+  "city": "Ploiesti",
+  "date": "2026-03-25",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "195447-2026": {
+  "doc": "http://intercenter.regione.emilia-romagna.it/search_bandi?getId=BANDO_GARA_PORTALE@13152069",
+  "city": "Bologna",
+  "date": "2026-03-20",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "193094-2026": {
+  "doc": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1782659",
+  "city": "Orleans",
+  "date": "2026-03-20",
+  "files": [
+   {
+    "name": "depot-pli.pdf",
+    "url": "https://www.marches-publics.info/kiosque/depot-pli.pdf",
+    "bytes": 1768351
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "183650-2026": {
+  "doc": "https://permalink.mercell.com/279424532.aspx",
+  "city": "BERGEN",
+  "date": "2026-03-17",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "The read operation timed out"
+ },
+ "170957-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204834",
+  "city": "Ploiesti",
+  "date": "2026-03-12",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "173270-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204830",
+  "city": "Ploiesti",
+  "date": "2026-03-12",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "153158-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204830",
+  "city": "Ploiesti",
+  "date": "2026-03-05",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "155327-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204834",
+  "city": "Ploiesti",
+  "date": "2026-03-05",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "140694-2026": {
+  "doc": "https://ezamowienia.gov.pl/mp-client/tenders/ocds-148610-a01651d4-ddc9-4e9a-8bd6-7ca85f2ca60e",
+  "city": "Ostrowiec Świętokrzyski",
+  "date": "2026-02-27",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "140163-2026": {
+  "doc": "https://zakazky.zdarns.cz/profile_display_2.html",
+  "city": "Žďár nad Sázavou",
+  "date": "2026-02-27",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "125097-2026": {
+  "doc": "https://www.acingov.pt/acingovprod/2/zonaPublica/zona_publica_c/donwloadProcedurePiece/MTA1ODY4MA",
+  "city": "Lisboa",
+  "date": "2026-02-23",
+  "files": [
+   {
+    "name": "pecas_procedimento_0LfYrT8qwQ.zip",
+    "url": "https://www.acingov.pt/acingovprod/2/zonaPublica/zona_publica_c/donwloadProcedurePiece/MTA1ODY4MA",
+    "bytes": 1283421
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "126191-2026": {
+  "doc": "https://www.acingov.pt/acingovprod/2/zonaPublica/zona_publica_c/donwloadProcedurePiece/MTA1ODU5NQ",
+  "city": "Lisboa",
+  "date": "2026-02-23",
+  "files": [
+   {
+    "name": "pecas_procedimento_XIR5I7xC4z.zip",
+    "url": "https://www.acingov.pt/acingovprod/2/zonaPublica/zona_publica_c/donwloadProcedurePiece/MTA1ODU5NQ",
+    "bytes": 2326714
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "121387-2026": {
+  "doc": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1782659",
+  "city": "Orleans",
+  "date": "2026-02-20",
+  "files": [
+   {
+    "name": "depot-pli.pdf",
+    "url": "https://www.marches-publics.info/kiosque/depot-pli.pdf",
+    "bytes": 1768351
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "119115-2026": {
+  "doc": "https://www.etenders.gov.ie/epps/cft/listContractDocuments.do?resourceId=7547709",
+  "city": "Castlebar",
+  "date": "2026-02-19",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "112959-2026": {
+  "doc": "https://www.simap.ch/fr/redirect?context=eyJwYWdlIjoicHJvamVjdCIsInJvbGUiOm51bGwsIm9yZ0lkIjpudWxsLCJwcm9qZWN0SWQiOiIzNzRmOWEzZi0zZDc5LTQ5MzAtOWI1Mi02NGE5OWU1YjliYzEiLCJsb3RJZCI6bnVsbCwic3Vic2NyaXB0aW9uSWQiOm51bGx9",
+  "city": "Vevey",
+  "date": "2026-02-17",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "100713-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204834",
+  "city": "Ploiesti",
+  "date": "2026-02-12",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "102432-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204830",
+  "city": "Ploiesti",
+  "date": "2026-02-12",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "100068-2026": {
+  "doc": "https://www.dtvp.de/Satellite/notice/CXP4Y8LM58D/documents",
+  "city": "St. Wendel",
+  "date": "2026-02-11",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "HTTP Error 404: Not Found"
+ },
+ "92670-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204706",
+  "city": "Targoviste",
+  "date": "2026-02-09",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "76626-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100204509",
+  "city": "Campia Turzii",
+  "date": "2026-02-03",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "69856-2026": {
+  "doc": "https://zakazky.zdarns.cz/profile_display_2.html",
+  "city": "Žďár nad Sázavou",
+  "date": "2026-01-30",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "51676-2026": {
+  "doc": "https://platformazakupowa.pl/pn/gm_pruszkow",
+  "city": "Pruszków",
+  "date": "2026-01-23",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "37263-2026": {
+  "doc": "https://www.dtvp.de/Satellite/notice/CXP4Y8LM58D/documents",
+  "city": "St. Wendel",
+  "date": "2026-01-19",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "HTTP Error 404: Not Found"
+ },
+ "12176-2026": {
+  "doc": "https://miastobialystok.ezamawiajacy.pl/",
+  "city": "Białystok",
+  "date": "2026-01-09",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "2118-2026": {
+  "doc": "https://ezamowienia.gov.pl/mp-client/search/list/ocds-148610-2856fe76-4d63-4d06-9b44-c7f117e7edb3",
+  "city": "Zielona Góra",
+  "date": "2026-01-05",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "1725-2026": {
+  "doc": "https://miastobialystok.ezamawiajacy.pl/",
+  "city": "Białystok",
+  "date": "2026-01-02",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "870418-2025": {
+  "doc": "https://platformazakupowa.pl/pn/gm_pruszkow",
+  "city": "Pruszków",
+  "date": "2025-12-31",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "859908-2025": {
+  "doc": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jS6rp2EeFAgzjChw4z%2FXvw%3D%3D",
+  "city": "Madrid",
+  "date": "2025-12-24",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "841136-2025": {
+  "doc": "https://mzdtorun.eb2b.com.pl/",
+  "city": "Toruń",
+  "date": "2025-12-18",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "815810-2025": {
+  "doc": "https://miastobialystok.ezamawiajacy.pl/",
+  "city": "Białystok",
+  "date": "2025-12-09",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "813019-2025": {
+  "doc": "http://agysoft.marches-publics.info",
+  "city": "Montlucon",
+  "date": "2025-12-08",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "808218-2025": {
+  "doc": "https://www.acingov.pt/acingovprod/2/zonaPublica/zona_publica_c/donwloadProcedurePiece/OTkwODc1",
+  "city": "Lisboa",
+  "date": "2025-12-05",
+  "files": [
+   {
+    "name": "pecas_procedimento_LDgYT0L3pz.zip",
+    "url": "https://www.acingov.pt/acingovprod/2/zonaPublica/zona_publica_c/donwloadProcedurePiece/OTkwODc1",
+    "bytes": 1592537
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "774952-2025": {
+  "doc": "https://mzdtorun.eb2b.com.pl/",
+  "city": "Toruń",
+  "date": "2025-11-21",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "764195-2025": {
+  "doc": "https://www.etenders.gov.ie/epps/cft/listContractDocuments.do?resourceId=6998457",
+  "city": "Wicklow Town",
+  "date": "2025-11-18",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "731161-2025": {
+  "doc": "https://provia.at",
+  "city": "Wien",
+  "date": "2025-11-05",
+  "files": [
+   {
+    "name": "20220104_Nutzungsbedingungen_V7.pdf",
+    "url": "https://www.provia.at/bieterportal/Service/Dokumente/20220104_Nutzungsbedingungen_V7.pdf",
+    "bytes": 147629
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "721743-2025": {
+  "doc": "https://www.acingov.pt/acingovprod/2/zonaPublica/zona_publica_c/donwloadProcedurePiece/OTkwODc1",
+  "city": "Lisboa",
+  "date": "2025-10-31",
+  "files": [
+   {
+    "name": "pecas_procedimento_IxamzBWqR7.zip",
+    "url": "https://www.acingov.pt/acingovprod/2/zonaPublica/zona_publica_c/donwloadProcedurePiece/OTkwODc1",
+    "bytes": 1592537
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "684620-2025": {
+  "doc": "https://www.subreport.de/E16573574",
+  "city": "Königstein im Taunus",
+  "date": "2025-10-17",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "674430-2025": {
+  "doc": "https://www.tenderarena.cz/profil/detail.jsf?identifikator=dpmcb.cz",
+  "city": "České Budějovice - České Budějovice 6",
+  "date": "2025-10-14",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "672986-2025": {
+  "doc": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1721381",
+  "city": "Paris",
+  "date": "2025-10-14",
+  "files": [
+   {
+    "name": "depot-pli.pdf",
+    "url": "https://www.marches-publics.info/kiosque/depot-pli.pdf",
+    "bytes": 1768351
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "674788-2025": {
+  "doc": "https://www.enarocanje.si/api/datoteka/get?id=NDA0Njc1O09CUi1Wem9yZWMgb2t2aXJuZWdhIHNwb3JhenVtYV9wb3ByLi56aXA",
+  "city": "Kranj",
+  "date": "2025-10-14",
+  "files": [
+   {
+    "name": "OBR-Vzorec okvirnega sporazuma_popr..zip",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=NDA0Njc1O09CUi1Wem9yZWMgb2t2aXJuZWdhIHNwb3JhenVtYV9wb3ByLi56aXA",
+    "bytes": 77935
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "663118-2025": {
+  "doc": "https://www.acingov.pt/acingovprod/2/zonaPublica/zona_publica_c/donwloadProcedurePiece/OTg0NDg2",
+  "city": "Lisboa",
+  "date": "2025-10-09",
+  "files": [
+   {
+    "name": "pecas_procedimento_UApC1AF50r.zip",
+    "url": "https://www.acingov.pt/acingovprod/2/zonaPublica/zona_publica_c/donwloadProcedurePiece/OTg0NDg2",
+    "bytes": 33117537
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "661558-2025": {
+  "doc": "https://www.enarocanje.si/api/datoteka/get?id=NDA0Njc1O09CUi1Wem9yZWMgb2t2aXJuZWdhIHNwb3JhenVtYV9wb3ByLi56aXA",
+  "city": "Kranj",
+  "date": "2025-10-09",
+  "files": [
+   {
+    "name": "OBR-Vzorec okvirnega sporazuma_popr..zip",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=NDA0Njc1O09CUi1Wem9yZWMgb2t2aXJuZWdhIHNwb3JhenVtYV9wb3ByLi56aXA",
+    "bytes": 77935
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "657072-2025": {
+  "doc": "https://www.enarocanje.si/api/datoteka/get?id=Mzk4Mjg3OzAxX0Rva3VtZW50YWNpamEuemlw",
+  "city": "Kranj",
+  "date": "2025-10-07",
+  "files": [
+   {
+    "name": "01_Dokumentacija.zip",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=Mzk4Mjg3OzAxX0Rva3VtZW50YWNpamEuemlw",
+    "bytes": 5674097
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "653362-2025": {
+  "doc": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MGBPxu8Hvd%2Fi0Kd8%2Brcp6w%3D%3D",
+  "city": "Valladolid",
+  "date": "2025-10-06",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "607916-2025": {
+  "doc": "https://www.simap.ch/fr/redirect?context=eyJwYWdlIjoicHJvamVjdCIsInJvbGUiOm51bGwsIm9yZ0lkIjpudWxsLCJwcm9qZWN0SWQiOiI2MzAxOTA3NS04ODhmLTQ4NTAtYWZjYi0zNmU1MDVkYzkzNzciLCJsb3RJZCI6bnVsbCwic3Vic2NyaXB0aW9uSWQiOm51bGx9",
+  "city": "Morges",
+  "date": "2025-09-17",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "597461-2025": {
+  "doc": "https://www.e-licitatie.ro",
+  "city": "Alba Iulia",
+  "date": "2025-09-12",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "586361-2025": {
+  "doc": "https://www.enarocanje.si/api/datoteka/get?id=Mzk4Mjg3OzAxX0Rva3VtZW50YWNpamEuemlw",
+  "city": "Kranj",
+  "date": "2025-09-09",
+  "files": [
+   {
+    "name": "01_Dokumentacija.zip",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=Mzk4Mjg3OzAxX0Rva3VtZW50YWNpamEuemlw",
+    "bytes": 5674097
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "566542-2025": {
+  "doc": "https://toimittaja-asiointi.tampere.fi",
+  "city": "Tampere",
+  "date": "2025-09-01",
+  "files": [],
+  "checked": "2026-12-02",
+  "skipped": [
+   "https://asiointipalveluohje.z6.web.core.windows.net/Toimittajapalvelun ohje.pdf: URL can't contain control characters. '/Toimittajapalvelun ohje.pdf' (found at l"
+  ],
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "554168-2025": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100199517",
+  "city": "Alba Iulia",
+  "date": "2025-08-26",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "551149-2025": {
+  "doc": "https://www.simap.ch/fr/redirect?context=eyJwYWdlIjoicHJvamVjdCIsInJvbGUiOm51bGwsIm9yZ0lkIjpudWxsLCJwcm9qZWN0SWQiOiI4ODJhZGU5Zi0yOWM2LTQ2NzAtYmUwZi1kZmM3NzBiZDI3ZTgiLCJsb3RJZCI6bnVsbCwic3Vic2NyaXB0aW9uSWQiOm51bGx9",
+  "city": "Lausanne",
+  "date": "2025-08-25",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "509605-2025": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100197124",
+  "city": "Curtea de Arges",
+  "date": "2025-08-04",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "501036-2025": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100196796",
+  "city": "Targoviste",
+  "date": "2025-07-31",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "497992-2025": {
+  "doc": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=72580",
+  "city": "Comune di Ottaviano",
+  "date": "2025-07-30",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "489176-2025": {
+  "doc": "https://www.dtvp.de/Satellite/notice/CXP4Y6J5XFF/documents",
+  "city": "Ottersberg",
+  "date": "2025-07-25",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "HTTP Error 404: Not Found"
+ },
+ "480418-2025": {
+  "doc": "https://www.publicprocurement.be/publication-workspaces/adc18156-dd18-49ae-b1a1-aa4d8d075fa2/documents",
+  "city": "Antwerpen",
+  "date": "2025-07-23",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "467919-2025": {
+  "doc": "https://www.simap.ch/de/redirect?context=eyJwYWdlIjoicHJvamVjdCIsInJvbGUiOm51bGwsIm9yZ0lkIjpudWxsLCJwcm9qZWN0SWQiOiI5OGI5NWM5Yi00ZGRiLTRjYTgtYTQwYy0xNTg0YjExNTY5ZDMiLCJsb3RJZCI6bnVsbCwic3Vic2NyaXB0aW9uSWQiOm51bGx9",
+  "city": "Villigen PSI",
+  "date": "2025-07-17",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "463989-2025": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100197124",
+  "city": "Curtea de Arges",
+  "date": "2025-07-16",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "463211-2025": {
+  "doc": "https://www.publicprocurement.be/publication-workspaces/adc18156-dd18-49ae-b1a1-aa4d8d075fa2/documents",
+  "city": "Antwerpen",
+  "date": "2025-07-16",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "461482-2025": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100196796",
+  "city": "Targoviste",
+  "date": "2025-07-15",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "450617-2025": {
+  "doc": "https://s2c.mercell.com/today/161819",
+  "city": "Assen",
+  "date": "2025-07-10",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "HTTP Error 403: Forbidden"
+ },
+ "436317-2025": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100197557",
+  "city": "Calarasi",
+  "date": "2025-07-04",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "427322-2025": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100196587",
+  "city": "Buzau",
+  "date": "2025-07-02",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "415381-2025": {
+  "doc": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=66945",
+  "city": "Provincia di Barletta - Andria - Trani",
+  "date": "2025-06-27",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "413973-2025": {
+  "doc": "https://www.dtvp.de/Satellite/notice/CXP4Y6J5XFF/documents",
+  "city": "Ottersberg",
+  "date": "2025-06-26",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "HTTP Error 404: Not Found"
+ },
+ "410115-2025": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100197124",
+  "city": "Curtea de Arges",
+  "date": "2025-06-25",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "410129-2025": {
+  "doc": "https://www.publicprocurement.be/publication-workspaces/adc18156-dd18-49ae-b1a1-aa4d8d075fa2/documents",
+  "city": "Antwerpen",
+  "date": "2025-06-25",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "387368-2025": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100196796",
+  "city": "Targoviste",
+  "date": "2025-06-16",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "379188-2025": {
+  "doc": "https://www.e-licitatie.ro",
+  "city": "Buzau",
+  "date": "2025-06-12",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "369971-2025": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100196587",
+  "city": "Buzau",
+  "date": "2025-06-10",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "362766-2025": {
+  "doc": "https://www.tenderned.nl/aankondigingen/overzicht/381349",
+  "city": "UTRECHT",
+  "date": "2025-06-05",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "364395-2025": {
+  "doc": "https://www.publicprocurement.be/publication-workspaces/adc18156-dd18-49ae-b1a1-aa4d8d075fa2/documents",
+  "city": "Antwerpen",
+  "date": "2025-06-05",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "353987-2025": {
+  "doc": "https://piattaforma.asmecomm.it/gare/dettaglio.php?codice=66945",
+  "city": "Provincia di Barletta - Andria - Trani",
+  "date": "2025-06-02",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "344915-2025": {
+  "doc": "https://vergabeportal-bw.de/Satellite/notice/CXRAY6GYHB0/documents",
+  "city": "Memmingen",
+  "date": "2025-05-28",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "HTTP Error 404: Not Found"
+ },
+ "345209-2025": {
+  "doc": "https://www.tenderned.nl/aankondigingen/overzicht/380457",
+  "city": "UTRECHT",
+  "date": "2025-05-28",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "341195-2025": {
+  "doc": "https://www.achatpublic.com/sdm/ent2/gen/index.jsp",
+  "city": "Garges lès gonesse",
+  "date": "2025-05-27",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "338915-2025": {
+  "doc": "https://zakazky.pmdp.cz/",
+  "city": "Plzeň",
+  "date": "2025-05-26",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "318771-2025": {
+  "doc": "https://www.enarocanje.si/api/datoteka/get?id=Mzc1Mzc0OzAxX0Rva3VtZW50YWNpamEuemlw",
+  "city": "Škofja Loka",
+  "date": "2025-05-19",
+  "files": [
+   {
+    "name": "01_Dokumentacija.zip",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=Mzc1Mzc0OzAxX0Rva3VtZW50YWNpamEuemlw",
+    "bytes": 3229831
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "311824-2025": {
+  "doc": "https://www.publicprocurement.be/publication-workspaces/adc18156-dd18-49ae-b1a1-aa4d8d075fa2/documents",
+  "city": "Antwerpen",
+  "date": "2025-05-15",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "307245-2025": {
+  "doc": "https://profily.proebiz.com/profile/00284891",
+  "city": "Hodonín",
+  "date": "2025-05-13",
+  "files": [
+   {
+    "name": "manual.pdf",
+    "url": "https://store.proebiz.com/docs/profily-zadavatelu/cs/manual.pdf",
+    "bytes": 1637121
+   },
+   {
+    "name": "Prohlaseni_o_pristupnosti_PROFILY.pdf",
+    "url": "https://store.proebiz.com/docs/profily-zadavatelu/cs/Prohlaseni_o_pristupnosti_PROFILY.pdf",
+    "bytes": 42697
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "259506-2025": {
+  "doc": "https://landsalzburg.vergabeportal.at/Detail/212135",
+  "city": "Salzburg",
+  "date": "2025-04-22",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "225320-2025": {
+  "doc": "https://www.tenderned.nl/aankondigingen/overzicht/373848",
+  "city": "UTRECHT",
+  "date": "2025-04-08",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "220633-2025": {
+  "doc": "https://www.dtvp.de/Satellite/notice/CXP4Y6J5E5S/documents",
+  "city": "Ottersberg",
+  "date": "2025-04-07",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "HTTP Error 404: Not Found"
+ },
+ "200808-2025": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100191741",
+  "city": "Arad",
+  "date": "2025-03-28",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "198686-2025": {
+  "doc": "https://cloud.3p.eu/Downloads/1/889/BQ/2024",
+  "city": "Brussel",
+  "date": "2025-03-27",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "197208-2025": {
+  "doc": "https://www.marches-securises.fr",
+  "city": "Besancon",
+  "date": "2025-03-27",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "194429-2025": {
+  "doc": "https://cloud.3p.eu/Downloads/1/397/104/2025",
+  "city": "Leuven",
+  "date": "2025-03-26",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "190406-2025": {
+  "doc": "https://cloud.3p.eu/Downloads/1/889/BQ/2024",
+  "city": "Brussel",
+  "date": "2025-03-25",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "179030-2025": {
+  "doc": "https://zakazky.pmdp.cz/vz00000413",
+  "city": "Plzeň",
+  "date": "2025-03-19",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "173736-2025": {
+  "doc": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aGd304zI2ZnN3k3tjedSGw%3D%3D",
+  "city": "San Vicente Raspeig (Alicante)",
+  "date": "2025-03-18",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "167083-2025": {
+  "doc": "https://www.etenders.gov.ie/epps/cft/listContractDocuments.do?resourceId=5285371",
+  "city": "Dublin",
+  "date": "2025-03-14",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "150191-2025": {
+  "doc": "https://community.vortal.biz/public/",
+  "city": "Lisboa",
+  "date": "2025-03-07",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "141596-2025": {
+  "doc": "https://cloud.3p.eu/Downloads/1/397/104/2025",
+  "city": "Leuven",
+  "date": "2025-03-04",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "139012-2025": {
+  "doc": "https://www.dtvp.de/Satellite/notice/CXP4Y6J5E5S/documents",
+  "city": "Ottersberg",
+  "date": "2025-03-03",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "HTTP Error 404: Not Found"
+ },
+ "136948-2025": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100191741",
+  "city": "Arad",
+  "date": "2025-03-03",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "136186-2025": {
+  "doc": "https://ezamowienia.gov.pl/mp-client/search/list/ocds-148610-1cd5c38a-42cc-4e23-ac73-99821ee9312c",
+  "city": "Zielona Góra",
+  "date": "2025-02-28",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "121068-2025": {
+  "doc": "https://cloud.3p.eu/Downloads/1/889/BQ/2024",
+  "city": "Brussel",
+  "date": "2025-02-24",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "109388-2025": {
+  "doc": "http://www.marches-publics.info/accueil.htm",
+  "city": "Riom cedex",
+  "date": "2025-02-18",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "98921-2025": {
+  "doc": "https://portal.smartpzp.pl/umw",
+  "city": "Wrocław",
+  "date": "2025-02-13",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "94902-2025": {
+  "doc": "https://www.etenders.gov.ie/epps/dps/listDPSContractDocuments.do?resourceId=5093914",
+  "city": "Dublin",
+  "date": "2025-02-12",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "90088-2025": {
+  "doc": "https://zakazky.trebic.cz/",
+  "city": "Třebíč - Vnitřní Město",
+  "date": "2025-02-10",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "67369-2025": {
+  "doc": "https://tendsign.com/doc.aspx?MeFormsNoticeId=40517",
+  "city": "Stavanger",
+  "date": "2025-01-31",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "68096-2025": {
+  "doc": "https://community.vortal.biz/public/",
+  "city": "Lisboa",
+  "date": "2025-01-31",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "62151-2025": {
+  "doc": "https://www.vergabe.metropoleruhr.de/VMPSatellite/notice/CXS0Y5PYTRPBZYV6/documents",
+  "city": "Essen",
+  "date": "2025-01-29",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "HTTP Error 404: Not Found"
+ },
+ "55578-2025": {
+  "doc": "https://zakazky.jihlava.cz/vz00000124",
+  "city": "Jihlava",
+  "date": "2025-01-27",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "50663-2025": {
+  "doc": "https://zakazky.trebic.cz/",
+  "city": "Třebíč - Vnitřní Město",
+  "date": "2025-01-24",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "38595-2025": {
+  "doc": "https://portal.smartpzp.pl/umw",
+  "city": "Wrocław",
+  "date": "2025-01-20",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "799968-2024": {
+  "doc": "https://portal.smartpzp.pl/umw",
+  "city": "Wrocław",
+  "date": "2024-12-31",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "797695-2024": {
+  "doc": "https://community.vortal.biz/public/",
+  "city": "Lisboa",
+  "date": "2024-12-30",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "789969-2024": {
+  "doc": "https://ekr.gov.hu/portal/kozbeszerzes/eljarasok/EKR001952472024/reszletek",
+  "city": "Budapest",
+  "date": "2024-12-23",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "782337-2024": {
+  "doc": "https://tendsign.com/doc.aspx?MeFormsNoticeId=40517",
+  "city": "Stavanger",
+  "date": "2024-12-20",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "775334-2024": {
+  "doc": "https://mzdtorun.eb2b.com.pl/",
+  "city": "Toruń",
+  "date": "2024-12-18",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "770821-2024": {
+  "doc": "https://ekr.gov.hu/portal/kozbeszerzes/eljarasok/EKR001952472024/reszletek",
+  "city": "Budapest",
+  "date": "2024-12-17",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "760407-2024": {
+  "doc": "https://zakazky.zdarns.cz/profile_display_2.html",
+  "city": "Žďár nad Sázavou - Žďár nad Sázavou 1",
+  "date": "2024-12-12",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "755319-2024": {
+  "doc": "https://www.achatpublic.com/sdm/ent2/gen/index.jsp",
+  "city": "Garges lès gonesse",
+  "date": "2024-12-11",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "733866-2024": {
+  "doc": "https://incm.pt",
+  "city": "Lisboa",
+  "date": "2024-12-02",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "718858-2024": {
+  "doc": "https://www.publicprocurement.be/publication-workspaces/1493af26-8d78-4780-b840-f2beb9492ede/documents",
+  "city": "Antwerpen",
+  "date": "2024-11-25",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "700166-2024": {
+  "doc": "https://ekr.gov.hu/portal/kozbeszerzes/eljarasok/EKR001952472024/reszletek",
+  "city": "Budapest",
+  "date": "2024-11-18",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "659091-2024": {
+  "doc": "https://tarjouspalvelu.fi/hkl?id=518842&tpk=2f083d28-7009-47e1-a7e5-a1a31359c61b",
+  "city": "Helsinki",
+  "date": "2024-10-30",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "652799-2024": {
+  "doc": "https://mzdtorun.eb2b.com.pl/",
+  "city": "Toruń",
+  "date": "2024-10-28",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "650702-2024": {
+  "doc": "https://www.publicprocurement.be/publication-workspaces/1493af26-8d78-4780-b840-f2beb9492ede/documents",
+  "city": "Antwerpen",
+  "date": "2024-10-25",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "650373-2024": {
+  "doc": "https://zakazky.koprivnice.cz",
+  "city": "Kopřivnice",
+  "date": "2024-10-25",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "620111-2024": {
+  "doc": "https://www.marches-securises.fr",
+  "city": "Le Port",
+  "date": "2024-10-14",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "608061-2024": {
+  "doc": "https://mzdtorun.eb2b.com.pl/",
+  "city": "Toruń",
+  "date": "2024-10-09",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "595951-2024": {
+  "doc": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1518809",
+  "city": "Vienne",
+  "date": "2024-10-03",
+  "files": [
+   {
+    "name": "depot-pli.pdf",
+    "url": "https://www.marches-publics.info/kiosque/depot-pli.pdf",
+    "bytes": 1768351
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "545953-2024": {
+  "doc": "https://cloud.3p.eu/Downloads/1/363/104/2024",
+  "city": "Leuven",
+  "date": "2024-09-11",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "538258-2024": {
+  "doc": "https://cloud.3p.eu/Downloads/1/363/104/2024",
+  "city": "Leuven",
+  "date": "2024-09-09",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "511451-2024": {
+  "doc": "https://www.egordion.cz/nabidkaGORDION/profilPlzen",
+  "city": "Plzeň",
+  "date": "2024-08-26",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "506745-2024": {
+  "doc": "https://kymamobilita.traspare.com/",
+  "city": "via Cesare Battisti 657 74121 TARANTO",
+  "date": "2024-08-23",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "508364-2024": {
+  "doc": "https://kymamobilita.traspare.com/",
+  "city": "via Cesare Battisti 657 74121 TARANTO",
+  "date": "2024-08-23",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "505930-2024": {
+  "doc": "https://cloud.3p.eu/Downloads/1/363/104/2024",
+  "city": "Leuven",
+  "date": "2024-08-23",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "493759-2024": {
+  "doc": "https://cloud.3p.eu/Downloads/1/363/104/2024",
+  "city": "Leuven",
+  "date": "2024-08-16",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "475368-2024": {
+  "doc": "https://incm.pt",
+  "city": "Lisboa",
+  "date": "2024-08-07",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "469817-2024": {
+  "doc": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1473966",
+  "city": "Annecy",
+  "date": "2024-08-05",
+  "files": [
+   {
+    "name": "depot-pli.pdf",
+    "url": "https://www.marches-publics.info/kiosque/depot-pli.pdf",
+    "bytes": 1768351
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "465811-2024": {
+  "doc": "https://rtcr.e-marchespublics.com/pack/annonce_marche_public_1370_1037147.html",
+  "city": "LAGORD",
+  "date": "2024-08-02",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "463366-2024": {
+  "doc": "https://tenderarena.cz/dodavatel/zakazka/722988",
+  "city": "Ostrava - Moravská Ostrava",
+  "date": "2024-08-01",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "464937-2024": {
+  "doc": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1508365",
+  "city": "Saint-Louis",
+  "date": "2024-08-01",
+  "files": [
+   {
+    "name": "depot-pli.pdf",
+    "url": "https://www.marches-publics.info/kiosque/depot-pli.pdf",
+    "bytes": 1768351
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "455926-2024": {
+  "doc": "https://www.egordion.cz/nabidkaGORDION/profilPlzen",
+  "city": "Plzeň",
+  "date": "2024-07-30",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "436720-2024": {
+  "doc": "https://www.marches-securises.fr",
+  "city": "Le Port",
+  "date": "2024-07-22",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "427674-2024": {
+  "doc": "https://www.marche-publics.gouv.fr",
+  "city": "Grenoble",
+  "date": "2024-07-17",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "<urlopen error [Errno -5] No address associated with hostname>"
+ },
+ "424511-2024": {
+  "doc": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1496928",
+  "city": "Arras",
+  "date": "2024-07-16",
+  "files": [
+   {
+    "name": "depot-pli.pdf",
+    "url": "https://www.marches-publics.info/kiosque/depot-pli.pdf",
+    "bytes": 1768351
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "415215-2024": {
+  "doc": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=D2Ulc3SL8hfjHF5qKI4aaw%3D%3D",
+  "city": "A Coruña",
+  "date": "2024-07-11",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "413303-2024": {
+  "doc": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1473966",
+  "city": "Annecy",
+  "date": "2024-07-10",
+  "files": [
+   {
+    "name": "depot-pli.pdf",
+    "url": "https://www.marches-publics.info/kiosque/depot-pli.pdf",
+    "bytes": 1768351
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "404850-2024": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100181961",
+  "city": "Cluj-Napoca",
+  "date": "2024-07-08",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "396337-2024": {
+  "doc": "https://www.staatsanzeiger-eservices.de/aJs/EFormsBekVuUrl?z_param=296623",
+  "city": "Fürstenfeldbruck",
+  "date": "2024-07-03",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "364004-2024": {
+  "doc": "https://www.achatpublic.com",
+  "city": "Tours",
+  "date": "2024-06-19",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "351452-2024": {
+  "doc": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1481445",
+  "city": "Cergy-Pontoise",
+  "date": "2024-06-14",
+  "files": [
+   {
+    "name": "depot-pli.pdf",
+    "url": "https://www.marches-publics.info/kiosque/depot-pli.pdf",
+    "bytes": 1768351
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "350912-2024": {
+  "doc": "https://marches-publics.info/accueil.htm",
+  "city": "Arras cedex",
+  "date": "2024-06-13",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "347130-2024": {
+  "doc": "https://www.enarocanje.si/api/datoteka/get?id=Mjg5MDQzO1BvcHJhdmVrIHJhenBpc25lIGRva3VtZW50YWNpamVfMTEuNi4yMDI0LnppcA",
+  "city": "Celje",
+  "date": "2024-06-12",
+  "files": [
+   {
+    "name": "Popravek razpisne dokumentacije_11.6.2024.zip",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=Mjg5MDQzO1BvcHJhdmVrIHJhenBpc25lIGRva3VtZW50YWNpamVfMTEuNi4yMDI0LnppcA",
+    "bytes": 69099
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "319064-2024": {
+  "doc": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1473966",
+  "city": "Annecy",
+  "date": "2024-05-30",
+  "files": [
+   {
+    "name": "depot-pli.pdf",
+    "url": "https://www.marches-publics.info/kiosque/depot-pli.pdf",
+    "bytes": 1768351
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "312310-2024": {
+  "doc": "https://www.publicprocurement.be/publication-workspaces/fe6987a8-c187-418c-826c-0c0c3bfb4df5/documents",
+  "city": "Asse",
+  "date": "2024-05-28",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "302823-2024": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100180296",
+  "city": "Constanta",
+  "date": "2024-05-23",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "299245-2024": {
+  "doc": "https://www.enarocanje.si/api/datoteka/get?id=Mjg0NjA4O1JhenBpc25hIGRva3VtZW50YWNpamEuemlw",
+  "city": "Celje",
+  "date": "2024-05-22",
+  "files": [
+   {
+    "name": "Razpisna dokumentacija.zip",
+    "url": "https://www.enarocanje.si/api/datoteka/get?id=Mjg0NjA4O1JhenBpc25hIGRva3VtZW50YWNpamEuemlw",
+    "bytes": 1170122
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "285115-2024": {
+  "doc": "http://www.marches-publics.info",
+  "city": "Montargis",
+  "date": "2024-05-15",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "282913-2024": {
+  "doc": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1465475",
+  "city": "Montpellier",
+  "date": "2024-05-14",
+  "files": [
+   {
+    "name": "depot-pli.pdf",
+    "url": "https://www.marches-publics.info/kiosque/depot-pli.pdf",
+    "bytes": 1768351
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "278457-2024": {
+  "doc": "https://www.vhodne-uverejneni.cz/profil/statutarni-mesto-mlada-boleslav",
+  "city": "Mladá Boleslav",
+  "date": "2024-05-13",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "<urlopen error timed out>"
+ },
+ "273358-2024": {
+  "doc": "https://www.publicprocurement.be/publication-workspaces/fe6987a8-c187-418c-826c-0c0c3bfb4df5/documents",
+  "city": "Asse",
+  "date": "2024-05-08",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "268639-2024": {
+  "doc": "https://www.egordion.cz/nabidkaGORDION/profilPlzen",
+  "city": "Plzeň - Vnitřní Město",
+  "date": "2024-05-07",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "260737-2024": {
+  "doc": "https://www.had.de/NetServer/TenderingProcedureDetails?function=_Details&TenderOID=54321-Tender-18f2e38f2bb-1db2107fcfdbe1b8",
+  "city": "Fulda",
+  "date": "2024-05-02",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "250538-2024": {
+  "doc": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cSuWYycJYXoUqXM96WStVA%3D%3D",
+  "city": "Felanitx",
+  "date": "2024-04-26",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "251382-2024": {
+  "doc": "https://www.etenders.gov.ie/epps/cft/listContractDocuments.do?resourceId=3471603",
+  "city": "Dublin",
+  "date": "2024-04-26",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "251893-2024": {
+  "doc": "https://www.etenders.gov.ie/epps/cft/listContractDocuments.do?resourceId=3470984",
+  "city": "Dublin",
+  "date": "2024-04-26",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "235188-2024": {
+  "doc": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/625e3481-59e8-4857-89f5-5f4182381611-CN?#anchorDocuments",
+  "city": "Brussels",
+  "date": "2024-04-22",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "228892-2024": {
+  "doc": "https://www.dtvp.de/Satellite/notice/CXP4DBQHFF8/documents",
+  "city": "Bremen",
+  "date": "2024-04-18",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "HTTP Error 404: Not Found"
+ },
+ "229763-2024": {
+  "doc": "https://www.mpe76.fr",
+  "city": "Rouen",
+  "date": "2024-04-18",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "221502-2024": {
+  "doc": "https://start.toscana.it",
+  "city": "Siena",
+  "date": "2024-04-15",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+ },
+ "216717-2024": {
+  "doc": "https://www.egordion.cz/nabidkaGORDION/profilPlzen",
+  "city": "Plzeň - Vnitřní Město",
+  "date": "2024-04-12",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "215127-2024": {
+  "doc": "https://www.dtvp.de/Satellite/notice/CXP4Y6JH9LS/documents",
+  "city": "Ottersberg",
+  "date": "2024-04-11",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "HTTP Error 404: Not Found"
+ },
+ "213137-2024": {
+  "doc": "https://vergabe.duesseldorf.de/NetServer/TenderingProcedureDetails?function=_Details&TenderOID=54321-Tender-18ec1bfc3fa-48c1719b6d145471",
+  "city": "Düsseldorf",
+  "date": "2024-04-11",
+  "files": [],
+  "checked": "2026-12-02",
+  "skipped": [
+   "https://www.duesseldorf.de/fileadmin/Amt41-Zoll/kulturamt/pdf/dartnews.pdf: HTTP Error 404: Not Found"
+  ],
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "213529-2024": {
+  "doc": "https://ausschreibung.halle.de/NetServer/TenderingProcedureDetails?function=_Details&TenderOID=54321-Tender-18ec63d6097-4224292454e3290e",
+  "city": "Halle (Saale)",
+  "date": "2024-04-11",
+  "files": [
+   {
+    "name": "hinweistext_stadt_halle.pdf",
+    "url": "https://ausschreibung.halle.de/NetServer/download/hinweistext_stadt_halle.pdf",
+    "bytes": 61241
+   }
+  ],
+  "checked": "2026-12-02",
+  "status": "downloaded"
+ },
+ "166426-2024": {
+  "doc": "https://www.mpe76.fr",
+  "city": "Rouen",
+  "date": "2024-03-20",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "162894-2024": {
+  "doc": "https://www.dtvp.de/Satellite/notice/CXP4Y6JH9LS/documents",
+  "city": "Ottersberg",
+  "date": "2024-03-19",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "HTTP Error 404: Not Found"
+ },
+ "159235-2024": {
+  "doc": "https://www.staatsanzeiger-eservices.de/aJs /EFormsBekVuUrl?z_param=287727",
+  "city": "Fürstenfeldbruck",
+  "date": "2024-03-15",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "URL can't contain control characters. '/aJs /EFormsBekVuUrl?z_param=287727' (found at least ' ')"
+ },
+ "133972-2024": {
+  "doc": "https://tarjouspalvelu.fi/hsl?id=497934&tpk=7e60c9ba-4b0b-4bb3-ad44-44d15ca953d8",
+  "city": "HSL",
+  "date": "2024-03-05",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "123053-2024": {
+  "doc": "https://ezamowienia.gov.pl/mp-client/search/list/ocds-148610-48bae6b4-c00d-11ee-bbfa-e29e26ebc6e1",
+  "city": "Częstochowa",
+  "date": "2024-02-28",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "113666-2024": {
+  "doc": "http://www.megalis.bretagne.bzh",
+  "city": "RENNES",
+  "date": "2024-02-23",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "error",
+  "note": "<urlopen error timed out>"
+ },
+ "115050-2024": {
+  "doc": "https://ezamowienia.gov.pl/mp-client/search/list/ocds-148610-7d56a592-d09c-11ee-a3b5-e25d731b0da9",
+  "city": "Zielona Góra",
+  "date": "2024-02-23",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "102091-2024": {
+  "doc": "https://tarjouspalvelu.fi/luhva?id=497613&tpk=8df62f0a-c944-4e2a-9daf-a182f5b2a04c",
+  "city": "PL 33 Länsi-Uudenmaan hyvinvointialue",
+  "date": "2024-02-19",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "101739-2024": {
+  "doc": "https://www.staatsanzeiger-eservices.de/aJs/EFormsBekVuUrl?z_param=287727",
+  "city": "Fürstenfeldbruck",
+  "date": "2024-02-19",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "95813-2024": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100174855",
+  "city": "Focsani",
+  "date": "2024-02-15",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "67399-2024": {
+  "doc": "https://www.subreport.de/E87998589",
+  "city": "Fürstenfeldbruck",
+  "date": "2024-02-01",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "66765-2024": {
+  "doc": "https://ezamowienia.gov.pl/mp-client/search/list/ocds-148610-48bae6b4-c00d-11ee-bbfa-e29e26ebc6e1",
+  "city": "Częstochowa",
+  "date": "2024-02-01",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "48293-2024": {
+  "doc": "http://www.simap.ch/shabforms/servlet/Search?NOTICE_NR=1390549",
+  "city": "Chur",
+  "date": "2024-01-24",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "32202-2024": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100174855",
+  "city": "Focsani",
+  "date": "2024-01-17",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "26967-2024": {
+  "doc": "https://ezamowienia.gov.pl/mp-client/search/list/ocds-148610-af2204e6-98ec-11ee-ba3b-4e891c384685",
+  "city": "Koszalin",
+  "date": "2024-01-15",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "23386-2024": {
+  "doc": "https://publicprocurement.be/",
+  "city": "Zellik",
+  "date": "2024-01-12",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "10890-2024": {
+  "doc": "http://www.deutsche-evergabe.de/dashboards/dashboard_off/4ce26142-a9d4-4731-a0ae-c92e290b2d69",
+  "city": "Braunschweig",
+  "date": "2024-01-08",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "795035-2023": {
+  "doc": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3YLWv1vb0dCP66GS%2BONYvQ%3D%3D",
+  "city": "Castellón de la Plana",
+  "date": "2023-12-29",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "761669-2023": {
+  "doc": "https://ezamowienia.gov.pl/mp-client/search/list/ocds-148610-af2204e6-98ec-11ee-ba3b-4e891c384685",
+  "city": "Koszalin",
+  "date": "2023-12-15",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "710779-2023": {
+  "doc": "https://www.publicprocurement.be/publication-workspaces/67a8fd6f-d7a4-4048-b053-5b2df3390f6c/documents",
+  "city": "Assebroek",
+  "date": "2023-11-22",
+  "files": [],
+  "checked": "2026-12-02",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ }
+}
