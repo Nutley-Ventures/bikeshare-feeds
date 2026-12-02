@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-01T09:14Z",
- "since": "2026-11-10",
+ "updatedAt": "2026-12-02T09:13Z",
+ "since": "2026-11-11",
  "sources": {
   "uk-fts": {
    "ok": true,
-   "found": 0,
-   "at": "2026-12-01T09:14Z",
-   "secs": 8
+   "found": 1,
+   "at": "2026-12-02T09:13Z",
+   "secs": 22
   },
   "uk-cf": {
    "ok": true,
@@ -24,9 +24,9 @@
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-01T09:14Z",
-   "found": 1,
-   "secs": 448
+   "at": "2026-12-02T09:13Z",
+   "found": 0,
+   "secs": 433
   },
   "co-secop": {
    "ok": true,
@@ -50,20 +50,34 @@
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-01T09:14Z",
+   "at": "2026-12-02T09:13Z",
    "found": 2,
-   "secs": 588
+   "secs": 488
   }
  },
  "state": {
   "br-pncp": {
-   "next_page": 198
+   "next_page": 211
   },
   "es-place": {
    "done_to": "2026-11-29"
   }
  },
  "notices": [
+  {
+   "src": "uk-fts",
+   "id": "uk-fts:ocds-h6vhtk-06f54f",
+   "date": "2026-12-01",
+   "title": "Office for Students: Bristol Office Cleaning",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113806-2026",
+   "buyer": "Office for Students",
+   "cc": "GBR",
+   "value": 290000.0,
+   "cur": "GBP",
+   "type": "award",
+   "text": "The requirement is for a Single Contractor to provide a cleaning service that maintains a safe, comfortable and hygienic environment for the OfS’s staff and visitors for the Bristol Office. The requirements include General Cleaning, Window Cleaning (Internal & External), External Cleaning Services (",
+   "seen": "2026-11-25T11:43Z"
+  },
   {
    "src": "es-place",
    "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21027166",
@@ -457,20 +471,6 @@
    "type": "tender",
    "text": "Id licitación: 04101/2026/148-SEROB; Órgano de Contratación: Concejalía Delegada de Contratación del Ajuntament de València; Importe: 23641.9 EUR; Estado: EV",
    "seen": "2026-11-30T04:34Z"
-  },
-  {
-   "src": "uk-fts",
-   "id": "uk-fts:ocds-h6vhtk-06f54f",
-   "date": "2026-11-25",
-   "title": "Office for Students: Bristol Office Cleaning",
-   "url": "https://www.find-tender.service.gov.uk/Notice/111533-2026",
-   "buyer": "Office for Students",
-   "cc": "GBR",
-   "value": 290000.0,
-   "cur": "GBP",
-   "type": "award",
-   "text": "The requirement is for a Single Contractor to provide a cleaning service that maintains a safe, comfortable and hygienic environment for the OfS’s staff and visitors for the Bristol Office. The requirements include General Cleaning, Window Cleaning (Internal & External), External Cleaning Services (",
-   "seen": "2026-11-25T11:43Z"
   },
   {
    "src": "uk-fts",
