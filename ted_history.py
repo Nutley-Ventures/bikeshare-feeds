@@ -68,7 +68,10 @@ EXTRA = ["description-lot", "description-proc", "title-lot", "title-proc", "buye
          "award-criterion-number-weight-lot", "award-criterion-number-fixed-lot", "award-criterion-number-threshold-lot",
          "award-criteria-order-justification-lot", "award-criterion-type-part", "award-criterion-name-part", "award-criterion-number-part",
          # where the tender documents are (eForms BT-15 and BT-615)
-         "document-url-lot", "document-url-part", "document-restricted-url-lot", "document-restricted-url-part"]
+         "document-url-lot", "document-url-part", "document-restricted-url-lot", "document-restricted-url-part",
+         # award results: bids received (BT-759/760), winner's rank, tender values per bidder, award decision date
+         "received-submissions-type-val", "received-submissions-type-code", "tender-rank", "winner-decision-date",
+         "winner-selection-status", "organisation-country-tenderer", "tender-value-highest", "tender-value-lowest"]
 CRIT = [f for f in EXTRA if "award-criteri" in f]
 
 
@@ -179,6 +182,13 @@ def tidy(n, label):
         "hits": [label],
         "docs": first(n.get("document-url-lot")) or first(n.get("document-url-part")),
         "docsLogin": first(n.get("document-restricted-url-lot")) or first(n.get("document-restricted-url-part")),
+        "bids": n.get("received-submissions-type-val"),
+        "bidsKind": n.get("received-submissions-type-code"),
+        "rank": n.get("tender-rank"),
+        "decided": str(first(n.get("winner-decision-date")) or "")[:10] or None,
+        "bidLow": num(n.get("tender-value-lowest")),
+        "bidHigh": num(n.get("tender-value-highest")),
+        "winnerCc": n.get("organisation-country-tenderer") or n.get("winner-country"),
         "crit": {k.replace("award-criterion-", "").replace("award-criteria-", ""): n.get(k) for k in CRIT if n.get(k) not in (None, "", [], {})} or None,
     }
     return {k: v for k, v in rec.items() if v not in (None, "", [])}
