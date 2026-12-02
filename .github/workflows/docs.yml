@@ -1,0 +1,38 @@
+name: Tender documents (public downloads)
+
+on:
+  workflow_dispatch: {}     # adds a "Run workflow" button
+  schedule:
+    - cron: "17 3 * * 1"    # Mondays 03:17 UTC, after Sunday's tender history refresh
+  push:
+    branches: [main]
+    paths: ["fetch_docs.py", ".github/workflows/docs.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: docs
+  cancel-in-progress: false
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the documents branch (created on first run)
+        run: |
+          git fetch origin tender-docs:tender-docs 2>/dev/null && git worktree add store tender-docs || {
+            git worktree add --detach store && cd store && git checkout --orphan tender-docs && git rm -rfq . ; }
+      - name: Download public tender documents
+        run: python3 -u fetch_docs.py
+      - name: Save to the tender-docs branch
+        run: |
+          cd store
+          git config user.name "bikeshare-feeds bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A docs
+          git diff --cached --quiet && exit 0
+          git commit -qm "Tender documents $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push origin tender-docs
