@@ -1,14 +1,14 @@
 {
- "updatedAt": "2026-11-17T13:06Z",
+ "updatedAt": "2026-12-02T06:30Z",
  "sources": {
   "wikipedia-en-list-of-bicycle-sharing-systems": {
    "ok": true,
-   "chars": 397845,
-   "revid": 1385936690
+   "chars": 399404,
+   "revid": 1388475958
   },
   "wikidata": {
    "ok": false,
-   "error": "HTTP Error 504: Gateway Timeout"
+   "error": "HTTP Error 500: Internal Server Error"
   }
  },
  "classes": [
