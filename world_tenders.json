@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-03T09:21Z",
- "since": "2026-11-12",
+ "updatedAt": "2026-12-04T08:09Z",
+ "since": "2026-11-13",
  "sources": {
   "uk-fts": {
    "ok": true,
-   "found": 1,
-   "at": "2026-12-03T09:21Z",
-   "secs": 30
+   "found": 4,
+   "at": "2026-12-04T08:09Z",
+   "secs": 26
   },
   "uk-cf": {
    "ok": true,
@@ -24,9 +24,9 @@
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-03T09:21Z",
+   "at": "2026-12-04T08:09Z",
    "found": 0,
-   "secs": 441
+   "secs": 443
   },
   "co-secop": {
    "ok": true,
@@ -50,20 +50,63 @@
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-03T09:21Z",
-   "found": 2,
-   "secs": 423
+   "at": "2026-12-04T08:09Z",
+   "found": 3,
+   "secs": 512
   }
  },
  "state": {
   "br-pncp": {
-   "next_page": 251
+   "next_page": 269
   },
   "es-place": {
    "done_to": "2026-11-29"
   }
  },
  "notices": [
+  {
+   "src": "uk-fts",
+   "id": "uk-fts:ocds-h6vhtk-07ca80",
+   "date": "2026-12-03",
+   "title": "Bikeability Contract",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114796-2026",
+   "buyer": "North Northamptonshire Council",
+   "cc": "GBR",
+   "value": 1500000.0,
+   "cur": "GBP",
+   "deadline": "2027-02-03",
+   "type": "planning",
+   "text": "Bikeability is 'cycling proficiency' for the 21st century, designed to give the next generation the skills and confidence to ride their bikes on today's roads. It is a national scheme, funded by the Department for Transport and run to national standards. There are three Bikeability levels, with each",
+   "seen": "2026-12-04T08:09Z"
+  },
+  {
+   "src": "uk-fts",
+   "id": "uk-fts:ocds-h6vhtk-07ca38",
+   "date": "2026-12-03",
+   "title": "Design, host, operate and support a managed services platform for the delivery and administration of seatbelt and bicycle offence courses.",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114664-2026",
+   "buyer": "UKROED LIMITED",
+   "cc": "GBR",
+   "value": 450000.0,
+   "cur": "GBP",
+   "type": "planning",
+   "text": "The appointed supplier will be required to design, host, operate and support a managed services platform for the delivery and administration of seatbelt and bicycle offence courses. The service must support online delivery and non-digital alternatives, including telephone completion and professional",
+   "seen": "2026-12-04T08:09Z"
+  },
+  {
+   "src": "uk-fts",
+   "id": "uk-fts:ocds-h6vhtk-06b4e1",
+   "date": "2026-12-03",
+   "title": "Supply of Fitness Equipment",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114612-2026",
+   "buyer": "South Wales Fire and Rescue Service",
+   "cc": "GBR",
+   "value": 30000.0,
+   "cur": "GBP",
+   "type": "award",
+   "text": "This tender was run for the provision of fitness equipment. The tender was split into the following Lots: Lot 1 - Treadmills Lot 2 - Rowing Machines Lot 3 - Upright Exercise Bikes Lot 4 - Floor Mounted Ski Machine Lot 5 - Air Bikes Lot 6 - Strength Equipment Lot 7 - Ancillary Equipment Suppliers wer",
+   "seen": "2026-12-04T08:09Z"
+  },
   {
    "src": "fr-boamp",
    "id": "fr-boamp:26-116222",
@@ -230,6 +273,20 @@
    "type": "tender",
    "text": "Die Maßnahme betrifft die Liegenschaft Klaus-Groth-Straße 17-27 im Nord-Osten der Stadt Lüneburg, die im Besitz der Bundesanstalt für Immobilienaufgaben ist. Die gesamte Baumaßnahme hat eine Fläche von ca. 6.270 qm und erstreckt sich über die Flurstücke 8/26, 8/27, 8/28, 8/29 und 8/30. Auf dem Grund",
    "seen": "2026-12-02T11:13Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20234063",
+   "date": "2026-11-30",
+   "title": "Implantación puesta en servicio, gestión y operación para el servicio de préstamos de bicicletas de pedaleo asistido medioambientalmente sostenible en la ciudad de Málaga.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=b9qLLUsHW6N%2FP7lJ7Fu0SA%3D%3D",
+   "cc": "ESP",
+   "value": 2769513628.0,
+   "cur": "EUR",
+   "buyer": "Junta de Gobierno del Ayuntamiento de Málaga",
+   "type": "tender",
+   "text": "Id licitación: 22/26; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Málaga; Importe: 27695136.28 EUR; Estado: EV",
+   "seen": "2026-12-04T08:09Z"
   },
   {
    "src": "de-doe",
