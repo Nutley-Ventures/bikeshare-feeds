@@ -1,5 +1,5 @@
 {
-"updatedAt": "2026-12-02T11:57Z",
+"updatedAt": "2026-12-06T23:23Z",
 "from": "2016",
 "fields": [
 "publication-number",
@@ -57,6 +57,2897 @@
 ],
 "failed": {},
 "notices": [
+{
+"pn": "849681-2026",
+"date": "2026-12-07",
+"title": "Croatia – Bicycles – Sustav dijeljenih bicikala u sklopu ITU projekta \"Unaprjeđenje sustava javnog prijevoza na urbanom području Koprivnica\"",
+"type": "cn-standard",
+"buyer": "GRAD KOPRIVNICA",
+"city": "Koprivnica",
+"cc": "HRV",
+"place": "HR063",
+"cpv": [
+"34430000"
+],
+"value": 646840.0,
+"cur": "EUR",
+"award": 646840.0,
+"awardCur": "EUR",
+"duration": "6 MONTH",
+"framework": "none",
+"nature": "supplies",
+"procedure": "open",
+"deadline": "2026-12-21",
+"desc": "Predmet nabave je uspostava novog sustava javnih bicikala BicKo na području Grada Koprivnice te općina Koprivnički Bregi, Koprivnički Ivanec i Peteranec. Uspostava sustava obuhvaća nabavu, isporuku, montažu, instalaciju, konfiguraciju, testiranje, puštanje u rad, edukaciju operatera i servisnog osoblja te primopredaju cjelovitog i funkcionalnog sustava javnih bicikala. Sustav se uspostavlja na postojećim i novim lokacijama. Na postojećim lokacijama sustava BicKo potrebno je prije postavljanja nove opreme ukloniti postojeću opremu koja je sastavni dio sadašnjeg sustava javnih bicikala, uključujući postojeće pilone, centralne toteme sa LED ekranima, stalke, bicikle i drugu pripadajuću opremu. Postojeći elektroenergetski priključci, kao i nadstrešnice na lokacijama na kojima postoje, ne smatraju se opremom koja se uklanja, već se koriste kao dio postojeće lokacijske infrastrukture ako su tehnički prikladni za novi sustav. Predmet nabave, stoga, obuhvaća uspostavu jedinstvenog novog sustava javnih bicikala na svim predviđenim lokacijama, neovisno o tome radi li se o postojećim lokacijama sustava BicKo ili o novim lokacijama koje se uvode u sustav. Predmet nabave obuhvaća uspostavu novog sustava javnih bicikala na ukupno 21 stanici. Svaka stanica mora biti funkcionalna cjelina koja, ovisno o lokaciji i raspoloživoj infrastrukturi, uključuje potrebnu opremu za preuzimanje, povrat, parkiranje, zaključavanje i, gdje je predviđeno, punjenje električnih bicikala. U okviru sustava potrebno je isporučiti, montirati, instalirati, konfigurirati, testirati i staviti u funkciju 147 standardnih konvencionalnih bicikala s GPS odnosno jednakovrijednim sustavom praćenja, jedan konvencionalni tandem bicikl za dvije osobe s GPS odnosno jednakovrijednim sustavom praćenja te 69 električnih bicikala s GPS odnosno jednakovrijednim sustavom praćenja, 196 stalaka za parkiranje konvencionalnih bicikala, 91 stalak za parkiranje i punjenje električnih bicikala, opremu potrebnu za funkcioniranje stanica, montažu i učvršćenje opreme na prethodno pripremljenu podlogu, instalaciju i testiranje cjelovitog sustava te licencu za softversku platformu za upravljanje sustavom.",
+"url": "https://ted.europa.eu/en/notice/-/detail/849681-2026",
+"hits": [
+"concesión + bicicletas",
+"concessie + fietsen",
+"concession + bicycles",
+"concessione + biciclette",
+"concessão + bicicletas",
+"dijeljenih bicikala",
+"koncesja + rower",
+"koncesja + rowery"
+],
+"docs": "https://eojn.hr/tender-eo/112315",
+"crit": {
+"type-lot": [
+"price",
+"quality",
+"quality"
+],
+"name-lot": {
+"hrv": [
+"Cijena ponude",
+"Jamstveni rok za isporučenu opremu i funkcionalnost sustava",
+"Jamstveni rok za pogonske baterije električnih bicikala"
+]
+},
+"description-lot": {
+"hrv": [
+"Cijena ponude",
+"Ovim kriterijem vrednuje se duljina jamstvenog roka koji ponuditelj nudi na isporučenu opremu (konvencionalne i električne bicikle, stalke, terminale/pilone, komunikacijsku opremu) te na funkcionalnost sustava u cjelini, uključujući softversku platformu i povezanost hardverskih i softverskih komponenti, sukladno poglavlju 10. Projektno-tehničkog zadatka. Minimalni jamstveni rok koji ponuditelj mora ponuditi iznosi 24 mjeseca od dana uspješne završne primopredaje sustava. Ponuda u kojoj je ponuđeni jamstveni rok kraći od 24 mjeseca smatra se neprihvatljivom i bit će odbijena. Najduži jamstveni rok koji se boduje iznosi 60 mjeseci. Ponuđeni jamstveni rok dulji od 60 mjeseci boduje se jednako kao i jamstveni rok od 60 mjeseci (dodatno produljenje iznad te granice ne donosi dodatne bodove). Jamstveni rok ponuditelj iskazuje u cijelim mjesecima u obrascu 1B.",
+"Ovim kriterijem vrednuje se duljina jamstvenog roka koji ponuditelj nudi za pogonske baterije ugrađene u električne bicikle, sukladno poglavlju 6.2. i 10. Projektnog zadatka. Jamstvo obuhvaća otklanjanje nedostataka na bateriji koji nisu posljedica nepravilnog korištenja, namjernog oštećenja, više sile ili postupanja suprotno uputama za korištenje i održavanje, uključujući zamjenu baterije odnosno njezinih dijelova ako gubitak kapaciteta ili kvar baterije onemogućuje njezino redovno korištenje u sklopu sustava. Minimalni jamstveni rok za pogonske baterije koji ponuditelj mora ponuditi iznosi 24 mjeseca od dana uspješne završne primopredaje sustava. Ponuda u kojoj je ponuđeni jamstveni rok za baterije kraći od 24 mjeseca smatra se neprihvatljivom i bit će odbijena. Najduži jamstveni rok za baterije koji se boduje iznosi 60 mjeseci. Ponuđeni jamstveni rok dulji od 60 mjeseci boduje se jednako kao i jamstveni rok od 60 mjeseci. Jamstveni rok za baterije ponuditelj iskazuje u cijelim mjesecima u Obrascu 1C, odvojeno od jamstvenog roka za ostalu opremu i funkcionalnost sustava."
+]
+}
+}
+},
+{
+"pn": "847029-2026",
+"date": "2026-12-07",
+"title": "France – Sports goods and equipment – Marché de fournitures, poses et mises en service d'équipements et de matériels divers pour les activités sportives, ludiques et astronomiques de la Station de Pleine Nature du Mont Lozère",
+"type": "cn-standard",
+"buyer": "SELO AMENAGEMENT 48",
+"city": "MENDE",
+"cc": "FRA",
+"place": "FRJ14",
+"cpv": [
+"34430000",
+"37400000",
+"37410000",
+"37535200",
+"37535291",
+"38630000",
+"38652100",
+"48000000"
+],
+"duration": "10 MONTH",
+"framework": "none",
+"nature": "supplies",
+"procedure": "open",
+"deadline": "2027-01-06",
+"desc": "Aire de jeux | Structure artificielle d'escalade - blocs | Parcours sportif et sensoriel | Parcours de Disc-golf | Parcours de Géocaching | Matériels astronomiques | Planétarium numérique gonflable | VTT, VTTAE et fauteuil roulant tout terrain à assistance électrique",
+"url": "https://ted.europa.eu/en/notice/-/detail/847029-2026",
+"hits": [
+"concesión + bicicletas",
+"concessie + fietsen",
+"concession + bicycles",
+"concessione + biciclette",
+"concessão + bicicletas",
+"cpv",
+"koncesja + rower",
+"koncesja + rowery"
+],
+"docs": "https://www.e-marchespublics.com/appel-offre/1196686",
+"crit": {
+"type-lot": [
+"quality",
+"price",
+"quality",
+"quality",
+"price",
+"quality",
+"quality",
+"price",
+"quality",
+"quality",
+"price",
+"quality",
+"quality",
+"price",
+"quality",
+"quality",
+"price",
+"quality",
+"quality",
+"price",
+"quality",
+"quality",
+"price",
+"quality"
+],
+"name-lot": {
+"fra": [
+"Mémoire technique - noté sur 50 points",
+"Prix - noté sur 30 points",
+"Compétences et références équivalentes - noté sur 20 points",
+"Mémoire technique - noté sur 50 points",
+"Prix - noté sur 30 points",
+"Compétences et références équivalentes - noté sur 20 points",
+"Mémoire technique - noté sur 50 points",
+"Prix - noté sur 30 points",
+"Compétences et références équivalentes - noté sur 20 points",
+"Mémoire technique - noté sur 50 points",
+"Prix - noté sur 30 points",
+"Compétences et références équivalentes - noté sur 20 points",
+"Mémoire technique - noté sur 50 points",
+"Prix - noté sur 30 points",
+"Compétences et références équivalentes - noté sur 20 points",
+"Mémoire technique - noté sur 50 points",
+"Prix - noté sur 30 points",
+"Compétences et références équivalentes - noté sur 20 points",
+"Mémoire technique - noté sur 50 points",
+"Prix - noté sur 30 points",
+"Compétences et références équivalentes - noté sur 20 points",
+"Mémoire technique - noté sur 50 points",
+"Prix - noté sur 30 points",
+"Compétences et références équivalentes - noté sur 20 points"
+]
+},
+"description-lot": {
+"fra": [
+"Le mémoire technique comprendra quatre sous-critères précisés ci-après. Les candidats sont informés que les présentations et explications générales seront les moins bien notées. a. Description des équipements et matériels proposés en conformité avec le CCTP (fiches techniques, fiches d'utilisation, fiches de maintenance, provenance des matériaux...). Il sera examiné la complétude des équipements proposés, le niveau de détails des équipements présentés ainsi que l'adéquation des équipements proposés avec les descriptifs fournis au CCTP. Notée sur 20 points ; b. Méthodologie proposée pour l'exécution des prestations de services (études de conception, études d'exécution, livraison des fournitures, poses, mises en service, maintenance durant les périodes de garantie). Il sera examiné la présentation et l'explication exhaustive et personnalisée de la méthodologie que le candidat se propose d'appliquer. Notée sur 15 points ; c. Analyse du calendrier prévisionnel joint à la consultation et proposition d'un planning enrichi, détaillant des dates jalons ou précisant des tâches spécifiques représentant des enjeux pour la tenue du planning (commandes des fournitures, livraisons, remise des documents EXE, poses, passage des commissions avant ouverture au public...). Notée sur 10 points. d. Démarche environnementale détaillant notamment les mesures prises visant à la gestion des déchets, à la protection de l'environnement du site, ainsi que les mesures prises pour recourir à des matériaux locaux (région Occitanie, région AuRA ou région PACA). Notée sur 5 points ;",
+"Les notes sont proportionnées aux valeurs financières des offres. La meilleure offre (prix le plus bas, offre de l'entreprise la moins disante) détermine la note maximale (30 points) et sert de référence pour la notation des autres offres. La note sur 30 points des autres candidats s'obtient donc selon la formule suivante : Note = (montant de l'offre moins distante eurosHT) / (montant de l'offre du candidat eurosHT) x 30",
+"a. Description des moyens humains et matériels mis en oeuvre pour l'exécution des prestations de fournitures et de services du marché. Le candidat présentera les intervenants au projet, son organisation générale, ainsi que les compétences de chaque intervenant. Il sera examiné l'adéquation des compétences des intervenants aux missions et aux tâches définies dans la méthodologie du mémoire technique. Notée sur 10 points ; b. Description de références équivalentes (en type de prestation et en coût). Le candidat présentera 3 références de moins de 5 ans, précisant les missions confiées et prestations exécutées, la période de réalisation et la correspondance entre les références et le projet. Il sera examiné la pertinence et l'adéquation des références au regard des caractéristiques du projet. Noté sur 10 points.",
+"Le mémoire technique comprendra quatre sous-critères précisés ci-après. Les candidats sont infor més que les présentations et explications générales seront les moins bien notées. a. Description des équipements et matériels proposés en conformité avec le CCTP (fiches techniques, fiches d'utilisation, fiches de maintenance, provenance des matériaux...). Il sera examiné la complétude des équipements proposés, le niveau de détails des équipements présentés ainsi que l'adéquation des équipements proposés avec les descriptifs fournis au CCTP. Notée sur 20 points ; b. Méthodologie proposée pour l'exécution des prestations de services (études de conception, études d'exécution, livraison des fournitures, poses, mises en service, maintenance durant les périodes de garantie). Il sera examiné la présentation et l'explication exhaustive et personnalisée de la méthodologie que le candidat se propose d'appliquer. Notée sur 15 points ; c. Analyse du calendrier prévisionnel joint à la consultation et proposition d'un planning enrichi, détaillant des dates jalons ou précisant des tâches spécifiques représentant des enjeux pour la tenue du planning (commandes des fournitures, livraisons, remise des documents EXE, poses, passage des commissions avant ouverture au public...). Notée sur 10 points. d. Démarche environnementale détaillant notamment les mesures prises visant à la gestion des déchets, à la protection de l'environnement du site, ainsi que les mesures prises pour recourir à des matériaux locaux (région Occitanie, région AuRA ou région PACA). Notée sur 5 points ;",
+"Les notes sont proportionnées aux valeurs financières des offres. La meilleure offre (prix le plus bas, offre de l'entreprise la moins disante) détermine la note maximale (30 points) et sert de référence pour la notation des autres offres. La note sur 30 points des autres candidats s'obtient donc selon la formule suivante : Note = (montant de l'offre moins distante eurosHT) / (montant de l'offre du candidat eurosHT) x 30",
+"a. Description des moyens humains et matériels mis en oeuvre pour l'exécution des prestations de fournitures et de services du marché. Le candidat présentera les intervenants au projet, son organisation générale, ainsi que les compétences de chaque intervenant. Il sera examiné l'adéquation des compétences des intervenants aux missions et aux tâches définies dans la méthodologie du mémoire technique. Notée sur 10 points ; b. Description de références équivalentes (en type de prestation et en coût). Le candidat présentera 3 références de moins de 5 ans, précisant les missions confiées et prestations exécutées, la période de réalisation et la correspondance entre les références et le projet. Il sera examiné la pertinence et l'adéquation des références au regard des caractéristiques du projet. Noté sur 10 points.",
+"Le mémoire technique comprendra quatre sous-critères précisés ci-après. Les candidats sont informés que les présentations et explications générales seront les moins bien notées. a. Description des équipements et matériels proposés en conformité avec le CCTP (fiches techniques, fiches d'utilisation, fiches de maintenance, provenance des matériaux...). Il sera examiné la complétude des équipements proposés, le niveau de détails des équipements présentés ainsi que l'adéquation des équipements proposés avec les descriptifs fournis au CCTP. Notée sur 20 points ; b. Méthodologie proposée pour l'exécution des prestations de services (études de conception, études d'exécution, livraison des fournitures, poses, mises en service, maintenance durant les périodes de garantie). Il sera examiné la présentation et l'explication exhaustive et personnalisée de la méthodologie que le candidat se propose d'appliquer. Notée sur 15 points ; c. Analyse du calendrier prévisionnel joint à la consultation et proposition d'un planning enrichi, détaillant des dates jalons ou précisant des tâches spécifiques représentant des enjeux pour la tenue du planning(commandes des fournitures, livraisons, remise des documents EXE, poses, passage des commissions avant ouverture au public...). Notée sur 10 points. d. Démarche environnementale détaillant notamment les mesures prises visant à la gestion des déchets, à la protection de l'environnement du site, ainsi que les mesures prises pour recourir à des matériaux locaux (région Occitanie, région AuRA ou région PACA). Notée sur 5 points ;",
+"Les notes sont proportionnées aux valeurs financières des offres. La meilleure offre (prix le plus bas, offre de l'entreprise la moins disante) détermine la note maximale (30 points) et sert de référence pour la notation des autres offres. La note sur 30 points des autres candidats s'obtient donc selon la formule suivante : Note = (montant de l'offre moins distante eurosHT) / (montant de l'offre du candidat eurosHT) x 30",
+"a. Description des moyens humains et matériels mis en oeuvre pour l'exécution des prestations de fournitures et de services du marché. Le candidat présentera les intervenants au projet, son organisation générale, ainsi que les compétences de chaque intervenant. Il sera examiné l'adéquation des compétences desintervenants aux missions et aux tâches définies dans la méthodologie du mémoire technique. Notée sur10 points ; b. Description de références équivalentes (en type de prestation et en coût). Le candidat présentera 3 références de moins de 5 ans, précisant les missions confiées et prestations exécutées, la période de réalisation et la correspondance entre les références et le projet. Il sera examiné la pertinence et l'adéquation des références au regard des caractéristiques du projet. Noté sur 10 points.",
+"Le mémoire technique comprendra quatre sous-critères précisés ci-après. Les candidats sont informés que les présentations et explications générales seront les moins bien notées. a. Description des équipements et matériels proposés en conformité avec le CCTP (fiches techniques, fiches d'utilisation, fiches de maintenance, provenance des matériaux...). Il sera examiné la complétude des équipements proposés, le niveau de détails des équipements présentés ainsi que l'adéquation des équipements proposés avec les descriptifs fournis au CCTP. Notée sur 20 points ; b. Méthodologie proposée pour l'exécution des prestations de services (études de conception, études d'exécution, livraison des fournitures, poses, mises en service, maintenance durant les périodes de garantie). Il sera examiné la présentation et l'explication exhaustive et personnalisée de la méthodologie que le candidat se propose d'appliquer. Notée sur 15 points ; c. Analyse du calendrier prévisionnel joint à la consultation et proposition d'un planning enrichi, détaillant des dates jalons ou précisant des tâches spécifiques représentant des enjeux pour la tenue du planning (commandes des fournitures, livraisons, remise des documents EXE, poses, passage des commissionsavant ouverture au public...). Notée sur 10 points. d. Démarche environnementale détaillant notamment les mesures prises visant à la gestion des déchets, à la protection de l'environnement du site, ainsi que les mesures prises pour recourir à des matériaux locaux (région Occitanie, région AuRA ou région PACA). Notée sur 5 points ;",
+"Les notes sont proportionnées aux valeurs financières des offres. La meilleure offre (prix le plus bas, offre de l'entreprise la moins disante) détermine la note maximale (30 points) et sert de référence pour la notation des autres offres. La note sur 30 points des autres candidats s'obtient donc selon la formule suivante : Note = (montant de l'offre moins distante eurosHT) / (montant de l'offre du candidat eurosHT) x 30",
+"a. Description des moyens humains et matériels mis en oeuvre pour l'exécution des prestations de fournitures et de services du marché. Le candidat présentera les intervenants au projet, son organisation générale, ainsi que les compétences de chaque intervenant. Il sera examiné l'adéquation des compétences des intervenants aux missions et aux tâches définies dans la méthodologie du mémoire technique. Notée sur 10 points ; b. Description de références équivalentes (en type de prestation et en coût). Le candidat présentera 3 références de moins de 5 ans, précisant les missions confiées et prestations exécutées, la période de réalisation et la correspondance entre les références et le projet. Il sera examiné la pertinence et l'adéquation des références au regard des caractéristiques du projet. Noté sur 10 points.",
+"Le mémoire technique comprendra quatre sous-critères précisés ci-après. Les candidats sont informés que les présentations et explications générales seront les moins bien notées. a. Description des équipements et matériels proposés en conformité avec le CCTP (fiches techniques, fiches d'utilisation, fiches de maintenance, provenance des matériaux...). Il sera examiné la complétude des équipements proposés, le niveau de détails des équipements présentés ainsi que l'adéquation des équipements proposés avec les descriptifs fournis au CCTP. Notée sur 20 points ; b. Méthodologie proposée pour l'exécution des prestations de services (études de conception, études d'exécution, livraison des fournitures, poses, mises en service, maintenance durant les périodes de garantie). Il sera examiné la présentation et l'explication exhaustive et personnalisée de la méthodologie que le candidat se propose d'appliquer. Notée sur 15 points ; c. Analyse du calendrier prévisionnel joint à la consultation et proposition d'un planning enrichi, détaillant des dates jalons ou précisant des tâches spécifiques représentant des enjeux pour la tenue du planning(commandes des fournitures, livraisons, remise des documents EXE, poses, passage des commissions avant ouverture au public...). Notée sur 10 points. d. Démarche environnementale détaillant notamment les mesures prises visant à la gestion des déchets, à la protection de l'environnement du site, ainsi que les mesures prises pour recourir à des matériaux locaux (région Occitanie, région AuRA ou région PACA). Notée sur 5 points ;",
+"Les notes sont proportionnées aux valeurs financières des offres. La meilleure offre (prix le plus bas, offre de l'entreprise la moins disante) détermine la note maximale (30 points) et sert de référence pour la notation des autres offres. La note sur 30 points des autres candidats s'obtient donc selon la formule suivante : Note = (montant de l'offre moins distante eurosHT) / (montant de l'offre du candidat eurosHT) x 30",
+"a. Description des moyens humains et matériels mis en oeuvre pour l'exécution des prestations de fournitures et de services du marché. Le candidat présentera les intervenants au projet, son organisation générale, ainsi que les compétences de chaque intervenant. Il sera examiné l'adéquation des compétences des intervenants aux missions et aux tâches définies dans la méthodologie du mémoire technique. Notée sur 10 points ; b. Description de références équivalentes (en type de prestation et en coût). Le candidat présentera 3 références de moins de 5 ans, précisant les missions confiées et prestations exécutées, la période de réalisation et la correspondance entre les références et le projet. Il sera examiné la pertinence et l'adéquation des références au regard des caractéristiques du projet. Noté sur 10 points.",
+"Le mémoire technique comprendra quatre sous-critères précisés ci-après. Les candidats sont informés que les présentations et explications générales seront les moins bien notées. a. Description des équipements et matériels proposés en conformité avec le CCTP (fiches techniques, fiches d'utilisation, fiches de maintenance, provenance des matériaux...). Il sera examiné la complétude des équipements proposés, le niveau de détails des équipements présentés ainsi que l'adéquation des équipements proposés avec les descriptifs fournis au CCTP. Notée sur 20 points ; b. Méthodologie proposée pour l'exécution des prestations de services (études de conception, études d'exécution, livraison des fournitures, poses, mises en service, maintenance durant les périodes de garantie). Il sera examiné la présentation et l'explication exhaustive et personnalisée de la méthodologie que le candidat se propose d'appliquer. Notée sur 15 points ; c. Analyse du calendrier prévisionnel joint à la consultation et proposition d'un planning enrichi, détaillant des dates jalons ou précisant des tâches spécifiques représentant des enjeux pour la tenue du planning (commandes des fournitures, livraisons, remise des documents EXE, poses, passage des commissions avant ouverture au public...). Notée sur 10 points. d. Démarche environnementale détaillant notamment les mesures prises visant à la gestion des déchets, à la protection de l'environnement du site, ainsi que les mesures prises pour recourir à des matériaux locaux (région Occitanie, région AuRA ou région PACA). Notée sur 5 points ;",
+"Les notes sont proportionnées aux valeurs financières des offres. La meilleure offre (prix le plus bas, offre de l'entreprise la moins disante) détermine la note maximale (30 points) et sert de référence pour la notation des autres offres. La note sur 30 points des autres candidats s'obtient donc selon la formule suivante : Note = (montant de l'offre moins distante eurosHT) / (montant de l'offre du candidat eurosHT) x 30",
+"a. Description des moyens humains et matériels mis en oeuvre pour l'exécution des prestations de fournitures et de services du marché. Le candidat présentera les intervenants au projet, son organisation générale, ainsi que les compétences de chaque intervenant. Il sera examiné l'adéquation des compétences des intervenants aux missions et aux tâches définies dans la méthodologie du mémoire technique. Notée sur 10 points ; b. Description de références équivalentes (en type de prestation et en coût). Le candidat présentera 3 références de moins de 5 ans, précisant les missions confiées et prestations exécutées, la période de réalisation et la correspondance entre les références et le projet. Il sera examiné la pertinence et l'adéquation des références au regard des caractéristiques du projet. Noté sur 10 points.",
+"Le mémoire technique comprendra quatre sous-critères précisés ci-après. Les candidats sont infomés que les présentations et explications générales seront les moins bien notées. a. Description des équipements et matériels proposés en conformité avec le CCTP (fiches techniques, fiches d'utilisation, fiches de maintenance, provenance des matériaux...). Il sera examiné la complétude des équipements proposés, le niveau de détails des équipements présentés ainsi que l'adéquation des équipements proposés avec les descriptifs fournis au CCTP. Notée sur 20 points ; b. Méthodologie proposée pour l'exécution des prestations de services (études de conception, études d'exécution, livraison des fournitures, poses, mises en service, maintenance durant les périodes de 8/11 garantie). Il sera examiné la présentation et l'explication exhaustive et personnalisée de la méthodologie que le candidat se propose d'appliquer. Notée sur 15 points ; c. Analyse du calendrier prévisionnel joint à la consultation et proposition d'un planning enrichi, détaillant des dates jalons ou précisant des tâches spécifiques représentant des enjeux pour la tenue du planning (commandes des fournitures, livraisons, remise des documents EXE, poses, passage des commissions avant ouverture au public...). Notée sur 10 points. d. Démarche environnementale détaillant notamment les mesures prises visant à la gestion des déchets, à la protection de l'environnement du site, ainsi que les mesures prises pour recourir à des matériaux locaux(région Occitanie, région AuRA ou région PACA). Notée sur 5 points ;",
+"Les notes sont proportionnées aux valeurs financières des offres. La meilleure offre (prix le plus bas, offre de l'entreprise la moins disante) détermine la note maximale (30 points) et sert de référence pour la notation des autres offres. La note sur 30 points des autres candidats s'obtient donc selon la formule suivante : Note = (montant de l'offre moins distante eurosHT) / (montant de l'offre du candidat eurosHT) x 30",
+"a. Description des moyens humains et matériels mis en oeuvre pour l'exécution des prestations de fournitures et de services du marché. Le candidat présentera les intervenants au projet, son organisation générale, ainsi que les compétences de chaque intervenant. Il sera examiné l'adéquation des compétences des intervenants aux missions et aux tâches définies dans la méthodologie du mémoire technique. Notée sur 10 points ; b. Description de références équivalentes (en type de prestation et en coût). Le candidat présentera 3 références de moins de 5 ans, précisant les missions confiées et prestations exécutées, la période de réalisation et la correspondance entre les références et le projet. Il sera examiné la pertinence et l'adéquation des références au regard des caractéristiques du projet. Noté sur 10 points.",
+"Le mémoire technique comprendra quatre sous-critères précisés ci-après. Les candidats sont infomés que les présentations et explications générales seront les moins bien notées. a. Description des équipements et matériels proposés en conformité avec le CCTP (fiches techniques, fiches d'utilisation, fiches de maintenance, provenance des matériaux...). Il sera examiné la complétude des équipements proposés, le niveau de détails des équipements présentés ainsi que l'adéquation des équipements proposés avec les descriptifs fournis au CCTP. Notée sur 20 points ; b. Méthodologie proposée pour l'exécution des prestations de services (études de conception, études d'exécution, livraison des fournitures, poses, mises en service, maintenance durant les périodes de 8/11 garantie). Il sera examiné la présentation et l'explication exhaustive et personnalisée de la méthodologie que le candidat se propose d'appliquer. Notée sur 15 points ; c. Analyse du calendrier prévisionnel joint à la consultation et proposition d'un planning enrichi, détaillant des dates jalons ou précisant des tâches spécifiques représentant des enjeux pour la tenue du planning (commandes des fournitures, livraisons, remise des documents EXE, poses, passage des commissions avant ouverture au public...). Notée sur 10 points. d. Démarche environnementale détaillant notamment les mesures prises visant à la gestion des déchets, à la protection de l'environnement du site, ainsi que les mesures prises pour recourir à des matériaux locaux(région Occitanie, région AuRA ou région PACA). Notée sur 5 points ;",
+"Les notes sont proportionnées aux valeurs financières des offres. La meilleure offre (prix le plus bas, offre de l'entreprise la moins disante) détermine la note maximale (30 points) et sert de référence pour la notation des autres offres. La note sur 30 points des autres candidats s'obtient donc selon la formule suivante : Note = (montant de l'offre moins distante eurosHT) / (montant de l'offre du candidat eurosHT) x 30",
+"a. Description des moyens humains et matériels mis en oeuvre pour l'exécution des prestations de fournitures et de services du marché. Le candidat présentera les intervenants au projet, son organisation générale, ainsi que les compétences de chaque intervenant. Il sera examiné l'adéquation des compétences des intervenants aux missions et aux tâches définies dans la méthodologie du mémoire technique. Notée sur10 points ; b. Description de références équivalentes (en type de prestation et en coût). Le candidat présentera 3 références de moins de 5 ans, précisant les missions confiées et prestations exécutées, la période de réalisation et la correspondance entre les références et le projet. Il sera examiné la pertinence et l'adéquation des références au regard des caractéristiques du projet. Noté sur 10 points."
+]
+}
+}
+},
+{
+"pn": "847595-2026",
+"date": "2026-12-07",
+"title": "Sweden – Transport equipment and auxiliary products to transportation – Cyklar, service och reparationer",
+"type": "cn-standard",
+"buyer": "Landskrona kommun",
+"city": "LANDSKRONA",
+"cc": "SWE",
+"place": "SE224",
+"cpv": [
+"34000000",
+"34422000",
+"34430000",
+"34431000",
+"34432000",
+"50100000"
+],
+"value": 4800000.0,
+"cur": "SEK",
+"award": 4800000.0,
+"awardCur": "SEK",
+"framework": "fa-wo-rc",
+"nature": "supplies",
+"procedure": "open",
+"deadline": "2027-01-22",
+"desc": "Landskrona stad upphandlar ett ramavtal för köp av cyklar, elcyklar, eldrivna lådcyklar, cykeltillbehör och reservdelar. Ramavtalet omfattar även service och reparation av kommunens cyklar, hämtning och återlämning samt enklare service och reparation på plats med servicebil inom Landskrona stad. | Se upphandlingsdokument",
+"url": "https://ted.europa.eu/en/notice/-/detail/847595-2026",
+"hits": [
+"concesión + bicicletas",
+"concessie + fietsen",
+"concession + bicycles",
+"concessione + biciclette",
+"concessão + bicicletas",
+"koncesja + rower",
+"koncesja + rowery"
+],
+"docs": "https://tendsign.com/doc.aspx?MeFormsNoticeId=105402"
+},
+{
+"pn": "850313-2026",
+"date": "2026-12-07",
+"title": "Estonia – Various chemical products – Naastrehvide ost",
+"type": "can-standard",
+"buyer": "Riigi Kaitseinvesteeringute Keskus",
+"city": "Tallinn",
+"cc": "EST",
+"place": "EE009",
+"cpv": [
+"09211000",
+"14721000",
+"22450000",
+"24200000",
+"24960000",
+"31400000",
+"34300000",
+"34351000"
+],
+"award": 20252.0,
+"awardCur": "EUR",
+"winners": [
+"2 G Baltic Company OÜ"
+],
+"framework": "none",
+"nature": "supplies",
+"procedure": "restricted",
+"desc": "Hanke eesmärgiks on soetada naastrehve Hilux- le. / Kõrvaldamise alused ja kvalifitseerimistingimused: Vaata hanke alusdokumentidest",
+"url": "https://ted.europa.eu/en/notice/-/detail/850313-2026",
+"hits": [
+"concesión + bicicletas",
+"concessie + fietsen",
+"concession + bicycles",
+"concessione + biciclette",
+"concessão + bicicletas",
+"koncesszió + kerékpár"
+],
+"bids": [
+"4",
+"4",
+"4"
+],
+"bidsKind": [
+"tenders",
+"t-sme",
+"t-esubm"
+],
+"winnerCc": [
+"EST"
+],
+"crit": {
+"type-lot": [
+"price"
+],
+"description-lot": {
+"est": [
+"Vaata hanke alusdokumentidest"
+]
+},
+"number-lot": [
+"100.0"
+],
+"number-weight-lot": [
+"poi-exa"
+]
+}
+},
+{
+"pn": "848503-2026",
+"date": "2026-12-07",
+"title": "Hungary – Laboratory reagents – JTKI AKA beszerzés",
+"type": "can-standard",
+"buyer": "Magyar Honvédség Egészségügyi Központ",
+"city": "Budapest",
+"cc": "HUN",
+"place": "HU110",
+"cpv": [
+"33696500"
+],
+"value": 2783160.0,
+"award": 6642090.0,
+"awardCur": "HUF",
+"winners": [
+"Biocenter Laboratóriumi Szolgáltató Kft."
+],
+"duration": "24 MONTH",
+"framework": "none",
+"nature": "supplies",
+"procedure": "open",
+"desc": "A kiegészítő közbeszerzési dokumentumban (KKD)- kereskedelmi táblában - meghatározott műszaki követelményeknek megfeleltethető vagy azzal egyenértékű termékek ajánlatkérő (AK) általi megvásárlása Reagensek, fogyóanyagok labormunkához nettó 6 944 136 HUF keretösszegben, adásvételi keretszerződés keretében. Ajánlatkérő a keretösszeg 100 %-ának lehívására vállal köztelezettséget, a megrendelt mennyiség és ezen mennyiség egységárai szorzata függvényében. (X) Megajánlott termékkel szemben támasztott követelmények: A megajánlandó termékekkel szemben támasztott követelmények a közbeszerzési dokumentumokban részletezve. (X) Ajánlattevő (AT) kizárólag olyan termék(ek)et ajánlhat meg, mely megfelel az alábbiaknak: - az Európai Unió tagállamaiban jogszerűen forgalmazható; - új (gyári új, nem használt, nem demókészülék); - az Európai Unió harmonizált szabványai (eltérés esetén egyenértékű megoldással) és a direktívák alapvető követelményei szerint került legyártásra. (X) AK felhívja AT figyelmét, hogy az ajánlati árnak tartalmazni kell: - a szállítandó eszköz (termék) csomagolásának és szállításának költségeit egyaránt. (X) A szavatosság tekintetében Ajánlatkérő előírja, hogy kizárólag olyan Terméket vesz át, amelynek felhasználhatósági időtartama az átvétel időpontjától számítva a lejárati időig minimálisan 12 hónap. Amennyiben a teljes felhasználhatósági időtartam (gyártástól a lejáratig) ennél rövidebb, úgy az átvételtől a lejáratig terjedő időnek meg kell haladnia a teljes felhasználhatósági idő 50%-át. (X) Teljesítési határidő: 90 naptári nap (előteljesítés elfogadott) (X) ATnek SZAKMAI AJÁNLAT keretében részeként csatolnia kell (1) ATnek a Felolvasólapon szerepeltetett árat, AK által meghatározott minta szerint kitöltött Kereskedelmi ajánlattal szükséges alátámasztania. A megajánlott termék megnevezését, cikkszámát, gyártóját Ajánlattevőnek a Kereskedelmi ajánlatban fel kell tüntetni. AT által megajánlott nettó egységárat, valamint a megajánlott termék megnevezését, cikkszámát, gyártóját AK alapadatként kezeli. A szakmai ajánlat a bontást megelőzően benyújtott ajánlatban történő csatolásának elmaradása az ajánlat ÉRVÉNYTELENSÉGÉT vonja maga után. Ez alól kivételt képez ha az ajánlat egyéb részeiben egyértelműen és kétséget kizáró módon megállapíthatóak a SZAKMAI ajánlatban alapadatként meghatározott értékek. (ld. KKD 8.3.) (X) ATnek MŰSZAKI AJÁNLAT keretében csatolnia kell (x) ATnek az AJÁNLAT keretében részenként csatolnia kell a megajánlott termékre a gyártó v",
+"url": "https://ted.europa.eu/en/notice/-/detail/848503-2026",
+"hits": [
+"concession + bike"
+],
+"bids": [
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"1",
+"1",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"1",
+"1",
+"0",
+"1",
+"0",
+"1",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"2",
+"2",
+"0",
+"1",
+"0",
+"1",
+"0",
+"0",
+"0",
+"0",
+"1",
+"0",
+"3",
+"3",
+"0",
+"3",
+"0",
+"3",
+"0",
+"0",
+"1",
+"1",
+"1",
+"0",
+"1",
+"1",
+"0",
+"1",
+"0",
+"1",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"2",
+"2",
+"0",
+"1",
+"0",
+"1",
+"0",
+"0",
+"0",
+"0",
+"1"
+],
+"bidsKind": [
+"part-req",
+"tenders",
+"t-esubm",
+"t-micro",
+"t-small",
+"t-med",
+"t-sme",
+"t-oth-eea",
+"t-no-eea",
+"t-verif-inad",
+"t-verif-inad-low",
+"t-no-verif",
+"part-req",
+"tenders",
+"t-esubm",
+"t-micro",
+"t-small",
+"t-med",
+"t-sme",
+"t-oth-eea",
+"t-no-eea",
+"t-verif-inad",
+"t-verif-inad-low",
+"t-no-verif",
+"part-req",
+"tenders",
+"t-esubm",
+"t-micro",
+"t-small",
+"t-med",
+"t-sme",
+"t-oth-eea",
+"t-no-eea",
+"t-verif-inad",
+"t-verif-inad-low",
+"t-no-verif",
+"part-req",
+"tenders",
+"t-esubm",
+"t-micro",
+"t-small",
+"t-med",
+"t-sme",
+"t-oth-eea",
+"t-no-eea",
+"t-verif-inad",
+"t-verif-inad-low",
+"t-no-verif",
+"part-req",
+"tenders",
+"t-esubm",
+"t-micro",
+"t-small",
+"t-med",
+"t-sme",
+"t-oth-eea",
+"t-no-eea",
+"t-verif-inad",
+"t-verif-inad-low",
+"t-no-verif",
+"part-req",
+"tenders",
+"t-esubm",
+"t-micro",
+"t-small",
+"t-med",
+"t-sme",
+"t-oth-eea",
+"t-no-eea",
+"t-verif-inad",
+"t-verif-inad-low",
+"t-no-verif",
+"part-req",
+"tenders",
+"t-esubm",
+"t-micro",
+"t-small",
+"t-med",
+"t-sme",
+"t-oth-eea",
+"t-no-eea",
+"t-verif-inad",
+"t-verif-inad-low",
+"t-no-verif"
+],
+"rank": [
+"1",
+"1",
+"1",
+"1",
+"1",
+"1"
+],
+"decided": "2026-10-15",
+"winnerCc": [
+"HUN",
+"HUN",
+"HUN",
+"HUN",
+"HUN",
+"HUN",
+"HUN"
+],
+"crit": {
+"type-lot": [
+"price",
+"price",
+"price",
+"price",
+"price",
+"price",
+"price"
+],
+"description-lot": {
+"hun": [
+"Nettó összesen (HUF)",
+"Nettó összesen (HUF)",
+"Nettó összesen (HUF)",
+"Nettó összesen (HUF)",
+"Nettó összesen (HUF)",
+"Nettó összesen (HUF)",
+"Nettó összesen (HUF)"
+]
+},
+"number-lot": [
+"100",
+"100",
+"100",
+"100",
+"100",
+"100",
+"100"
+],
+"number-fixed-lot": [
+"fix-tot",
+"fix-tot",
+"fix-tot",
+"fix-tot",
+"fix-tot",
+"fix-tot",
+"fix-tot"
+]
+}
+},
+{
+"pn": "849709-2026",
+"date": "2026-12-07",
+"title": "Hungary – Laboratory reagents – Laboratóriumi reagensek, készülékek biztosításával",
+"type": "can-standard",
+"buyer": "Szegedi Tudományegyetem",
+"city": "Szeged",
+"cc": "HUN",
+"place": "HU333",
+"cpv": [
+"33696500"
+],
+"award": 2967490027.0,
+"awardCur": "HUF",
+"winners": [
+"Labor-Test Kft."
+],
+"duration": "60 MONTH",
+"framework": "fa-wo-rc",
+"nature": "supplies",
+"procedure": "open",
+"desc": "Ajánlatkérő a közbeszerzésekről szóló, 2015. évi CXLIII. törvény Második része szerinti uniós 105. §. (1) bekezdés a) pontja szerinti egy ajánlattevővel kötendő keretmegállapodásos nyílt eljárást kíván lefolytatni „Laboratóriumi reagensek és fogyóanyagok beszerzése készülékek biztosításával” megnevezéssel. 5. rész: Gyorstesztek, széklet- és vizeletvizsgálatok elvégzéséhez szükséges reagensek és fogyóanyagok beszerzése. Vizsgálat /12 hó: 24 650 db, Vizsgálat /60 hónap: 123 250 db. Csak teljes részekre tehető ajánlat. Alapmennyiség: Vevő az adott részben fentiek szerint meghatározta a 60 hónapra vonatkozó alapmennyiséget. Keretmennyiség: Felek megállapodnak abban, hogy a Keretmennyiség a 60 hónapra vonatkozó alapmennyiség 50 %-kal növelt mennyisége. Amennyiben jelen Keretmegállapodás meghosszabbításra kerül további 12 hónapra, az a Keretmennyiséget nem befolyásolja. Ajánaltkérő az eltérés mértékét arra tekintettel határozta meg, hogy a teljesítési időtartam alatt az egészségügyi ellátórendszer működésében bekövetkező változások esetén is biztosított legyen a feladatellátás. A további részleteket a közbeszerzési dokumentumok tartalmazzák. A 321/2015. (X. 30.) Korm. rendelet 46. § (3) bek. alapján, amennyiben a dokumentáció (közbeszerzési műszaki leírás) meghatározott szabványra, műszaki engedélyre, műszaki előírásokra, műszaki ajánlásra, illetve gyártmányra, eredetű vagy típusú dologra, eljárásra, tevékenységre, személyre, szabadalomra vagy védjegyre hivatkozik, úgy a megnevezés csak a tárgy jellegének egyértelmű meghatározása érdekében történt, és a megnevezés mellett a „vagy azzal egyenértékű” kifejezést is érteni kell, mely alapján az Ajánlatkérő köteles elfogadni az egyenértékű vagy a dokumentációban rögzítetteknél jobb megoldást is. Ajánlattevő –amennyiben a hivatkozással érintett műszaki tartalom helyett egyenértékű eszközt, megoldást, stb. kíván megajánlani ajánlatában – ajánlatában köteles benyújtani az egyenértékűség alátámasztására szolgáló dokumentumo(ka)t. Ajánlatkérő felhívja az ajánlattevők figyelmét, hogy az egyenértékűség alátámasztására szolgáló dokumentum lehet különösen (de nem kizárólagosan) a gyártótól származó műszaki dokumentáció vagy valamely független, szakmailag elismert szervezet minősítése. | Ajánlatkérő a közbeszerzésekről szóló, 2015. évi CXLIII. törvény Második része szerinti uniós 105. §. (1) bekezdés a) pontja szerinti egy ajánlattevővel kötendő keretmegállapodásos nyílt eljárást kíván lefolytatni „Laboratóriumi reagensek és f",
+"url": "https://ted.europa.eu/en/notice/-/detail/849709-2026",
+"hits": [
+"concession + bike"
+],
+"bids": [
+"0",
+"4",
+"4",
+"3",
+"1",
+"0",
+"4",
+"0",
+"0",
+"1",
+"0",
+"0",
+"0",
+"3",
+"3",
+"1",
+"1",
+"1",
+"3",
+"0",
+"0",
+"2",
+"0",
+"0",
+"0",
+"2",
+"2",
+"1",
+"1",
+"0",
+"2",
+"0",
+"0",
+"1",
+"0",
+"0",
+"0",
+"1",
+"1",
+"1",
+"0",
+"0",
+"1",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"1",
+"1",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"1",
+"1",
+"1",
+"0",
+"0",
+"1",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"2",
+"2",
+"2",
+"0",
+"0",
+"2",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"3",
+"3",
+"1",
+"1",
+"0",
+"2",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"1",
+"1",
+"1",
+"0",
+"0",
+"1",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"1",
+"1",
+"0",
+"0",
+"1",
+"1",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"1",
+"1",
+"0",
+"1",
+"0",
+"1",
+"0",
+"0",
+"0",
+"0",
+"0"
+],
+"bidsKind": [
+"part-req",
+"tenders",
+"t-esubm",
+"t-micro",
+"t-small",
+"t-med",
+"t-sme",
+"t-oth-eea",
+"t-no-eea",
+"t-verif-inad",
+"t-verif-inad-low",
+"t-no-verif",
+"part-req",
+"tenders",
+"t-esubm",
+"t-micro",
+"t-small",
+"t-med",
+"t-sme",
+"t-oth-eea",
+"t-no-eea",
+"t-verif-inad",
+"t-verif-inad-low",
+"t-no-verif",
+"part-req",
+"tenders",
+"t-esubm",
+"t-micro",
+"t-small",
+"t-med",
+"t-sme",
+"t-oth-eea",
+"t-no-eea",
+"t-verif-inad",
+"t-verif-inad-low",
+"t-no-verif",
+"part-req",
+"tenders",
+"t-esubm",
+"t-micro",
+"t-small",
+"t-med",
+"t-sme",
+"t-oth-eea",
+"t-no-eea",
+"t-verif-inad",
+"t-verif-inad-low",
+"t-no-verif",
+"part-req",
+"tenders",
+"t-esubm",
+"t-micro",
+"t-small",
+"t-med",
+"t-sme",
+"t-oth-eea",
+"t-no-eea",
+"t-verif-inad",
+"t-verif-inad-low",
+"t-no-verif",
+"part-req",
+"tenders",
+"t-esubm",
+"t-micro",
+"t-small",
+"t-med",
+"t-sme",
+"t-oth-eea",
+"t-no-eea",
+"t-verif-inad",
+"t-verif-inad-low",
+"t-no-verif",
+"part-req",
+"tenders",
+"t-esubm",
+"t-micro",
+"t-small",
+"t-med",
+"t-sme",
+"t-oth-eea",
+"t-no-eea",
+"t-verif-inad",
+"t-verif-inad-low",
+"t-no-verif",
+"part-req",
+"tenders",
+"t-esubm",
+"t-micro",
+"t-small",
+"t-med",
+"t-sme",
+"t-oth-eea",
+"t-no-eea",
+"t-verif-inad",
+"t-verif-inad-low",
+"t-no-verif",
+"part-req",
+"tenders",
+"t-esubm",
+"t-micro",
+"t-small",
+"t-med",
+"t-sme",
+"t-oth-eea",
+"t-no-eea",
+"t-verif-inad",
+"t-verif-inad-low",
+"t-no-verif",
+"part-req",
+"tenders",
+"t-esubm",
+"t-micro",
+"t-small",
+"t-med",
+"t-sme",
+"t-oth-eea",
+"t-no-eea",
+"t-verif-inad",
+"t-verif-inad-low",
+"t-no-verif",
+"part-req",
+"tenders",
+"t-esubm",
+"t-micro",
+"t-small",
+"t-med",
+"t-sme",
+"t-oth-eea",
+"t-no-eea",
+"t-verif-inad",
+"t-verif-inad-low",
+"t-no-verif"
+],
+"rank": [
+"1",
+"2",
+"3",
+"1",
+"1",
+"1",
+"1",
+"1",
+"2",
+"1",
+"3",
+"1",
+"2",
+"1",
+"1",
+"1"
+],
+"decided": "2026-10-14",
+"winnerCc": [
+"HUN",
+"HUN",
+"HUN",
+"HUN",
+"HUN",
+"HUN",
+"HUN",
+"HUN",
+"HUN",
+"HUN",
+"HUN",
+"HUN",
+"HUN"
+],
+"crit": {
+"type-lot": [
+"price",
+"quality",
+"quality",
+"quality",
+"price",
+"price",
+"price",
+"price",
+"price",
+"price",
+"price",
+"price",
+"price",
+"price"
+],
+"description-lot": {
+"hun": [
+"Nettó összár HUF 60 hónapra",
+"Eredmény küldés a LIR-be független az eredmény nyomtatásától? Igen: 10 pont Nem: 0 pont",
+"Automatikus eredmény kiadás hígított minták esetén? Igen: 10 pont Nem: 0 pont",
+"Adattárolás a kívánt kapacitásig a számítógép belső memóriájában? Igen: 10 pont Nem: 0 pont",
+"Nettó összár HUF 60 hónapra",
+"Nettó összár HUF 60 hónapra",
+"Nettó összár HUF 60 hónapra",
+"Nettó összár HUF 60 hónapra",
+"Nettó összár HUF 60 hónapra",
+"Nettó összár HUF 60 hónapra",
+"Nettó összár HUF 60 hónapra",
+"Nettó összár HUF 60 hónapra",
+"Nettó összár HUF 60 hónapra",
+"Nettó összár HUF 60 hónapra"
+]
+},
+"number-lot": [
+"100",
+"10",
+"10",
+"10",
+"100",
+"100",
+"100",
+"100",
+"100",
+"100",
+"100",
+"100",
+"100",
+"100"
+],
+"number-weight-lot": [
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa"
+]
+}
+},
+{
+"pn": "846940-2026",
+"date": "2026-12-07",
+"title": "Czechia – Construction work – Realizace protipovodňových opatření města Brna - Etapy IX,X,XI – výběr zhotovitele",
+"type": "cn-standard",
+"buyer": "statutární město Brno",
+"city": "Brno",
+"cc": "CZE",
+"place": "CZ064",
+"cpv": [
+"42122220",
+"45000000",
+"45111100",
+"45112000",
+"45112700",
+"45221000",
+"45221200",
+"45232400"
+],
+"value": 2970000000.0,
+"cur": "CZK",
+"award": 2970000000.0,
+"awardCur": "CZK",
+"duration": "106 MONTH",
+"framework": "none",
+"nature": "works",
+"procedure": "open",
+"deadline": "2026-12-22",
+"desc": "Předmětem zadávacího řízení je uzavření smlouvy o dílo dle Smluvních podmínek pro výstavbu pozemních a inženýrských sítí staveb projektovaných objednatelem dle FIDIC RED BOOK, 1. vydání, 1999, vydaných v českém překladu Českou asociací konzultačních inženýrů (CACE) v roce 2017, a dalších dokumentů tvořících smlouvu o dílo. Předmětem plnění Veřejné zakázky jsou stavební práce v rámci realizace Díla zahrnující zejména činnosti dle odst. 4.2.4 Zadávací dokumentace. Kompletní seznam realizovaných stavebních objektů v rámci Veřejné zakázky je uveden v příloze č. 7 ZD. Dílo je děleno na následující Sekce: a) Sekce 1 – Stavební objekty přeložek; b) Sekce 2 – Stavební objekty zařazené do projektu – Způsobilé výdaje; c) Sekce 3 – Stavební objekty zařazené do projektu – Nezpůsobilé výdaje; d) Sekce 4 – Stavební objekty zařazené mimo projekt, (v podrobnostech k jednotlivým Sekcím viz příloha č. 7 ZD /Technická specifikace/). Dodavatel bude provádět stavební práce při realizaci Díla, konkrétně se jedná o výstavbu protipovodňových opatření, a to včetně provedení souvisejících terénních a krajinných úprav, a to za podmínek dále specifikovaných ve Smlouvě.",
+"url": "https://ted.europa.eu/en/notice/-/detail/846940-2026",
+"hits": [
+"concesión + bicicletas",
+"concessão + bicicletas"
+],
+"docs": "https://ezak.brno.cz/",
+"crit": {
+"type-lot": [
+"price",
+"quality"
+],
+"name-lot": {
+"ces": [
+"Nabídková cena",
+"Zkušenosti klíčových členů realizačního týmu dodavatele"
+]
+},
+"description-lot": {
+"ces": [
+"V rámci tohoto kritéria bude hodnocena nabídková cena za předmět plnění Veřejné zakázky zpracovaná v souladu s čl. 23. ZD.",
+"V rámci tohoto kritéria bude Zadavatel hodnotit zkušenosti níže uvedených členů realizačního týmu dodavatele (na každé pozici budou Zadavatelem hodnoceny zkušenosti pouze jedné osoby, které budou uvedeny nad rámec kvalifikace požadované dle ust. § 79 odst. 2 písm. c) ZZVZ), kteří budou odpovídat za výstavbu: a) Hlavní stavbyvedoucí, b) Stavbyvedoucí protipovodňových opatření. Blíže viz ZD."
+]
+},
+"number-lot": [
+"80",
+"20"
+],
+"number-weight-lot": [
+"per-exa",
+"per-exa"
+]
+}
+},
+{
+"pn": "847350-2026",
+"date": "2026-12-07",
+"title": "Portugal – Insurance and pension services – CPN (i) 174/2026/DICP - Contratação por lotes, de serviços na área de seguros para o Município de Leiria",
+"type": "cn-standard",
+"buyer": "Município de Leiria",
+"city": "Leiria",
+"cc": "PRT",
+"place": "PT193",
+"cpv": [
+"66500000"
+],
+"value": 925600.0,
+"cur": "EUR",
+"award": 925600.0,
+"awardCur": "EUR",
+"duration": "24 MONTH",
+"framework": "none",
+"nature": "services",
+"procedure": "open",
+"deadline": "2027-01-02",
+"desc": "LOTE 1 - Programa principal de seguros | LOTE 2 - Responsabilidade civil (aeródromo e drones) | LOTE 3 - Responsabilidade civil (frota bicicletas)",
+"url": "https://ted.europa.eu/en/notice/-/detail/847350-2026",
+"hits": [
+"concesión + bicicletas",
+"concessão + bicicletas"
+],
+"docs": "https://www.anogov.com/cm-leiria/faces/app/acessoDocs.jsp?codigoAcesso=56uYrCTbJMDES5Rn74PzgSuGovokkdHKebt2OSoHa4R4Pf23OP",
+"crit": {
+"type-lot": [
+"price",
+"price",
+"price"
+],
+"name-lot": {
+"por": [
+"Preço",
+"Preço",
+"Preço"
+]
+},
+"description-lot": {
+"por": [
+"Preço",
+"Preço",
+"Preço"
+]
+}
+}
+},
+{
+"pn": "847368-2026",
+"date": "2026-12-07",
+"title": "Portugal – Various school services – Aquisição de Serviços de Operacionalização dos Comboios de Bicicletas de Lisboa (CBL)",
+"type": "cn-standard",
+"buyer": "Município de Lisboa",
+"city": "Lisboa",
+"cc": "PRT",
+"place": "PT1A0",
+"cpv": [
+"80410000"
+],
+"value": 750000.0,
+"cur": "EUR",
+"award": 750000.0,
+"awardCur": "EUR",
+"duration": "3 YEAR",
+"framework": "none",
+"nature": "services",
+"procedure": "open",
+"deadline": "2027-01-08",
+"desc": "Aquisição de Serviços de Operacionalização dos Comboios de Bicicletas de Lisboa (CBL)",
+"url": "https://ted.europa.eu/en/notice/-/detail/847368-2026",
+"hits": [
+"concesión + bicicletas",
+"concessão + bicicletas"
+],
+"docs": "https://www.acingov.pt/acingovprod/2/zonaPublica/zona_publica_c/donwloadProcedurePiece/MTE3NjY5OA",
+"crit": {
+"type-lot": [
+"price"
+],
+"name-lot": {
+"por": [
+"Preço"
+]
+},
+"description-lot": {
+"por": [
+"Preço"
+]
+}
+}
+},
+{
+"pn": "848633-2026",
+"date": "2026-12-07",
+"title": "Romania – Landscaping work for green areas – Contract de lucrǎri pentru obiectivul de investiții: „Regenerare urbană zona CET Zalău”",
+"type": "can-standard",
+"buyer": "PRIMARIA MUNICIPIULUI ZALAU",
+"city": "Zalau",
+"cc": "ROU",
+"place": "RO116",
+"cpv": [
+"32323500",
+"34928400",
+"37535200",
+"45111211",
+"45111214",
+"45111220",
+"45111291",
+"45112710"
+],
+"value": 31820491.46,
+"cur": "RON",
+"award": 30236582.61,
+"awardCur": "RON",
+"winners": [
+"SC COMPANIA DE DEMOLARI INDUSTRIALE SRL"
+],
+"duration": "29 MONTH",
+"framework": "none",
+"nature": "works",
+"procedure": "open",
+"desc": "Scopul urmărit prin inițierea procedurii de atribuire a contractului de lucrǎri este semnarea unui contract de lucrǎri cu un operator economic specializat în vederea executării lucrărilor pentru obiectivul de investiții: „Regenerare urbană zona CET Zalău”. Obiectivul general îl reprezintă reconversia și refuncționalizarea terenului degradat și neutilizat din zona CET Zalău, zona fostei Centrale Electrice de Termoficare Zalău, într-un spațiu amenajat și recreativ pentru locuitorii municipiului Zalău. Obiectivele specifice ale proiectului sunt: - realizare alei pietonale și a accesului rutier și pietonal; - amenajare spații verzi (defrișarea vegetației existente degradate, modelarea terenului, plantare arbori și arbuști și însămânțarea cu gazon a terenului); - dotare cu mobilier urban (bănci, coșuri de gunoi, rastel); - împrejmuirea terenului; - realizarea sistemului de iluminat; - realizarea sistemului de irigații; - realizarea sistemului de supraveghere video; - realizare rețea de date (access point wireless); - racordarea la utilitățile publice a terenului obiect al investiției; - crearea de facilități pentru recreere pe terenul amenajat (echipamente joacă, sport și fitness); - amplasare toalete; - montarea echipamentelor pentru agrement. Prin proiectul tehnic și documentații s-au propuns următoarele categorii de lucrări: − Demolarea clădirilor propuse; − Terasamente; − Desfacerea gardului din metal existent; − Amenajarea unui loc de fitness pentru adolescenți și adulți; − Amenajarea unui loc de joacă pentru copii; − În perimetrul destinat copiilor se vor monta pavele din cauciuc sintetic; − Amenajare terenuri de sport; − Amplasarea unei pumptrack; − Amplasarea unei platforme subterane de colectare deșeuri; − Realizarea aleilor din asfalt cu borduri; − Realizare de pistă de alergat din asfalt și pistă de bicicletă; − Amenajare acces carosabil; − Montare bănci; − Amplasare cișmea de apă potabilă, din inox; − Amplasare coșuri de gunoi menajere selective; − Amenajare spații verzi; − Vegetația va fi formată din pâlcuri de arbori foioși, arbuști de talie mare și mică dispuse în așa fel încât să fie decorative tot timpul anului; − Gazonarea terenului; − Extindere rețea de apă PEHD PE100 SDR17 Dn160 PN10 L=386 ml; − Pe extindere s-a prevăzut 1 buc. cămin de vane și golire, 1 buc. cămin de vane și 4 buc. hidranți supraterani; − Branșament de apă complet echipat Dn32 – 1 buc.; − Realizarea unui sistem de irigații prin aspersiune automatizat; − Canalizare menajeră ",
+"url": "https://ted.europa.eu/en/notice/-/detail/848633-2026",
+"hits": [
+"concesión + bicicletas",
+"concessão + bicicletas"
+],
+"bids": [
+"2",
+"2",
+"0",
+"0",
+"2"
+],
+"bidsKind": [
+"tenders",
+"t-sme",
+"t-oth-eea",
+"t-no-eea",
+"t-esubm"
+],
+"rank": [
+"1"
+],
+"bidLow": 30236582.61,
+"bidHigh": 30236582.61,
+"winnerCc": [
+"ROU",
+"ROU",
+"ROU"
+],
+"crit": {
+"type-lot": [
+"price",
+"quality",
+"quality",
+"quality"
+],
+"name-lot": {
+"ron": [
+"Pretul ofertei",
+"Garanția lucrărilor, suplimentară garanției minime obligatorii",
+"Experiența experților cheie",
+"Experiența experților cheie"
+]
+},
+"description-lot": {
+"ron": [
+"Punctajul se acorda astfel: a) Pentru cel mai scazut dintre preturi se acorda punctajul maxim alocat; b) Pentru celelalte preturi ofertate punctajul P(n) se calculeaza proportional, astfel: P(n) = (Pret minim ofertat / Pret n) x punctaj maxim alocat.",
+"Pentru o perioadă de garanție a lucrărilor suplimentară (peste 5 ani minimă obligatorie) se va oferi următorul punctaj: a. Pentru 6 ani – 10 puncte; b. Cel putin 7 ani – 20 puncte Nu se vor puncta suplimentar garanțiile ofertate mai mari de 7 ani.",
+"Expertul face dovada participării în calitate de responsabil tehnic RTE în execuție de lucrări care includ amenajări de spații verzi, parcuri, locuri de joacă, zone de agrement și/sau lucrări de demolare în cadrul a minim 1 contract, maxim 2 contracte - 3 puncte; Expertul face dovada participării în calitate de responsabil tehnic RTE în execuție de lucrări care includ amenajări de spații verzi, parcuri, locuri de joacă, zone de agrement și/sau lucrări de demolare în cadrul a minim 3 contracte, maxim 4 contracte - 5 puncte; Expertul face dovada participării în calitate de responsabil tehnic RTE în execuție de lucrări care includ amenajări de spații verzi, parcuri, locuri de joacă, zone de agrement și/sau lucrări de demolare în cadrul a cel puțin 5 contracte - 10 puncte.",
+"Expertul face dovada participării în calitate de artificier autorizat pentru lucrări de demolare în cadrul a minim 1 contract, maxim 2 contracte - 3 puncte; Expertul face dovada participării în calitate de artificier autorizat pentru lucrări de demolare în cadrul a 3 contracte, maxim 4 contracte - 5 puncte; Expertul face dovada participării în calitate de artificier autorizat pentru lucrări de demolare în cadrul a cel puțin 5 contracte - 10 puncte."
+]
+},
+"number-lot": [
+"60",
+"20",
+"10",
+"10"
+],
+"number-weight-lot": [
+"per-exa",
+"per-exa",
+"per-exa",
+"per-exa"
+]
+}
+},
+{
+"pn": "848761-2026",
+"date": "2026-12-07",
+"title": "Hungary – Construction work – Új Nemzeti Galéria megvalósítása",
+"type": "can-standard",
+"buyer": "Városliget Ingatlanfejlesztő Zártkörűen Működő Részvénytársaság",
+"city": "Budapest",
+"cc": "HUN",
+"place": "HU110",
+"cpv": [
+"45000000",
+"45212300",
+"45212313"
+],
+"winners": [
+"STRABAG Építő Korlátolt Felelősségű Társaság"
+],
+"duration": "36 MONTH",
+"framework": "none",
+"nature": "works",
+"procedure": "neg-w-call",
+"desc": "Új Nemzeti Galéria és kapcsolódó projektelemek megvalósítása, generálkivitelezése a közbeszerzési dokumentumokban részletezettek szerint. Főbb megvalósítandó projektelemek: - Mélyépítés - Magasépítés - Integrált felügyeleti rendszer - Közműcsatlakozások - Talajszondamező telepítése Beépítési adatok: Beépítési mód: szabadon álló Telek területe: 962.303 m2 Tervezett beépített terület (terepszint felett): 13.440 m2 Tervezett beépített terület (terepszint alatt): 12.060 m2 Tervezett párkánymagasság: 24,98 m Tervezett épület legmagasabb pontja: 31,29 m2 Szintszám: -2 pinceszint + földszint + 4 emelet Az épület hasznos alapterülete: 48.665 m² Az épület összes bruttó szintterülete: 53.961 m2 Tömegformálás: A felmenő épülettömb négy, egymáshoz képest alaprajzilag elforgatott épülettömegből áll. A négy épületegység (A-D) mindegyike rendelkezik egy-egy közlekedő maggal, ezekben helyezkednek el a lépcsőházak, a gépészeti felvonó berendezések és a gépészeti aknák is. Ezek a magok biztosítják az épületrészek térbeli merevségét, amelyek mellett további kiegészítő merevítő elemek is alkalmazásra kerültek. A terület északkeleti oldala mentén egy fedett kerékpár tároló építmény épül. A Hermina út közelében helyezkedik el a -2P pinceszinthez vezető rakodórámpa feljárata. A rakodórámpa lehetővé teszi a műtárgyak, áruk és hulladék ki-, illetve beszállítását. Az épület hőellátását távhő hálózat biztosítja, valamint kiegészítő fűtésként a hűtőberendezés hulladékhőjét hasznosítják, és 3 hőszivattyú és geotermikus rendszer kerül kiépítésre. Főbb funkciók, műszaki alapadatok kerekítve: - Állandó kiállítótér: 11.215 m², ideiglenes kiállítóterek üveggalériával 1.825 m²) + csatlakozó műhelyek: 599m² - Rendezvényterem: 760 m2, közel 500 fő ülőhellyel - Kiállítótereket kiszolgáló raktárak: 2500 m2 - Előadótermek és szekció termek 268 m2, - Múzeumpedagógia tantermek és irodái 300 m2 - Főzőkonyha: napi 4-600 adagos melegkonyha, önkiszolgáló 200 férőhelyes, 220 m2-es fogyasztótérrel; - Kávézó: italok és készételek kiszolgálására 50 férőhelyes fogyasztótérrel - Irodák1.500 m2 - Kiszolgáló területek: előcsarnok, közlekedők, tetőterasz, vizes blokkok, gépészeti és elektromos területek, stb. - munkagödör térelhatárolás: 14-18 m mély vízzáró vasbeton résfal 9.300 m3 - lehorgonyzó cölöpözés 80-100 cm átmérővel összesen közel 12.000 fm cölöphossznyi beton bedolgozásával - vízzáró alaplemez kialakítás beton bedolgozásával 9.400 m3 - porszáraz kialakítású pincetömb befoglaló mérete 120 x 108 m (kb",
+"url": "https://ted.europa.eu/en/notice/-/detail/848761-2026",
+"hits": [
+"koncesszió + kerékpár"
+],
+"bids": [
+"4",
+"4",
+"4",
+"0",
+"1",
+"0",
+"1",
+"0",
+"0",
+"0",
+"0",
+"4"
+],
+"bidsKind": [
+"part-req",
+"tenders",
+"t-esubm",
+"t-micro",
+"t-small",
+"t-med",
+"t-sme",
+"t-oth-eea",
+"t-no-eea",
+"t-verif-inad",
+"t-verif-inad-low",
+"t-no-verif"
+],
+"winnerCc": [
+"HUN",
+"HUN",
+"HUN",
+"HUN",
+"HUN",
+"HUN"
+],
+"crit": {
+"type-lot": [
+"quality",
+"quality",
+"quality",
+"price"
+],
+"description-lot": {
+"hun": [
+"Az M2.1) alkalmassági követelményre bemutatott szakembernek az MV-É vagy azzal egyenértékű jogosultság megszerzéséhez meghatározott szakmai gyakorlati időn felül szerzett szakmai gyakorlata (hónap, min. 0 – max. 60 hó)",
+"Az M2.2) alkalmassági követelményre bemutatott szakembernek az MV-ÉV vagy azzal egyenértékű jogosultság megszerzéséhez meghatározott szakmai gyakorlati időn felül szerzett szakmai gyakorlata (hónap, min. 0 – max. 60 hó)",
+"Az M2.3) alkalmassági követelményre bemutatott szakembernek az MV-ÉG vagy azzal egyenértékű jogosultság megszerzéséhez meghatározott szakmai gyakorlati időn felül szerzett szakmai gyakorlata (hónap, min. 0 – max. 60 hó)",
+"Nettó ajánlati ár (Ft)"
+]
+},
+"number-lot": [
+"10",
+"10",
+"10",
+"70"
+],
+"number-weight-lot": [
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa"
+]
+}
+},
+{
+"pn": "845735-2026",
+"date": "2026-12-04",
+"title": "Belgium – Transport services (excl. Waste transport) – Overheidsopdracht voor diensten: Routeplanners in functie van verkeerssturing en reisadvies",
+"type": "can-standard",
+"buyer": "Mobiliteit en Parkeren Antwerpen AG",
+"city": "Antwerpen",
+"cc": "BEL",
+"place": "BE211",
+"cpv": [
+"60000000",
+"63700000"
+],
+"award": 1012595.6,
+"awardCur": "EUR",
+"winners": [
+"Be-Mobile bv"
+],
+"duration": "5 YEAR",
+"framework": "none",
+"nature": "services",
+"procedure": "neg-w-call",
+"desc": "De routeplanner geeft routeadvies voor routes met de fiets en te voet. Deze routeplanner houdt rekening met de infrastructuur voor deze doelgroepen, met fietssnelwegen, fietsroutes, oversteekplaatsen, fietsenparkings, trage wegen, etc. Gedifferentieerde snelheden voor fietsen (bv gewone fietsen = 16km/u, elektrische fietsen = 20km/u, speedpedelecs, …) is instelbaar per zone (bv binnen en buiten de ring van Antwerpen) en wordt meegenomen in het routeadvies. De routeplanner maakt gebruik van verschillende profielen zodat het advies kan worden aangepast aan de kortste, snelste, comfortabelste, knooppuntroute, etc. Optioneel kan ook een ‘slimste’ route worden meegegeven vb. een route die rekening houdt met verschillende parameters en instelbaar is. | Met ‘vervoer op maat’ wordt verwezen naar de onderste vervoerslaag van het openbaarvervoersmodel voor basisbereikbaarheid. Het is de vervoerslaag die inspeelt op de specifieke individuele mobiliteitsvragen van personen die geen toegang hebben tot de andere vervoerslagen omdat ze bijvoorbeeld minder mobiel zijn, afgelegen wonen of op onpopulaire tijdstippen wensen te reizen. De noemer ‘vervoer op maat’ dekt een grote lading. Het kan gaan om verplaatsingen van halte tot halte, maar evengoed om verplaatsingen van deur tot deur. Wat het doelpubliek betreft kan het zowel gaan om grote groepen als om individuen en zowel om de gewone gebruiker als om gebruikers die tot een bepaalde doelgroep (minder mobiel, ouderen, …) behoren. Anders dan bij de definitie van VVSG wordt deelmobiliteit in deze opdracht niet gezien als Vervoer op Maat. Deelmobiliteit (deelfietsen, deelsteps, deelscooters en deelauto’s) maakt geen deel uit van de routeplanner voor openbaar vervoer (zie hiervoor perceel 5). De routeplanner voor openbaar vervoer en vervoer op maat laat toe om routes met trein, tram, bus en waterbus te berekenen alsook overstappen hiertussen mee te nemen. Daarnaast is de routeplanner ook in staat om routeadvies voor vervoer op maat aan te bieden. Deze routeplanner houdt rekening met de dienstregeling alsook de dynamische update hiervan (bv vertragingen, verwachte drukte/bezetting). Indicatie van perron en wandelen binnen stations zit hier mee in. Hierbij wordt er op termijn een verbinding gemaakt met Vlaamse en Federale systemen zoals de mobiliteitscentrale voor Vervoer op Maat. | De routeplanner voor gemotoriseerd personenverkeer geeft accurate autoroutes. Ze integreert hiervoor historische, real-time en voorspellende verkeer",
+"url": "https://ted.europa.eu/en/notice/-/detail/845735-2026",
+"hits": [
+"concessie + deelfietsen",
+"concessie + fietsen",
+"deelfietsen"
+],
+"bids": [
+"1",
+"2",
+"1",
+"1",
+"1"
+],
+"bidsKind": [
+"tenders",
+"tenders",
+"tenders",
+"tenders",
+"tenders"
+],
+"bidLow": 252100.4,
+"bidHigh": 280646.4,
+"winnerCc": [
+"BEL",
+"BEL"
+],
+"crit": {
+"type-lot": [
+"price",
+"quality",
+"quality",
+"price",
+"quality",
+"quality",
+"price",
+"quality",
+"quality",
+"price",
+"quality",
+"quality",
+"price",
+"quality",
+"quality"
+],
+"description-lot": {
+"nld": [
+"Prijs",
+"Kwaliteit: -Plan van aanpak voor o.a. projectaanpak en onderlinge samenwerking (10 punten) -SLA voor beheer, onderhoud en ondersteuning (15 punten)",
+"Technische specificaties en functionaliteit: -Algemene functionele vereisten (15 punten) -Route logica vereisten (20 punten)",
+"Prijs",
+"Kwaliteit: -Plan van aanpak voor o.a. projectaanpak en onderlinge samenwerking (10 punten) -SLA voor beheer, onderhoud en ondersteuning (15 punten)",
+"Technische specificaties en functionaliteit: -Algemene functionele vereisten (15 punten) -Route logica vereisten (20 punten)",
+"Prijs",
+"Kwaliteit: -Plan van aanpak voor o.a. projectaanpak en onderlinge samenwerking (10 punten) -SLA voor beheer, onderhoud en ondersteuning (15 punten)",
+"Technische specificaties en functionaliteit: -Algemene functionele vereisten (15 punten) -Route logica vereisten (20 punten)",
+"Prijs",
+"Kwaliteit: -Plan van aanpak voor o.a. projectaanpak en onderlinge samenwerking (10 punten) -SLA voor beheer, onderhoud en ondersteuning (15 punten)",
+"Technische specificaties en functionaliteit: -Algemene functionele vereisten (15 punten) -Route logica vereisten (20 punten) Route logica vereisten",
+"Prijs",
+"Kwaliteit: -Plan van aanpak voor o.a. projectaanpak en onderlinge samenwerking (10 punten) -SLA voor beheer, onderhoud en ondersteuning (15 punten)",
+"Technische specificaties en functionaliteit: -Algemene functionele vereisten (15 punten) -Route logica vereisten (20 punten)"
+]
+},
+"number-lot": [
+"40",
+"25",
+"35",
+"40",
+"25",
+"35",
+"40",
+"25",
+"35",
+"40",
+"25",
+"35",
+"40",
+"25",
+"35"
+],
+"number-weight-lot": [
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa"
+]
+}
+},
+{
+"pn": "844141-2026",
+"date": "2026-12-04",
+"title": "Poland – Vehicle-fleet management services – Świadczenie usługi polegającej na uruchomieniu, zarządzaniu oraz kompleksowej eksploatacji systemu rowerów miejskich w Stalowej Woli",
+"type": "cn-standard",
+"buyer": "Sport i Rekreacja Stalowa Wola Sp. z o.o.",
+"city": "Stalowa Wola",
+"cc": "POL",
+"place": "PL824",
+"cpv": [
+"22460000",
+"34000000",
+"34431000",
+"35120000",
+"48151000",
+"48220000",
+"50111100"
+],
+"value": 3295355.89,
+"cur": "PLN",
+"award": 3295355.89,
+"awardCur": "PLN",
+"framework": "none",
+"nature": "services",
+"procedure": "open",
+"deadline": "2027-01-11",
+"desc": "1. Przedmiotem zamówienia jest świadczenie usługi polegającej na uruchomieniu, zarządzaniu oraz kompleksowej eksploatacji systemu rowerów miejskich w Stalowej Woli. 2. Przedmiot zamówienia obejmuje zamówienie podstawowe (gwarantowane) jak i zamówienie objęte prawem opcji tj.: 1) Funkcjonowanie 15 stacji rowerowych w uzgodnionej lokalizacji – zamówienie podstawowe (gwarantowane) oraz możliwość zwiększenia o 5 stacji rowerowych (zamówienie objęte prawem opcji). Zamawiający ma prawo do bezpłatnego przeniesienia dwóch stacji. 2) Zapewnienie 150 szt. rowerów: 125 rowerów standardowych, 10 rowerów dziecięcych, rower typu tandem 5 sztuk, 10 rowerów z fotelikiem dziecięcym – zamówienie podstawowe (gwarantowane) oraz możliwość opcji zwiększenia o 20 sztuk rowerów standardowych (zamówienie objęte prawem opcji). 3) Zapewnienie funkcjonowania w systemie 90% sprawnych rowerów. 4) Przygotowanie stacji rowerowej (dla 12 szt. rowerów) wraz z instalacją stojaków rowerowych i totemów informacyjnych w terminie umożliwiającym rozpoczęcie funkcjonowania systemu od 01.04.2027 r. 5) Wsparcie logistyczne oraz odpowiedzialność za system relokacji rowerów (tylko nocny). Zamawiający ma prawo do zgłoszenia dwóch dodatkowych bezpłatnych relokacji raz w roku. 6) Uruchomienie i funkcjonowanie 7 dni w tygodniu całodobowego BOK. 7) Zabezpieczenie rowerów w sezonie poza eksploatacyjnym. 8) Odpowiedzialność za domenę oraz aplikację, 9) Możliwość umieszczenia reklam na wszystkich rowerach, pozostawienie ramy w rowerach na umieszczenie herbu Miasta Stalowa Wola oraz logo Sport i Rekreacja Stalowa Wola Sp. z o.o. 3. Zamawiający zastrzega, iż wykonawcy winni w ramach oferty wycenić wszystkie elementy składowe zadania tj. zadanie podstawowe oraz część objętą prawem opcji. Nie wycenienie którejś z elementów składowych zadania (zamówienie podstawowe lub część objętą prawem opcji) i nie ujęciu jej w ofercie, będzie skutkować odrzuceniem oferty na podstawie art. 226 ust. 1 pkt 5 ustawy Pzp jako oferta niezgodna z warunkami zamówienia. 4. Szczegółowy zakres zamówienia określony został w załączniku nr 2 – Szczegółowy Opis Przedmiotu Zamówienia stanowiącego załącznik do SWZ. 5. Zamawiający nie wymaga przeprowadzenia przez Wykonawcy wizji lokalnej lub sprawdzenia przez niego dokumentów niezbędnych do realizacji zamówienia na miejscu u Zamawiającego. 6. Wykonawca stosownie do art. 95 ust. 1 ustawy Pzp zobowiązany będzie do: 1) Zatrudnienia przez Wykonawcę lub Podwykonawcę na podstawie umowy o pracę osób ",
+"url": "https://ted.europa.eu/en/notice/-/detail/844141-2026",
+"hits": [
+"concesión + bicicletas",
+"concessie + fietsen",
+"concession + bicycles",
+"concessione + biciclette",
+"concessão + bicicletas",
+"koncesja + rower",
+"koncesja + rowery",
+"rower miejski",
+"roweru miejskiego",
+"rowery miejskie"
+],
+"docs": "https://ezamowienia.gov.pl/mp-client/search/list/ocds-148610-eddfaf9a-f4a5-4324-94d3-216c4ca792c0",
+"crit": {
+"type-lot": [
+"price",
+"quality",
+"quality",
+"quality"
+],
+"name-lot": {
+"pol": [
+"Najniższa łączna cena ofertowa",
+"Termin usuwania awarii i usterek rowerów, stacji i sprzętu",
+"Moduł raportowania usterek i sprzętu",
+"Uniwersalny uchwyt na smartfon i sprzętu"
+]
+},
+"description-lot": {
+"pol": [
+"Najniższa łączna cena ofertowa",
+"Termin usuwania awarii i usterek rowerów, stacji i sprzętu",
+"Moduł raportowania usterek i sprzętu",
+"Uniwersalny uchwyt na smartfon i sprzętu"
+]
+},
+"number-lot": [
+"60",
+"20",
+"10",
+"10"
+],
+"number-weight-lot": [
+"per-exa",
+"per-exa",
+"per-exa",
+"per-exa"
+]
+}
+},
+{
+"pn": "846117-2026",
+"date": "2026-12-04",
+"title": "France – Financial consultancy services – Prestations d'assistance financière et de modélisation relative au suivi de la Délégation de service public de chauffage urbain (DSPCU) de Grenoble-Alpes-Métropole",
+"type": "can-standard",
+"buyer": "CCIAG",
+"city": "Grenoble",
+"cc": "FRA",
+"place": "FRK24",
+"cpv": [
+"66171000"
+],
+"award": 426525.0,
+"awardCur": "EUR",
+"winners": [
+"FINANCE CONSULT"
+],
+"framework": "none",
+"nature": "services",
+"procedure": "neg-w-call",
+"desc": "Prestations d'assistance financière et de modélisation relative au suivi de la Délégation de service public de chauffage urbain (DSPCU) de Grenoble-Alpes-Métropole",
+"url": "https://ted.europa.eu/en/notice/-/detail/846117-2026",
+"hits": [
+"délégation de service public + vélo",
+"délégation de service public + vélos"
+],
+"bids": [
+"3",
+"3"
+],
+"bidsKind": [
+"tenders",
+"t-esubm"
+],
+"winnerCc": [
+"FRA"
+]
+},
+{
+"pn": "844178-2026",
+"date": "2026-12-04",
+"title": "Norway – Construction work – Turnkey contract for Briskeby Fire Station, unclean/clean zone and new washing hall.",
+"type": "cn-standard",
+"buyer": "Oslo kommune v/ Oslobygg KF",
+"city": "Oslo",
+"cc": "NOR",
+"place": "NO081",
+"cpv": [
+"45000000",
+"45200000",
+"45216121"
+],
+"framework": "none",
+"nature": "works",
+"procedure": "open",
+"deadline": "2027-02-05",
+"desc": "The aim of this procurement is to establish facilities that allow the Fire and Rescue Agency to get cleaned equipment, turn-out clothing, vehicles and crew in an appropriate manner at Briskeby, in connection with the fire station's other operations. By creating barriers between unclean and clean zones, the risk to the crew of the station will be reduced. Establishing of these functions in connection with the existing fire station will strengthen the stand-by. The procurement includes the demolition of floors on the ground and covers in the existing basement car park, a building on northeastern parts of the site (the sandsilo) and a superstructure over the run-down ramp. A new basement shall be constructed that will include parking places for cars and bicycles, storerooms, changing rooms and technical rooms. Two buildings shall be constructed on top of the basement cover; One includes a laundry hall for vehicles, a laundry room and drying room for cleaning turn-out clothing and equipment. The second building includes waste management, dry cooler and ventilation throw-off from the basement. Industrigata 3B is described as an option in the tender documentation. The option includes renovation of the building, including upgrading of technical installations, establishment of meeting rooms and stores, as well as the establishment of a universally designed access and floor 1. The project shall be carried out with the fire station in full operation.",
+"url": "https://ted.europa.eu/en/notice/-/detail/844178-2026",
+"hits": [
+"concession + bicycles"
+],
+"docsLogin": "https://app.artifik.no/procurements/11497",
+"crit": {
+"type-lot": [
+"price",
+"quality",
+"quality",
+"quality"
+],
+"description-lot": {
+"eng": [
+"Price",
+"Project manager ́s competence and experience",
+"Assignment comprehension",
+"In this procurement, the environment is not weighted as an award criteria by 30% (cf. the Public Procurement Regulations § 5b (2)). The contracting authority has chosen to have strict minimum requirements for the environment, which it is clear that, according to the contracting authority, it will give a better environmental effect than setting up the environment as an award criterion. In accordance with the Public Procurement Act § 5b and 5c, the Contracting Authority is obliged to provide a justification for this in the competition documents. There are requirements for an emission free construction site, where all site machines and all equipment that is used at the construction site shall be emission free. Electricity or other zero emission technology shall be used if there is a need for drying or heating at the construction site. All vehicles used in the assignment shall be zero emission vehicles or biogas vehicles. This applies to all transport related to the project, including transport of matter to and from the construction site, as well as other transport of materials, machinery and waste. The requirements will contribute to reduced greenhouse gas emissions and reduced local pollution from machines and vehicles. Furthermore, it is planned for the reuse of materials, i.a. through the use of re-use brick and reused slate slate slabs in facades. The project also requires that the building shall be designed with the aim of future disassembly, reuse and material recovery. To support this, concrete requirements are set for disassembly construction systems, including the use of lime mortar in brick structures and screwed TRP roofs. This facilitates increased re-use of materials and reduces the need for extracting new resources in future renovation and demolition projects. There are also strict requirements for waste management at the construction site. The source sorting degree requirement is set at 90%, a target of maximum 25 kg building waste per m² gross has been established, and at least 70% of the waste shall be recycled. The requirements contribute to increased resource utilisation, reduced amount of waste and a lower environmental and climate impact from the project. Furthermore, the project sets requirements for the material ́s climate impact through a limit value for greenhouse gas emissions from materials. In addition an option has been included for the use of low carbon concrete class 50. Together with the requirement for energy performance equivalent to energy label B, this contributes to reducing the climate and environmental impact from both material use and energy use throughout the lifetime of the building. The above mentioned requirements are anchored in the project ́s environmental follow-up plan (MOP). The contracting authority estimates that the stipulated minimum requirements will give a better climate and environmental effect than the use of the environment as the award criteria, as the requirements ensure that all the offered systems fulfil the project ́s environmental ambitions. It is therefore considered that the minimum requirements provide greater security for actual target achievement and reduced climate and environmental impacts in the project within the project ́s limits."
+]
+},
+"number-lot": [
+"70",
+"10",
+"20",
+"0"
+],
+"number-weight-lot": [
+"per-exa",
+"per-exa",
+"per-exa",
+"per-exa"
+]
+}
+},
+{
+"pn": "843680-2026",
+"date": "2026-12-04",
+"title": "Slovakia – Water containers – DNS - prenájom sanitárnych kontajnerov, chemických WC a hygienických zariadení",
+"type": "can-standard",
+"buyer": "Ministerstvo obrany Slovenskej republiky",
+"city": "Bratislava - mestská časť Nové Mesto",
+"cc": "SVK",
+"place": "SVK",
+"cpv": [
+"24955000",
+"44613500",
+"44613800",
+"44619000",
+"60000000",
+"85142300",
+"90900000",
+"98390000"
+],
+"value": 2916666.67,
+"cur": "EUR",
+"award": 996.12,
+"awardCur": "EUR",
+"winners": [
+"Sanita a technika, s.r.o."
+],
+"duration": "48 MONTH",
+"framework": "none",
+"nature": "supplies",
+"procedure": "restricted",
+"desc": "Predmetom čiastkových zákaziek bude prenájom sanitárnych kontajnerov (kontajnerov na pitnú vodu a kontajnerov na odpadovú vodu - septik), chemických WC, hygienických zariadení a služieb s tým spojených (zabezpečenie vývozu septikov a dopĺňanie hygienických potrieb) na zabezpečenie služieb pre telesnú pohodu vrátane dopravy, inštalácie a zapojenia do inžinierskych sietí v mieste plnenia v areáloch a zariadeniach Ministerstva obrany SR a vojenských útvarov a zariadení Ozbrojených síl SR na celom území Slovenskej republiky. Verejný obstarávateľ zabezpečí spevnenú plochu a pripojenie k inžinierskym sieťam a pripojenie na hlavný zdroj elektrického prúdu o napätí 380 – 400 V. Do podrobnej špecifikácie predmetu zákazky v jednotlivých výzvach v rámci zriadeného DNS, môžu byť integrované sociálne alebo environmentálne požiadavky. Verejný obstarávateľ uplatňovaním spoločensky zodpovedného verejného obstarávania podporuje nie len lepšie pracovné podmienky zamestnancov a prácu sociálne znevýhodnených občanov, ale podporuje aj udržateľné využívanie prírodných zdrojov, dosahovanie zmien v správaní, ktoré smeruje k udržateľnej výrobe a spotrebe, a tiež podnecuje inovácie.",
+"url": "https://ted.europa.eu/en/notice/-/detail/843680-2026",
+"hits": [
+"concession + bike"
+],
+"bids": [
+"2",
+"2",
+"2",
+"0",
+"0",
+"0",
+"2",
+"0",
+"0"
+],
+"bidsKind": [
+"tenders",
+"part-req",
+"t-esubm",
+"t-no-eea",
+"t-no-verif",
+"t-oth-eea",
+"t-sme",
+"t-verif-inad",
+"t-verif-inad-low"
+],
+"rank": [
+"1"
+],
+"bidLow": 996.12,
+"bidHigh": 996.12,
+"winnerCc": [
+"SVK"
+],
+"crit": {
+"type-lot": [
+"price"
+],
+"name-lot": {
+"slk": [
+"Najnižšia cena celkom za predmet zákazky v EUR s DPH."
+]
+},
+"description-lot": {
+"slk": [
+"Najnižšia cena celkom za predmet zákazky vyjadrená v EUR s DPH zaokrúhlená na 2 desatinné miesta. Cena celkom za predmet zákazky musí zahŕňať ekonomicky oprávnené náklady a primeraný zisk uchádzača."
+]
+},
+"number-lot": [
+"1"
+],
+"number-weight-lot": [
+"dec-exa"
+]
+}
+},
+{
+"pn": "843299-2026",
+"date": "2026-12-04",
+"title": "Spain – Cycles with auxiliary motors – Sistema de préstamo de bicicletas eléctricas en el municipio de Camargo incluido en el Plan de Actuación Integrado de Camargo",
+"type": "cn-standard",
+"buyer": "Alcaldía del Ayuntamiento de Camargo",
+"city": "Muriedas - Camargo",
+"cc": "ESP",
+"place": "ES130",
+"cpv": [
+"34422000",
+"45233293",
+"45310000",
+"79420000"
+],
+"value": 709303.58,
+"cur": "EUR",
+"award": 709303.58,
+"awardCur": "EUR",
+"duration": "2 YEAR",
+"framework": "none",
+"nature": "supplies",
+"procedure": "open",
+"deadline": "2027-01-04",
+"desc": "El contrato tiene por objeto el suministro de bicicletas eléctricas y la instalación, puesta en funcionamiento y servicio de explotación integral de un sistema público de préstamo de bicicletas eléctricas en el municipio de Camargo.. Se pretende una solución integral de movilidad sostenible contemplándose también, la posibilidad de futuras ampliaciones.",
+"url": "https://ted.europa.eu/en/notice/-/detail/843299-2026",
+"hits": [
+"concesión + bicicletas",
+"concessie + fietsen",
+"concessão + bicicletas",
+"koncesja + rower",
+"koncesja + rowery"
+],
+"docs": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SVxkw%2BggkZQ36J9Lctlsuw%3D%3D",
+"crit": {
+"type-lot": [
+"quality",
+"quality",
+"price",
+"quality",
+"quality"
+],
+"description-lot": {
+"spa": [
+"Conversión de los dos módulos sin recarga eléctrica a módulos con capacidad de recarga eléctrica.",
+"Incremento del número de bicicletas.",
+"Mejor oferta económica.",
+"Ampliación del plazo de garantía.",
+"Memoria Técnica ."
+]
+},
+"number-lot": [
+"10",
+"10",
+"40",
+"10",
+"30"
+],
+"number-weight-lot": [
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa"
+]
+}
+},
+{
+"pn": "843725-2026",
+"date": "2026-12-04",
+"title": "Slovakia – Cycle path construction work – Cyklotrasa Lipovec - Vrútky",
+"type": "cn-standard",
+"buyer": "Žilinský samosprávny kraj",
+"city": "Žilina",
+"cc": "SVK",
+"place": "SK031",
+"cpv": [
+"45233162"
+],
+"value": 6609572.53,
+"cur": "EUR",
+"award": 6609572.53,
+"awardCur": "EUR",
+"duration": "365 DAY",
+"framework": "none",
+"nature": "works",
+"procedure": "open",
+"deadline": "2027-01-12",
+"desc": "Predmetom zákazky je výstavba cyklodopravnej trasy spájajúca obec Lipovec a mesto Vrútky. Začiatok cyklodopravnej trasy sa napája na projekty cyklotrás „Žilina – Vrútky – Martin, úseky Strečno – Lipovec, Vrútky, Vrútky – Martin, mimo cestného telesa I/18 (cyklodopravná trasa) – etapa Nezbudská Lúčka - Lipovec“, v katastrálnom území obce Lipovec. Cyklodopravná trasa sa skladá z hlavnej trasy „Trasa 1“ a jednosmernej „Trasy 2“. Viac k predmetu zákazky je uvedené v časti B.1 „Opis predmetu zákazky“ predmetných súťažných podkladov. Projektová dokumentácia, výkaz výmer je súčasťou súťažných podkladov (ďalej len „SP“) ako samostatná príloha „B“.",
+"url": "https://ted.europa.eu/en/notice/-/detail/843725-2026",
+"hits": [
+"concesión + bicicletas",
+"concessão + bicicletas"
+],
+"docs": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/dokumenty/570291",
+"crit": {
+"type-lot": [
+"price"
+],
+"name-lot": {
+"slk": [
+"najnižšia celková cena v EUR s DPH"
+]
+},
+"description-lot": {
+"slk": [
+"Kritérium: Celková najnižšia cena v EUR s DPH za predmet zákazky"
+]
+},
+"number-lot": [
+"100"
+],
+"number-fixed-lot": [
+"fix-tot"
+]
+}
+},
+{
+"pn": "844635-2026",
+"date": "2026-12-04",
+"title": "Netherlands – Construction work for water projects – Keringsopgave Hollandsekade",
+"type": "cn-standard",
+"buyer": "Hoogheemraadschap De Stichtse Rijnlanden",
+"city": "HOUTEN",
+"cc": "NLD",
+"place": "NL365",
+"cpv": [
+"43200000",
+"44212410",
+"45233162",
+"45240000",
+"45243510",
+"45246200"
+],
+"framework": "none",
+"nature": "works",
+"procedure": "open",
+"deadline": "2027-02-08",
+"desc": "De Hollandsekade is gelegen in het westen van het Woerdense Verlaat en vormt de verbinding tussen de Milandweg en de Meije. De kade is de noordelijke grens tussen ons waterschap en dat van Waterschap Rijnland. Het project valt binnen de gemeente Nieuwkoop en de provincie Zuid-Holland. De gezamenlijke opgave wordt aanbesteed via één aanbestedingsprocedure en ondergebracht in één RAW-bestek. HDSR treedt daarbij op als penvoerder. De gemeente Nieuwkoop is mede-aanbestedende dienst en mede-opdrachtgever. Het betreft de regionale waterkering verdeeld in 3 vakken. De vakken hebben een lengte van resp. 630m (vak I) en 1840m (vak II en III samen). Het projectgebied start oostelijk ter hoogte van de Slikkendammersluis bij de aansluiting Hollandsekade en Milandweg in Woerdense Verlaat en loopt in westelijke richting naar de Meije en eindigt nabij de werkschuur de Kievit van Natuurmonumenten.",
+"url": "https://ted.europa.eu/en/notice/-/detail/844635-2026",
+"hits": [
+"concesión + bicicletas",
+"concessão + bicicletas"
+],
+"docs": "https://www.tenderned.nl/aankondigingen/overzicht/452229",
+"crit": {
+"type-lot": [
+"quality",
+"quality",
+"quality",
+"price"
+],
+"name-lot": {
+"nld": [
+"Borging stikstofdepositie 0,00 mol N/ha/jaar",
+"Beheersing uitvoeringsplanning",
+"Logistieke continuïteit en bereikbaarheid",
+"Prijs"
+]
+},
+"description-lot": {
+"nld": [
+"Zie paragraaf 5.4 van de inschrijfleidraad",
+"Zie paragraaf 5.5 van de inschrijfleidraad",
+"Zie paragraaf 5.6 van de inschrijfleidraad",
+"64"
+]
+},
+"number-lot": [
+"14",
+"14",
+"8",
+"64"
+],
+"number-weight-lot": [
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa"
+]
+}
+},
+{
+"pn": "845287-2026",
+"date": "2026-12-04",
+"title": "Poland – Cycle path construction work – „Rowerowe Roztocze. Drogi pieszo – rowerowe w obszarach wiejskich. Rozbudowa dróg powiatowych nr 2737L, 2740L, 2739L w zakresie budowy dróg pieszo – rowerowych”",
+"type": "cn-standard",
+"buyer": "Powiat Kraśnicki",
+"city": "Kraśnik",
+"cc": "POL",
+"place": "PL815",
+"cpv": [
+"45100000",
+"45111200",
+"45232130",
+"45233140",
+"45233162",
+"45233222",
+"45233290",
+"45311100"
+],
+"duration": "14 MONTH",
+"framework": "none",
+"nature": "works",
+"procedure": "open",
+"deadline": "2026-12-14",
+"desc": "1. Przedmiot zamówienia obejmuje wykonanie czterech odcinków dróg pieszo-rowerowych: • Odcinek I – droga powiatowa nr 2737L w miejscowościach Słodków Pierwszy, Słodków Drugi, Słodków Trzeci w gminie Kraśnik: 1)Lokalizacja:miejscowości Słodków Pierwszy, Słodków Drugi i Słodków Trzeci, gmina Kraśnik, powiat kraśnicki, województwo lubelskie; obręby ewidencyjne 0012 Słodków I, 0013 Słodków II, 0014 Słodków III, jednostka ewidencyjna 060705_2 2)Kilometraż:od km 0+000 do km 3+856,72 (kilometraż roboczy) 3)Długość odcinka: 3 856,72 m, w tym droga dla pieszych i rowerów szer. 3,0 m o długości 2 716,72 m oraz droga dla rowerów szer. 2,5–3,0 m o długości 1 140 m • Odcinek II – droga powiatowa nr 2737L w miejscowości Szastarka w gminie Szastarka: 1) Lokalizacja: miejscowość Szastarka, gmina Szastarka, powiat kraśnicki, województwo lubelskie; obręb ewidencyjny 0014 Szastarka, jednostka ewidencyjna 060706_2 2) Kilometraż: od km 5+085 do km 6+912,59 (kilometraż roboczy – kontynuacja kilometrażu DP 2737L) 3) Długość odcinka: 1 827,59 m • Odcinek III – droga powiatowa nr 2739L w miejscowości Brzozówka i Brzozówka Kolonia w gminie Szastarka: 1) Lokalizacja: miejscowości Brzozówka i Brzozówka Kolonia, gmina Szastarka, powiat kraśnicki, województwo lubelskie; obręby ewidencyjne 0003 Brzozówka i 0004 Brzozówka Kolonia, jednostka ewidencyjna 060706_2 2) Kilometraż: od km 0+841,47 do km 1+339,05 (kilometraż roboczy) 3) Długość odcinka:497,58 m • Odcinek IV – droga powiatowa nr 2740L w miejscowości Brzozówka, Moczydła Stare, Majdan – Obleszcze w gminie Szastarka: 1) Lokalizacja: miejscowości Brzozówka, Moczydła Stare i Majdan-Obleszcze, gmina Szastarka, powiat kraśnicki, województwo lubelskie; obręby ewidencyjne 0003 Brzozówka, 0007 Majdan Obleszcze, 0008 Moczydła Stare, jednostka ewidencyjna 060706_2 2) Kilometraż: od km 1+995,97 do km 4+681,66 (kilometraż roboczy) 3) Długość odcinka: 2 685,69 m UWAGA - Zamawiający nie dopuszcza składania ofert częściowych. W związku z powyższym Wykonawca składając ofertę w niniejszym postępowaniu obowiązany jest złożyć ofertę na cztery zadania. W przypadku niezłożenia oferty na cztery zadania, Zamawiający odrzuci ofertę na podstawie art. 226 ust. 1 pkt 5 ustawy. 2. Zamówienie realizowane jest w ramach projektu współfinansowanego ze środków Unii Europejskiej 3. Szczegółowy opis przedmiotu zamówienia zawiera dokumentacja projektowa stanowiąca Załącznik nr 1a, 1b, 1c i 1d do SWZ zamieszczonej na stronie https://powiatkrasnicki.ezamawiajacy.pl 4. ",
+"url": "https://ted.europa.eu/en/notice/-/detail/845287-2026",
+"hits": [
+"concesión + bicicletas",
+"concessão + bicicletas"
+],
+"docs": "https://powiatkrasnicki.ezamawiajacy.pl",
+"crit": {
+"type-lot": [
+"price",
+"quality"
+],
+"name-lot": {
+"pol": [
+"Cena",
+"Okres gwarancji"
+]
+},
+"description-lot": {
+"pol": [
+"Cc = (Cn / Co) x 60 pkt, gdzie: Cc – przyznane punkty w kryterium cena; Cn – najniższa cena ofertowa (brutto) spośród wszystkich ważnych ofert; Co – cena oferty ocenianej (brutto).",
+"Og = [(Ob – Omin) / (Omax – Omin)] x 40 pkt, gdzie: Og– przyznane punkty w kryterium okres gwarancji; Ob – okres gwarancji badanej oferty; Omin – minimalny okres gwarancji określony przez Zamawiającego równy 60 miesięcy; Omax – maksymalny okres gwarancji określony przez Zamawiającego równy 84 miesięcy."
+]
+},
+"number-lot": [
+"60",
+"40"
+],
+"number-weight-lot": [
+"poi-exa",
+"poi-exa"
+]
+}
+},
+{
+"pn": "845737-2026",
+"date": "2026-12-04",
+"title": "Poland – Cycle path construction work – „Rowerowe Roztocze. Drogi pieszo – rowerowe w obszarach miejskich. Rozbudowa dróg powiatowych nr 2704L, 2757L, 2702L, 2748L w zakresie budowy dróg pieszo – rowerowych.”",
+"type": "cn-standard",
+"buyer": "Powiat Kraśnicki",
+"city": "Kraśnik",
+"cc": "POL",
+"place": "PL815",
+"cpv": [
+"45100000",
+"45111200",
+"45112710",
+"45232130",
+"45233140",
+"45233162",
+"45233222",
+"45233290"
+],
+"duration": "12 MONTH",
+"framework": "none",
+"nature": "works",
+"procedure": "open",
+"deadline": "2026-12-14",
+"desc": "1. Przedmiot zamówienia obejmuje dwa odcinki: • Etap I – Rozbudowa drogi powiatowej nr 2704L – ul. Nadstawna w Kraśniku: 1) Lokalizacja: miasto Kraśnik, powiat kraśnicki, województwo lubelskie; obręb ewidencyjny 0004 Budzyń, jednostka ewidencyjna 060701_1 2) Kilometraż: od km 0+016 do km 0+504 (kilometraż roboczy) Długość odcinka: 488 m (droga dla pieszych i rowerów zakończona w km 0+495,58) • Etap III – Rozbudowa dróg powiatowych nr 2748L – ul. Kolejowa oraz nr 2702L – ul. Lubelska w Kraśniku: 1) Lokalizacja: miasto Kraśnik, powiat kraśnicki, województwo lubelskie; obręby ewidencyjne 0007 Zarzecze I oraz 0008 Stacja Kolejowa, jednostka ewidencyjna 060701_1 2) Kilometraż; ul. Kolejowa – od km 0+085,20 do km 2+505,0; ul. Lubelska – od km 0+000 do km 0+167 (kilometraż roboczy) 3) Długość odcinka: 2 496 m (2 329 m w ciągu ul. Kolejowej oraz 167 m w ciągu ul. Lubelskiej) 2. Zamówienie realizowane jest w ramach projektu współfinansowanego ze środków Unii Europejskiej UWAGA - Zamawiający nie dopuszcza składania ofert częściowych. W związku z powyższym Wykonawca składając ofertę w niniejszym postępowaniu obowiązany jest złożyć ofertę na dwia zadania. W przypadku niezłożenia oferty na dwa zadania, Zamawiający odrzuci ofertę na podstawie art. 226 ust. 1 pkt 5 ustawy. 3. Szczegółowy opis przedmiotu zamówienia zawiera dokumentacja projektowa stanowiąca Załącznik nr 1a i 1 b do SWZ zamieszczonej na stronie https://powiatkrasnicki.ezamawiajacy.pl 4. Przedmiot zamówienia należy wykonywać przy udziale osób posiadających odpowiednie kwalifikacje i doświadczenie do pełnienia samodzielnych funkcji technicznych w budownictwie. 5. Jeżeli w opisie przedmiotu zamówienia ujęto zapis wynikający z KNR lub KNNR wskazujący na konieczność wykorzystywania przy realizacji zamówienia konkretnego sprzętu o konkretnych parametrach, Zamawiający dopuszcza używanie innego sprzętu, o ile zapewni to osiągnięcie zakładanych parametrów projektowych i nie spowoduje ryzyka niezgodności wykonanych prac z dokumentacją techniczną. 6. Realizacja przedmiotu zamówienia powinna być wykonana w oparciu o obowiązujące przepisy, w szczególności ustawy z dnia 7 lipca 1994 r. Prawo budowlane (Dz. U. z 2026 r. poz. 524, z późn. zm.) wraz z przepisami wykonawczymi, przez Wykonawcę posiadającego odpowiednie doświadczenie, potencjał wykonawczy oraz dysponującego osobami posiadającymi odpowiednie doświadczenie i kwalifikacje. 7. Materiały użyte przez wykonawcę powinny odpowiadać, co do jakości, wymogom wyrobów dopu",
+"url": "https://ted.europa.eu/en/notice/-/detail/845737-2026",
+"hits": [
+"concesión + bicicletas",
+"concessão + bicicletas"
+],
+"docs": "https://powiatkrasnicki.ezamawiajacy.pl",
+"crit": {
+"type-lot": [
+"price",
+"quality"
+],
+"name-lot": {
+"pol": [
+"Cena",
+"Okres gwarancji"
+]
+},
+"description-lot": {
+"pol": [
+"Cc = (Cn / Co) x 60 pkt, gdzie: Cc – przyznane punkty w kryterium cena; Cn – najniższa cena ofertowa (brutto) spośród wszystkich ważnych ofert; Co – cena oferty ocenianej (brutto).",
+"Og = [(Ob – Omin) / (Omax – Omin)] x 40 pkt, gdzie: Og– przyznane punkty w kryterium okres gwarancji; Ob – okres gwarancji badanej oferty; Omin – minimalny okres gwarancji określony przez Zamawiającego równy 60 miesięcy; Omax – maksymalny okres gwarancji określony przez Zamawiającego równy 84 miesięcy."
+]
+},
+"number-lot": [
+"60",
+"40"
+],
+"number-weight-lot": [
+"poi-exa",
+"poi-exa"
+]
+}
+},
+{
+"pn": "846507-2026",
+"date": "2026-12-04",
+"title": "Czechia – Construction work – Realizace protipovodňových opatření města Brna - Etapy IX,X,XI – výběr zhotovitele",
+"type": "cn-standard",
+"buyer": "statutární město Brno",
+"city": "Brno",
+"cc": "CZE",
+"place": "CZ064",
+"cpv": [
+"42122220",
+"45000000",
+"45111100",
+"45112000",
+"45112700",
+"45221000",
+"45221200",
+"45232400"
+],
+"value": 2970000000.0,
+"cur": "CZK",
+"award": 2970000000.0,
+"awardCur": "CZK",
+"duration": "106 MONTH",
+"framework": "none",
+"nature": "works",
+"procedure": "open",
+"deadline": "2026-12-17",
+"desc": "Předmětem zadávacího řízení je uzavření smlouvy o dílo dle Smluvních podmínek pro výstavbu pozemních a inženýrských sítí staveb projektovaných objednatelem dle FIDIC RED BOOK, 1. vydání, 1999, vydaných v českém překladu Českou asociací konzultačních inženýrů (CACE) v roce 2017, a dalších dokumentů tvořících smlouvu o dílo. Předmětem plnění Veřejné zakázky jsou stavební práce v rámci realizace Díla zahrnující zejména činnosti dle odst. 4.2.4 Zadávací dokumentace. Kompletní seznam realizovaných stavebních objektů v rámci Veřejné zakázky je uveden v příloze č. 7 ZD. Dílo je děleno na následující Sekce: a) Sekce 1 – Stavební objekty přeložek; b) Sekce 2 – Stavební objekty zařazené do projektu – Způsobilé výdaje; c) Sekce 3 – Stavební objekty zařazené do projektu – Nezpůsobilé výdaje; d) Sekce 4 – Stavební objekty zařazené mimo projekt, (v podrobnostech k jednotlivým Sekcím viz příloha č. 7 ZD /Technická specifikace/). Dodavatel bude provádět stavební práce při realizaci Díla, konkrétně se jedná o výstavbu protipovodňových opatření, a to včetně provedení souvisejících terénních a krajinných úprav, a to za podmínek dále specifikovaných ve Smlouvě.",
+"url": "https://ted.europa.eu/en/notice/-/detail/846507-2026",
+"hits": [
+"concesión + bicicletas",
+"concessão + bicicletas"
+],
+"docs": "https://ezak.brno.cz/",
+"crit": {
+"type-lot": [
+"price",
+"quality"
+],
+"name-lot": {
+"ces": [
+"Nabídková cena",
+"Zkušenosti klíčových členů realizačního týmu dodavatele"
+]
+},
+"description-lot": {
+"ces": [
+"V rámci tohoto kritéria bude hodnocena nabídková cena za předmět plnění Veřejné zakázky zpracovaná v souladu s čl. 23. ZD.",
+"V rámci tohoto kritéria bude Zadavatel hodnotit zkušenosti níže uvedených členů realizačního týmu dodavatele (na každé pozici budou Zadavatelem hodnoceny zkušenosti pouze jedné osoby, které budou uvedeny nad rámec kvalifikace požadované dle ust. § 79 odst. 2 písm. c) ZZVZ), kteří budou odpovídat za výstavbu: a) Hlavní stavbyvedoucí, b) Stavbyvedoucí protipovodňových opatření. Blíže viz ZD."
+]
+},
+"number-lot": [
+"80",
+"20"
+],
+"number-weight-lot": [
+"per-exa",
+"per-exa"
+]
+}
+},
+{
+"pn": "843196-2026",
+"date": "2026-12-04",
+"title": "Belgium – Insurance services – Diverse verzekeringen voor stad en OCMW",
+"type": "can-standard",
+"buyer": "Stadsbestuur Diksmuide",
+"city": "Diksmuide",
+"cc": "BEL",
+"place": "BE252",
+"cpv": [
+"66510000"
+],
+"award": 1055000.0,
+"awardCur": "EUR",
+"winners": [
+"Ethias nv"
+],
+"framework": "fa-wo-rc",
+"nature": "services",
+"procedure": "neg-w-call",
+"desc": "Luik 1: Arbeidsongevallen en aanvullende bovenwettelijke verzekering Luik 2: Lichamelijke ongevallenverzekering | Luik 1: Verzekering Algemene Burgerlijke Aansprakelijkheid en rechtsbijstand. Luik 2: Verzekering Objectieve Aansprakelijkheid Brand en Ontploffing. Luik 3: Verzekering Burgerlijke Aansprakelijkheid Mandatarissen en BA-bestuurder. Luik 4: Verzekering Burgerlijke Aansprakelijkheid en lichamelijke ongevallen schoolpolis (GBS) Luik 5: Verzekering Burgerlijke Aansprakelijkheid en lichamelijke ongevallen schoolpolis (Kadens) Luik 6: Verzekering Ongevallen en Burgerlijke Aansprakelijkheid diverse activiteiten | Luik 1: Verzekering Brand en aanverwante gevaren Luik 2: Verzekering Alle Risico’s elektronica/informatica Luik 3: Verzekering Alle Risico’s kunstwerken Luik 4: Verzekering Openbare speelpleinen en Fietsen | Luik 1: Verzekering en rechtsbijstand motorvoertuigen Luk 2: Omnium dienstverplaatsingen",
+"url": "https://ted.europa.eu/en/notice/-/detail/843196-2026",
+"hits": [
+"concessie + fietsen"
+],
+"bids": [
+"1",
+"2",
+"1",
+"2",
+"1",
+"2",
+"1",
+"2"
+],
+"bidsKind": [
+"tenders",
+"part-req",
+"tenders",
+"part-req",
+"tenders",
+"part-req",
+"tenders",
+"part-req"
+],
+"bidLow": 237125.9,
+"bidHigh": 237125.9,
+"winnerCc": [
+"BEL"
+],
+"crit": {
+"type-lot": [
+"cost",
+"quality",
+"cost",
+"quality",
+"cost",
+"cost",
+"quality",
+"quality",
+"cost",
+"cost",
+"quality",
+"quality",
+"cost",
+"cost",
+"quality",
+"quality"
+],
+"description-lot": {
+"nld": [
+"Prijs",
+"Dienstverlening",
+"Premievoetgarantie",
+"Waarborgen",
+"Prijs",
+"Premievoetgarantie",
+"Dienstverlening",
+"Waarborgen",
+"Prijs",
+"Premievoetgarantie",
+"Dienstverlening",
+"Waarborgen",
+"Prijs",
+"Premievoetgarantie",
+"Dienstverlening",
+"Waarborgen"
+]
+},
+"number-lot": [
+"60",
+"25",
+"10",
+"5",
+"60",
+"10",
+"25",
+"5",
+"60",
+"10",
+"25",
+"5",
+"60",
+"10",
+"25",
+"5"
+],
+"number-weight-lot": [
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa"
+]
+}
+},
+{
+"pn": "845173-2026",
+"date": "2026-12-04",
+"title": "Poland – Construction work – „Adaptacja terenów przyległych do Promenady Niemena w Częstochowie do zmian klimatu” - zaprojektowanie i wykonanie robót dla inwestycji prowadzonej w systemie „zaprojektuj i buduj”",
+"type": "cn-standard",
+"buyer": "Gmina Miasto Częstochowa",
+"city": "Częstochowa",
+"cc": "POL",
+"place": "PL224",
+"cpv": [
+"45000000",
+"45100000",
+"45110000",
+"45111291",
+"45200000",
+"45231300",
+"45233253",
+"45262500"
+],
+"framework": "none",
+"nature": "works",
+"procedure": "open",
+"deadline": "2027-01-11",
+"desc": "Realizacja zadania pn: „Adaptacja terenów przyległych do Promenady Niemena w Częstochowie do zmian klimatu” polegającego na zaprojektowaniu i wykonaniu robót dla inwestycji prowadzonej w systemie „zaprojektuj i buduj”. Zakres przedmiotu zamówienia obejmuje m.in.: 1) opracowanie kompleksowej dokumentacji projektowej wraz z pozyskaniem wszystkich niezbędnych do realizacji robót budowlanych ostatecznych decyzji administracyjnych dla adaptacji terenów przyległych do Promenady Niemena w Częstochowie do zmian klimatu, 2) wykonanie robót budowlanych według opracowanej przez Wykonawcę w ramach przedmiotowego zamówienia kompleksowej dokumentacji projektowej dla zadania inwestycyjnego „Adaptacja terenów przyległych do Promenady Niemena w Częstochowie do zmian klimatu”, 3) pełnienie nadzoru autorskiego podczas realizacji robót na podstawie dokumentacji sporządzonej przez Wykonawcę w ramach inwestycji prowadzonej w systemie „zaprojektuj i buduj”. UWAGA: Inwestycja została podzielona na dwa obszary funkcjonalno – realizacyjne oznaczone jako: - podobszar A – obejmujący teren zlokalizowany pomiędzy ul. Brzeźnicką a ul. Rolniczą oraz całość cieku wodnego z niezbędną infrastrukturą techniczną, z wyłączeniem ogrodu leśnego, - podobszar B – obejmujący teren od ul. Rolniczej do Lasu Aniołowskiego wraz z ogrodem leśnym. Podział ten wynika z odrębnych źródeł dofinansowania, w tym środków pochodzących z programów unijnych. Na obecnym etapie została podpisana umowa na dofinansowanie, obejmująca podobszar A. W związku z powyższym zadanie zostanie podzielone na dwa etapy: - I etap obejmuje opracowanie dokumentacji projektowo – kosztorysowej dla podobszaru A i B, bez uwzględnienia toalety publicznej zlokalizowanej w podobszarze B oraz wykonanie robót budowlanych na terenie objętym podobszarem A, - II etap obejmuje wykonanie robót budowlanych na terenie objętym podobszarem B, z wyłączeniem toalety publicznej. Zamawiający zastrzega sobie prawo do odstąpienia od realizacji drugiego etapu, w przypadku gdy nie zostanie uzyskane dofinansowanie na jego realizację. Zakres inwestycji: 1. opracowanie kompleksowej Dokumentacji Projektowej dla wszystkich branż, zgodnie z wymaganiami określonymi w PFU oraz w Prawie Budowlanym, 2. uzyskanie ostatecznych decyzji administracyjnych umożliwiających kompleksowe wykonanie zadania inwestycyjnego, w szczególności pozwolenia na budowę. Opracowana Dokumentacja Projektowa wymaga uzyskania akceptacji Zamawiającego przed uzyskaniem decyzji administracyjnych (",
+"url": "https://ted.europa.eu/en/notice/-/detail/845173-2026",
+"hits": [
+"koncesja + rower",
+"koncesja + rowery"
+],
+"docs": "https://ezamowienia.gov.pl/mp-client/search/list/ocds-148610-b2b7e9a7-4dbd-4298-9298-7732d5b382ac",
+"crit": {
+"type-lot": [
+"price",
+"quality"
+],
+"name-lot": {
+"pol": [
+"całkowita cena ryczałtowa brutto",
+"długość okresu gwarancji"
+]
+},
+"description-lot": {
+"pol": [
+"całkowita cena ryczałtowa brutto - opis kryteriów oceny ofert wagi tych kryteriów i sposób oceny ofert znajduje się w pkt. 17 SWZ",
+"długość okresu gwarancji - opis kryteriów oceny ofert wagi tych kryteriów i sposób oceny ofert znajduje się w pkt. 17 SWZ"
+]
+},
+"number-lot": [
+"98",
+"2"
+],
+"number-weight-lot": [
+"per-exa",
+"per-exa"
+]
+}
+},
+{
+"pn": "845227-2026",
+"date": "2026-12-04",
+"title": "Poland – Construction work for multi-dwelling buildings and individual houses – „Budowa trzech budynków mieszkalnych wielorodzinnych, wiaty na rowery oraz niezbędnej infrastruktury technicznej na terenie nieruchomości przy ul. Bocznej w Krośnie”",
+"type": "cn-standard",
+"buyer": "Mosińskie Towarzystwo Budownictwa Społecznego Sp. z o.o.",
+"city": "Mosina",
+"cc": "POL",
+"place": "PL418",
+"cpv": [
+"45000000",
+"45100000",
+"45210000",
+"45211000",
+"45231300",
+"45300000",
+"45310000",
+"45330000"
+],
+"framework": "none",
+"nature": "works",
+"procedure": "open",
+"deadline": "2027-01-04",
+"desc": "1. Przedmiotem zamówienia jest kompleksowe wykonanie robót budowlanych dla inwestycji pn. „Budowa trzech budynków mieszkalnych wielorodzinnych, wiaty na rowery oraz niezbędnej infrastruktury technicznej na terenie nieruchomości przy ul. Bocznej w Krośnie”, na działkach nr ewid. 83/35 (część), 83/37 (część), 83/40 (część), 83/41, 83/42, 83/43 i 83/44, obręb Krosno, gmina Mosina. 2. Inwestycja obejmuje trzy budynki mieszkalne wielorodzinne, czterokondygnacyjne i niepodpiwniczone, wraz z zagospodarowaniem terenu, wiatą na rowery oraz niezbędną infrastrukturą techniczną. Zgodnie z projektem architektoniczno-budowlanym zaprojektowano łącznie 53 lokale mieszkalne, w tym dwa lokale przystosowane do potrzeb osób z niepełnosprawnościami; każdy budynek wyposażony będzie w dźwig osobowy. 3. Podstawowe parametry projektowanej zabudowy, zgodnie z projektem architektoniczno-budowlanym: łączna powierzchnia zabudowy ok. 1 037,94 m², łączna powierzchnia całkowita ok. 4 501,07 m², łączna powierzchnia użytkowa ok. 3 089,08 m², w tym powierzchnia użytkowa mieszkań ok. 2 210,78 m². Parametry szczegółowe wynikają z Dokumentacji projektowej. Zgodnie z zestawieniem parametrów w projekcie architektoniczno-budowlanym: 1) budynek A posiada powierzchnię użytkową 1 030,15 m², w tym powierzchnię użytkową mieszkań 756,75 m², oraz 18 lokali mieszkalnych; 2) budynek B posiada powierzchnię użytkową 1 028,53 m², w tym powierzchnię użytkową mieszkań 755,58 m² oraz 18 lokali mieszkalnych; 3) budynek C posiada powierzchnię użytkową 1 030,40 m², w tym powierzchnię użytkową mieszkań 698,45 m² oraz 17 lokali mieszkalnych. 4. Roboty należy wykonać na podstawie ostatecznej decyzji o pozwoleniu na budowę oraz zgodnie z Dokumentacją projektową, warunkami decyzji i uzgodnień, STWiORB, Umową, przepisami prawa, zasadami wiedzy technicznej i sztuki budowlanej. 5. Dokumentacja opisująca przedmiot zamówienia obejmuje w szczególności: – projekt zagospodarowania terenu; – projekt architektoniczno-budowlany; – projekt techniczny wraz z załącznikami; – projekt wykonawczy; - przedmiary robót; - STWiORB. 6. Dokumentacja, o której mowa powyżej, stanowi Załącznik nr 2 do SWZ i jest integralną częścią dokumentów zamówienia. Wykonawca jest zobowiązany uwzględnić całość dokumentacji, a nie wyłącznie przedmiary robót. Ze względu na ryczałtowy charakter wynagrodzenia przedmiary robót mają charakter wyłącznie pomocniczy przy kalkulacji ceny oferty. W przypadku rozbieżności pomiędzy przedmiarami robót a projektem budowla",
+"url": "https://ted.europa.eu/en/notice/-/detail/845227-2026",
+"hits": [
+"koncesja + rower",
+"koncesja + rowery"
+],
+"docs": "https://ezamowienia.gov.pl",
+"crit": {
+"type-lot": [
+"price",
+"quality",
+"quality"
+],
+"name-lot": {
+"pol": [
+"Cena",
+"Okres gwarancji jakości",
+"Doświadczenie Kierownika budowy"
+]
+},
+"description-lot": {
+"pol": [
+"Kryterium „Cena” – 80 pkt Liczba punktów w kryterium Cena zostanie obliczona według wzoru: C = (Cn / Co) × 80 pkt gdzie: C – liczba punktów w kryterium Cena; Cn – najniższa cena brutto spośród ofert niepodlegających odrzuceniu; Co – cena brutto oferty ocenianej.",
+"3. Kryterium „Okres gwarancji jakości” – 15 pkt 1. Minimalny wymagany okres gwarancji jakości na cały przedmiot zamówienia wynosi 60 miesięcy. Oferta przewidująca okres krótszy niż 60 miesięcy będzie niezgodna z warunkami zamówienia i będzie podlegała odrzuceniu na zasadach określonych w Ustawie Pzp. 2. Okres gwarancji należy podać w pełnych miesiącach. Maksymalny okres uwzględniany w punktacji wynosi 84 miesiące. Jeżeli Wykonawca zaoferuje okres dłuższy niż 84 miesiące, do Umowy zostanie wpisany okres zadeklarowany w ofercie, natomiast do obliczenia punktów przyjmuje się 84 miesiące. 3. Jeżeli Wykonawca nie poda w Formularzu oferty okresu gwarancji, Zamawiający przyjmie, że zaoferowano minimalny okres 60 miesięcy. 4. W kryterium zostanie zastosowana liniowa skala punktowa według wzoru: G = ((Go − 60) / (84 − 60)) × 15 pkt gdzie: G – liczba punktów w kryterium; Go – zaoferowany okres gwarancji w miesiącach, z tym że dla okresu dłuższego niż 84 miesiące przyjmuje się Go = 84. Za gwarancję 60-miesięczną Wykonawca otrzyma 0 pkt, a za gwarancję 84-miesięczną lub dłuższą – 15 pkt. 5. Okres rękojmi za wady jest równy zaoferowanemu okresowi gwarancji jakości. Początek biegu tych okresów oraz zasady wykonywania uprawnień określają Projektowane Postanowienia Umowy.",
+"4. Kryterium „Doświadczenie Kierownika budowy” – 5 pkt 1. Punkty zostaną przyznane na podstawie informacji zawartych w Załączniku nr 1A „Kryteria pozacenowe – doświadczenie Kierownika budowy”. 2. Punkty przyznaje się za dodatkowe doświadczenie osoby wskazanej na Kierownika budowy przy realizacjach spełniających wymagania określone w ppkt 3. Przez jedną realizację rozumie się budowę jednego budynku albo jednego zespołu budynków. Realizacje przedstawiane do punktacji nie mogą obejmować żadnego budynku wskazanego na potwierdzenie warunku określonego w Rozdziale XVIII pkt 5 ppkt 1. Na potrzeby rozdzielenia doświadczenia wymaganego i punktowanego Wykonawca wskazuje w części II Załącznika nr 1A budynek albo zespół budynków przypisany do potwierdzenia warunku udziału, a w części III tego załącznika odrębne, dodatkowe realizacje przedstawiane do punktacji. W przypadku wskazania zespołu budynków w części II wyłączenie z punktacji dotyczy wszystkich budynków wchodzących w skład wskazanego zespołu. Wskazanie w części II ma charakter identyfikacyjny i nie zastępuje wykazu osób składanego na wezwanie Zamawiającego. Przyznanie punktów nie może wynikać z późniejszego przeniesienia budynku albo zespołu budynków wskazanego na potwierdzenie warunku udziału do grupy realizacji przedstawionych do punktacji. 3. Dodatkowe doświadczenie podlega ocenie wyłącznie w odniesieniu do realizacji obejmujących budowę jednego budynku mieszkalnego wielorodzinnego albo jednego zespołu budynków mieszkalnych wielorodzinnych wykonanych w technologii tradycyjnej lub prefabrykowanej. Każda realizacja musi spełniać łącznie następujące parametry: – powierzchnia użytkowa budynku albo łączna powierzchnia użytkowa budynków wchodzących w skład zespołu nie mniejsza niż 2400 m², – powierzchnia użytkowa lokali mieszkalnych w budynku albo łącznie w budynkach wchodzących w skład zespołu nie mniejsza niż 2000 m², – co najmniej 40 lokali mieszkalnych w budynku albo łącznie w budynkach wchodzących w skład zespołu. Przez zespół budynków rozumie się zespół budynków określony w Rozdziale XVIII pkt 4 lit. a. Nie dopuszcza się sumowania parametrów budynków pochodzących z odrębnych przedsięwzięć. Poszczególne budynki zespołu nie muszą samodzielnie osiągać wymaganych parametrów. Osoba wskazana na Kierownika budowy musi posiadać doświadczenie w pełnieniu funkcji kierownika budowy, kierownika robót albo inspektora nadzoru inwestorskiego w specjalności konstrukcyjno-budowlanej przy budowie budynku albo wszystkich budynków uwzględnianych przy ustalaniu parametrów zespołu. Jeden zespół budynków przedstawiony do punktacji stanowi jedną realizację, niezależnie od liczby budynków wchodzących w jego skład. Ten sam budynek nie może zostać uwzględniony w więcej niż jednej punktowanej realizacji, w szczególności jednocześnie jako samodzielny budynek i jako część zespołu budynków. 4. Osoba wskazana w Załączniku nr 1A jako osoba, której doświadczenie podlega ocenie w kryterium „Doświadczenie Kierownika budowy”, musi być tą samą osobą, którą Wykonawca wykaże następnie na potwierdzenie warunku udziału dotyczącego Kierownika budowy oraz którą skieruje do pełnienia tej funkcji przy realizacji zamówienia, z zastrzeżeniem dopuszczalnej zgodnie z SWZ, Umową i Ustawą Pzp zmiany tej osoby. 5. Jeżeli Wykonawca nie złoży Załącznika nr 1A ani nie przedstawi w ofercie równoważnych informacji pozwalających ustalić dodatkowe doświadczenie Kierownika budowy, otrzyma w tym kryterium 0 punktów. Nie zwalnia to Wykonawcy z obowiązku spełnienia warunku udziału dotyczącego Kierownika budowy. Wyjaśnianie informacji służących przyznaniu punktów nie może prowadzić do wskazania nowych realizacji ani dodania budynków do zespołu przedstawionego do punktacji, ani zwiększenia zakresu doświadczenia przedstawionego w ofercie do punktacji, z zastrzeżeniem poprawienia omyłek na zasadach określonych w Ustawie Pzp. Powyższe nie wyłącza wyjaśnienia lub uzupełnienia dokumentów dotyczących spełniania warunku udziału na zasadach art. 128 Pzp. Czynności te nie mogą prowadzić do zwiększenia punktacji za doświadczenie przedstawione w ofercie."
+]
+},
+"number-lot": [
+"80",
+"15",
+"5"
+],
+"number-weight-lot": [
+"poi-exa",
+"poi-exa",
+"poi-exa"
+]
+}
+},
+{
+"pn": "844174-2026",
+"date": "2026-12-04",
+"title": "Hungary – Road paint – Útburkolatjel festékanyagok beszerzése 2026",
+"type": "can-modif",
+"buyer": "Budapest Közút Zártkörűen Működő Részvénytársaság",
+"city": "Budapest",
+"cc": "HUN",
+"place": "HU110",
+"cpv": [
+"44811000"
+],
+"award": 120000000.0,
+"awardCur": "HUF",
+"winners": [
+"CHEMIMARK Festékgyártó és Forgalmazó Kft."
+],
+"duration": "12 MONTH",
+"framework": "none",
+"nature": "supplies",
+"desc": "Adásvételi keretszerződés útburkolatjel festékanyagok beszerzése tárgyában. Az eljárás keretszerződés megkötésére irányul. A keretszerződés keretösszege: nettó 120.000.000,- Ft. A ténylegesen megrendelendő mennyiség előre pontosan nem határozható meg. A felmerülő igények függvényében kerül sor az az eseti megrendelésekre. Ajánlatkérő a keretösszeg 90 %-ára vállal lehívási kötelezettséget. Teljes becsült mennyiség a keretszerződés időtartama alatt tájékoztató jelleggel: - Melegplasztik fehér burkolatjel anyag 60.000 kg - Hidegplasztik fehér alapozó burkolatjel anyag 12.000 kg - Hidegplasztik fehér fedő burkolatjel anyag 12.000 kg - Hidegplasztik sárga alapozó burkolatjel anyag 10.000 kg - Hidegplasztik sárga fedő burkolatjel anyag 10.000 kg - Premark - torzított kerékpár piktogram fehér 100 db - Premark - torzított kerékpár piktogram sárga 50 db - Egykomponensű fehér oldószeres burkolatjel festék Airless technológiájú munkagépekhez 6000 kg - Egykomponensű sárga oldószeres burkolatjel festék Airless technológiájú munkagépekhez 2500 kg - Egykomponensű kék oldószeres burkolatjel festék Airless technológiájú munkagépekhez 150 kg - Egykomponensű fekete oldószeres burkolatjel festék Airless technológiájú munkagépekhez 150 kg - Üveggyöngy 250 - 850 mikron 6000 kg - Sárga vonal 1x 0,12 (0,12 m2/db) szabvány szerint 250 db - Higító 300 liter Ajánlatkérő a részletes műszaki feltételeket, követelményeket, a közbeszerzési dokumentum részét képező műszaki leírásban rögzíti. Ajánlatkérő a 321/2015. (X. 30.) Korm. rendelet 46. § (3) bekezdése alapján rögzíti, hogy az ajánlati felhívásban és a közbeszerzési dokumentumokban meghatározott gyártmányú, eredetű, típusú dologra, eljárásra, tevékenységre, személyre, szabadalomra vagy védjegyre való hivatkozás csak a tárgy jellegének egyértelmű meghatározása érdekében történt, és a megnevezés alatt a „vagy azzal egyenértékű”-t kell érteni. Az egyenértékűség igazolása ajánlattevő feladata.",
+"url": "https://ted.europa.eu/en/notice/-/detail/844174-2026",
+"hits": [
+"koncesszió + kerékpár"
+],
+"rank": [
+"1"
+],
+"decided": "2026-04-10",
+"winnerCc": [
+"HUN"
+]
+},
+{
+"pn": "840420-2026",
+"date": "2026-12-03",
+"title": "France – Engineering support services – Mission d'assistance technique a maitrise d'ouvrage pour le contrôle et le suivi de la délégation de service public - Assainissement et Eau Potable",
+"type": "can-standard",
+"buyer": "Grand Montauban Communauté d'Agglomeration",
+"city": "Montauban Cedex",
+"cc": "FRA",
+"place": "FRJ28",
+"cpv": [
+"71336000",
+"79411000"
+],
+"value": 470000.0,
+"cur": "EUR",
+"award": 372835.0,
+"awardCur": "EUR",
+"winners": [
+"Groupement ARTELIA ADVISORY (mandataire) / ITEM AVOCATS"
+],
+"framework": "none",
+"nature": "services",
+"procedure": "restricted",
+"desc": "SERVICE PUBLIC DE l'ASSAINISSEMENT COLLECTIF, NON COLLECTIF ET PLUVIAL | SERVICE PUBLIC DE l'EAU POTABLE",
+"url": "https://ted.europa.eu/en/notice/-/detail/840420-2026",
+"hits": [
+"délégation de service public + vélo",
+"délégation de service public + vélos"
+],
+"bids": [
+"5",
+"5"
+],
+"bidsKind": [
+"tenders",
+"tenders"
+],
+"winnerCc": [
+"FRA",
+"FRA"
+],
+"crit": {
+"type-lot": [
+"quality",
+"price",
+"quality",
+"price"
+],
+"description-lot": {
+"fra": [
+"Valeur Technique",
+"Prix",
+"Valeur Technique",
+"Prix"
+]
+},
+"number-lot": [
+"60",
+"40",
+"60",
+"40"
+],
+"number-weight-lot": [
+"per-exa",
+"per-exa",
+"per-exa",
+"per-exa"
+]
+}
+},
+{
+"pn": "842222-2026",
+"date": "2026-12-03",
+"title": "France – Airport operation services – Convention de délégation de service public de type affermage, ayant pour objet de confier au délégataire, à ses risques et périls, l'exploitation, l'entretien, la maintenance, la promotion et le développement de l'aéroport d'Avignon-Provence, de ses terrains, ou",
+"type": "can-standard",
+"buyer": "Région Provence-Alpes-Côte d'Azur",
+"city": "Marseille",
+"cc": "FRA",
+"place": "FRL04",
+"cpv": [
+"63731000",
+"63733000",
+"63734000"
+],
+"value": 36500000.0,
+"cur": "EUR",
+"award": 36500000.0,
+"awardCur": "EUR",
+"winners": [
+"EDEIS AEROPORTS ET PORTS"
+],
+"nature": "services",
+"desc": "Les missions confiées au délégataire, décrites de façon exhaustive à l'article 19 du projet de Contrat, sont, de façon synthétique, les suivantes : - La gestion, l'exploitation, le développement et la promotion de l'aéroport dans le respect des réglementations, notamment en matière de sécurité aérienne ; - La réalisation des travaux d'entretien et de maintenance courante des ouvrages, installations et équipements de l'aérodrome ; - Les missions liées à la sécurité et la sûreté de l'aéroport ; - L'exploitation et l'entretien de l'ensemble des aires de trafic et de manoeuvre de l'aérodrome et des équipements associés (balisage lumineux et par marques, panneaux…) ; - L'exploitation et l'entretien des installations d'accueil des usagers aériens de l'aérodrome et de ses visiteurs ; - La fourniture de l'énergie électrique normale et secourue de l'aéroport ; - Le balisage de jour et de nuit des ouvrages, installations et matériels de la Délégation pour satisfaire aux conditions réglementaires de sécurité de la navigation aérienne et de l'exploitation de l'aérodrome ; - La prestation de distribution de carburant et de gestion des stocks de carburant et des produits associés ; - L'accueil du public, la surveillance des usagers et leur sécurité ; - Le maintien de la conformité aux règles européennes en matière de gestion aéroportuaire (EU-ADR) ; - La promotion de l'aérodrome auprès des usagers actuels et potentiels, des professionnels de l'aviation et du public ; - La gestion et la valorisation du domaine public aéroportuaire ; - Le renforcement de la trajectoire de réduction de l'impact environnemental et climatique de l'aéroport ; - La gestion des relations avec les usagers, les riverains, les communes, les entreprises et les associations. L'exécution du Contrat sera assurée dès son entrée en vigueur par une société créée par le délégataire exclusivement dédiée à cet objet. Le délégataire se rémunère sur le produit des redevances aéronautiques, commerciales et domaniales perçues sur les usagers et occupants de la plateforme aéroportuaire. Il supporte un risque réel d'exploitation lié à la variabilité des recettes et des charges du service délégué. Une compensation financière de l'autorité délégante est prévue afin de contribuer à l'équilibre économique du service public délégué, au regard des obligations de service public mises à la charge du délégataire, sans avoir pour effet de neutraliser le risque d'exploitation ni, a fortiori, de générer une surcompensation",
+"url": "https://ted.europa.eu/en/notice/-/detail/842222-2026",
+"hits": [
+"délégation de service public + vélo",
+"délégation de service public + vélos"
+],
+"bids": [
+"4"
+],
+"bidsKind": [
+"tenders"
+],
+"winnerCc": [
+"FRA"
+],
+"crit": {
+"type-lot": [
+"price",
+"quality",
+"quality",
+"quality"
+],
+"description-lot": {
+"fra": [
+"Prix",
+"Conditions techniques et organisation",
+"qualité du service",
+"Responsabilité sociale, trajectoire environnementale et gouvernance territoriale"
+]
+},
+"number-lot": [
+"40",
+"25",
+"20",
+"15"
+],
+"number-weight-lot": [
+"per-exa",
+"per-exa",
+"per-exa",
+"per-exa"
+]
+}
+},
+{
+"pn": "840447-2026",
+"date": "2026-12-03",
+"title": "Hungary – Bus shelters – Okos buszmegállók eszközök beszerzése 2",
+"type": "cn-standard",
+"buyer": "Kaposvári Közlekedési Zártkörűen Működő Részvénytársaság",
+"city": "Kaposvár",
+"cc": "HUN",
+"place": "HU232",
+"cpv": [
+"09331000",
+"30200000",
+"30232700",
+"30237120",
+"31155000",
+"31158000",
+"31158100",
+"31400000"
+],
+"duration": "8 MONTH",
+"framework": "none",
+"nature": "supplies",
+"procedure": "open",
+"deadline": "2027-01-11",
+"desc": "Nyertes Ajánlattevő feladatát képezi 10 db okos buszmegálló eszközeinek szállítása és telepítése, üzembehelyezése, próbaüzeme, valamint az okoseszközöket tároló és rendszerező tartószerkezetek beszerzése, az okos megállóhely telepítése és a kialakításához szükséges kivitelezési feladatok elvégzése. Nyertes ajánlattevő feladatát képezi valamennyi, az alapmennyiségbe tartozó 10 db (5 db A és 5 db B típusú), valamint az opció lehívása esetén további 1 db B típusú okos buszmegálló vonatkozásában a helyszíni adottságok felmérése, a megvalósításhoz szükséges teljes körű, helyszínspecifikus kiviteli tervdokumentáció elkészítése, továbbá a szükséges egyeztetések, engedélyek és jóváhagyások beszerzése. Az egyes helyszíneken a kivitelezés kizárólag a vonatkozó műszaki és jogszabályi előírásoknak megfelelő, Ajánlatkérő által előzetesen írásban jóváhagyott kiviteli tervek, valamint a szükséges engedélyek és hozzájárulások rendelkezésre állását követően kezdhető meg. A tervezési feladatok teljes ellenértékét az ajánlati árnak tartalmaznia kell. Ajánlatkérő kétféle méretű buszmegálló telepítését kívánja megvalósítani. Az egyik az A típusú okos megálló, amely méretében és eszköz-felszereltségében is kisebb megoldás a kiválasztott helyszínek adottságaihoz igazodva, míg a B típusú okos megálló nagyobb és bővebben felszerelt elektromos e-biketöltési lehetőséggel is felszerelt. Az egyes helyszínek adatait a Műszaki leírás tartalmazza. Az egyes rendszerelemeket a szabványnak megfelelő kábelezéssel szükséges egymáshoz csatlakoztatni. Csak új termék ajánlható meg, használt eszköz, anyag és fogyóeszköz, alkatrész, utángyártott, felújított más ezzel egyenértékűen előállított Termék nem szerepelhet az ajánlatban. Az ilyen megajánlást tartalmazó ajánlatot ajánlatkérő érvénytelennek nyilvánítja. Az ajánlathoz csatolandó ajánlattevő kifejezett nyilatkozata arról, hogy a megajánlott Termékek megfelelnek a műszaki leírásban megadott feltételeknek, továbbá a Termékek forgalomba hozatalához, értékesítéséhez szükséges valamennyi engedéllyel rendelkezik. A műszaki leírásban megadott Termékeknek rendelkezni kell CE megfelelőségi jelöléssel. Nyertes ajánlattevő legkésőbb a szerződéskötés időpontjára csatolja a szerződéshez műszaki leírásban megadott Termékek CE tanúsítványát, vagy azzal egyenértékű tanúsítványt, vagy azzal egyenértékű intézkedés bizonyítékait. A megállók részletes tervi szintű bemutatását, valamint a telepítéssel és kivitelezéssel kapcsolatos feladatokat a Közbeszerzési Doku",
+"url": "https://ted.europa.eu/en/notice/-/detail/840447-2026",
+"hits": [
+"concession + bike"
+],
+"docs": "https://ekr.gov.hu/eljarastar/eljaras/EKR001790852026",
+"crit": {
+"type-lot": [
+"quality",
+"quality",
+"quality",
+"price"
+],
+"description-lot": {
+"hun": [
+"2. A felhívás III.1.3) M/2) pontjában meghatározott szakember alkalmassági minimumkövetelményen felül szerzett szakmai többlettapasztalata (hónap, min: 0, max: 36 hónap)",
+"3. Okos eszközökre vállalt jótállás időtartama (hónap, min. 12 hónap, max. 36 hónap) (előny a több)",
+"4. A jótállási időszak tartama alatt a helyszínre történő kiszállás ideje, a hiba bejelentésétől számítva (egész óra, min. 24 óra, max. 72 óra)",
+"1. Nettó ajánlati összár opció nélkül (HUF)"
+]
+},
+"number-lot": [
+"15",
+"10",
+"5",
+"70"
+],
+"number-weight-lot": [
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa"
+]
+}
+},
+{
+"pn": "840699-2026",
+"date": "2026-12-03",
+"title": "Poland – Construction work – Budowa i przebudowa dróg dla pieszych i rowerów w Gminie Stalowa Wola.",
+"type": "cn-standard",
+"buyer": "Stalowowolskie Centrum Usług Wspólnych",
+"city": "Stalowa Wola",
+"cc": "POL",
+"place": "PL824",
+"cpv": [
+"45000000",
+"45111200",
+"45112730",
+"45230000",
+"45231220",
+"45231300",
+"45231400",
+"45232140"
+],
+"value": 59517594.46,
+"cur": "PLN",
+"award": 59517594.46,
+"awardCur": "PLN",
+"duration": "19 MONTH",
+"framework": "none",
+"nature": "works",
+"procedure": "open",
+"deadline": "2026-12-16",
+"desc": "1. Przedmiotem zamówienia jest wykonanie robót budowlanych związanych z budową, przebudową i rozbudową infrastruktury rowerowej i pieszej na terenie miasta Stalowej Woli. 2. Zakres inwestycji został podzielony na 2 części zamówienia i obejmuje: 1) Część I zamówienia: Wykonanie robót budowlanych związanych z budową, przebudową i rozbudową infrastruktury rowerowej i pieszej w ciągu ul. Fryderyka Chopina, Al. Jana Pawła II, ul. Staszica i ul. Energetyków, obejmujących odcinki drogi wojewódzkiej nr 871 oraz drogi gminnej nr 101098R, wraz z robotami towarzyszącymi i przebudową kolidującej infrastruktury technicznej. 2) Część II zamówienia: Wykonanie robót budowlanych związanych z budową i przebudową infrastruktury rowerowej i pieszej w ciągu ul. Komisji Edukacji Narodowej, na odcinku od skrzyżowania z Al. Jana Pawła II do skrzyżowania z ul. Wojska Polskiego, wraz z robotami towarzyszącymi i przebudową kolidującej infrastruktury technicznej. 3. Zakres inwestycji obejmuje w szczególności: 1.) Część I zamówienia: - budowę, przebudowę i rozbudowę dróg dla rowerów oraz dróg dla pieszych i rowerów; - przebudowę i budowę dróg dla pieszych oraz dostosowanie istniejących ciągów komunikacyjnych; - przebudowę skrzyżowań, wlotów dróg wewnętrznych, zjazdów, przejść dla pieszych i przejazdów dla rowerów; - wykonanie nowych warstw konstrukcyjnych i nawierzchni w zakresie wynikającym z dokumentacji projektowej; - przebudowę i budowę oświetlenia drogowego, w tym oświetlenia dedykowanego przejść dla pieszych i przejazdów dla rowerów; - przebudowę i rozbudowę elementów odwodnienia; - przebudowę, budowę i zabezpieczenie kolidujących sieci i urządzeń infrastruktury technicznej, w tym sieci elektroenergetycznych, telekomunikacyjnych, wodociągowych, kanalizacyjnych, gazowych i ciepłowniczych; - budowę kanału technologicznego w zakresie wynikającym z dokumentacji projektowej; - wykonanie oznakowania pionowego i poziomego oraz urządzeń bezpieczeństwa ruchu drogowego; - wykonanie robót związanych z zielenią, w tym wycinkę kolidującej zieleni, zabezpieczenie istniejących drzew i krzewów - wykonanie robót rozbiórkowych, ziemnych, wykończeniowych oraz innych robót niezbędnych do prawidłowej realizacji inwestycji i uporządkowania terenu. 2.) Część II zamówienia: - budowę i przebudowę drogi dla rowerów oraz infrastruktury pieszej w ciągu ul. Komisji Edukacji Narodowej; - przebudowę i budowę dróg dla pieszych oraz dostosowanie istniejących ciągów komunikacyjnych; - przebudowę skrzyżowań, wlot",
+"url": "https://ted.europa.eu/en/notice/-/detail/840699-2026",
+"hits": [
+"concesión + bicicletas",
+"concessão + bicicletas"
+],
+"docs": "https://ezamowienia.gov.pl/mp-client/tenders/ocds-148610-13f4169e-fcfd-4e21-a485-8ed40974b551",
+"crit": {
+"type-lot": [
+"price",
+"quality",
+"price",
+"quality"
+],
+"name-lot": {
+"pol": [
+"najniższa łączna cena brutto",
+"okres gwarancji i rękojmi - między 3 a 5 lat",
+"najniższa łączna cena brutto",
+"okres gwarancji i rękojmi - między 3 a 5 lat"
+]
+},
+"description-lot": {
+"pol": [
+"najniższa łączna cena brutto",
+"okres gwarancji i rękojmi",
+"najniższa łączna cena brutto",
+"okres gwarancji i rękojmi"
+]
+},
+"number-lot": [
+"60",
+"40",
+"60",
+"40"
+],
+"number-weight-lot": [
+"per-exa",
+"per-exa",
+"per-exa",
+"per-exa"
+]
+}
+},
+{
+"pn": "840773-2026",
+"date": "2026-12-03",
+"title": "Czechia – Construction work – Most v ul. Bystrá, X 525 – novostavba, č. akce 1000006",
+"type": "can-standard",
+"buyer": "Technická správa komunikací hl. m. Prahy, a.s.",
+"city": "Praha 7",
+"cc": "CZE",
+"place": "CZ010",
+"cpv": [
+"45000000",
+"45221000",
+"45221110",
+"45221111",
+"45233000",
+"45233100",
+"45233120",
+"45233140"
+],
+"value": 119300000.0,
+"cur": "CZK",
+"award": 119300000.0,
+"awardCur": "CZK",
+"duration": "270 DAY",
+"framework": "none",
+"nature": "works",
+"procedure": "open",
+"desc": "Předmětem zakázky je demolice stávajícího mostu X-525 v ulici Bystrá a výstavba nového přemostění dálnice D10 (ulice Novopacká). Zakázka bude realizována metodou Design-Build. Předmět zakázky je podrobně specifikován v předloze smlouvy.",
+"url": "https://ted.europa.eu/en/notice/-/detail/840773-2026",
+"hits": [
+"concesión + bicicletas",
+"concessão + bicicletas"
+],
+"bids": [
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0"
+],
+"bidsKind": [
+"t-no-eea",
+"t-esubm",
+"tenders",
+"t-sme",
+"t-oth-eea",
+"part-req",
+"t-verif-inad-low",
+"t-verif-inad"
+],
+"crit": {
+"type-lot": [
+"price",
+"quality",
+"quality",
+"quality",
+"quality"
+],
+"name-lot": {
+"ces": [
+"Nabídková cena",
+"Doba dopravních omezení na D10",
+"Doba pro splnění milníku",
+"Technické řešení (obsahuje 3 subkritéria)",
+"Zkušenosti klíčového personálu"
+]
+},
+"description-lot": {
+"ces": [
+"V tomto kritériu bude předmětem hodnocení nabídková cena uvedená účastníkem v Dopisu nabídky.",
+"V tomto kritériu bude předmětem hodnocení doba dopravních omezení na Dálnici D10 uvedená účastníkem v Dopisu nabídky. Bližší podmínky pro předložení údajů k tomuto kritériu jsou stanoveny v předloze Dopisu nabídky.",
+"V tomto kritériu bude předmětem hodnocení doba pro splnění stanoveného milníku uvedená účastníkem v Dopisu nabídky. Bližší podmínky pro předložení údajů k tomuto kritériu jsou stanoveny v předloze Dopisu nabídky.",
+"V tomto kritériu budou předmětem hodnocení vybrané technické aspekty Díla, zejména s ohledem na předpokládané náklady na údržbu, uvedené účastníkem v Dopisu nabídky. Bližší podmínky pro předložení údajů k jednotlivým subkritériím tohoto kritéria jsou stanoveny v předloze Dopisu nabídky. Váhy subkritérií, resp. max. počty bodů jsou stanoveny s ohledem na předpokládaný objem nákladů na údržbu, resp. náročnost údržby obecně, ve vztahu k jednotlivým aspektům technického řešení.",
+"V tomto kritériu budou předmětem hodnocení zkušenosti členů klíčového personálu uvedené účastníkem v Dopisu nabídky. Bližší podmínky pro předložení údajů k tomuto kritériu jsou stanoveny v předloze Dopisu nabídky."
+]
+},
+"number-lot": [
+"40",
+"20",
+"10",
+"20",
+"10"
+],
+"number-weight-lot": [
+"per-exa",
+"per-exa",
+"per-exa",
+"per-exa",
+"per-exa"
+]
+}
+},
+{
+"pn": "840999-2026",
+"date": "2026-12-03",
+"title": "Poland – Roadworks – Budowa ciągu pieszo-rowerowego w pasie drogowym ul. Gen. Kazimierza Pułaskiego w Suwałkach",
+"type": "cn-standard",
+"buyer": "Miasto Suwałki",
+"city": "ul. Mickiewicza 1",
+"cc": "POL",
+"place": "PL843",
+"cpv": [
+"34928510",
+"44212321",
+"45111291",
+"45213311",
+"45233140",
+"45233150",
+"45233161",
+"45233162"
+],
+"duration": "330 DAY",
+"framework": "none",
+"nature": "works",
+"procedure": "open",
+"deadline": "2026-12-14",
+"desc": "1. Przedmiotem zamówienia jest opracowanie dokumentacji projektowej oraz przebudowa ulicy Gen. Kazimierza Pułaskiego w Suwałkach w zakresie wykonania ciągu pieszo-rowerowego, chodników, peronu przystanku autobusowego, przejść dla pieszych z przejazdem dla rowerów wraz z dedykowanym oświetleniem na przejściach i dojściach do przejść oraz budową sygnalizacji świetlnej na skrzyżowaniu ulic: Armii Krajowej, rtm. W. Pileckiego, gen. K. Pułaskiego w Suwałkach na odcinku od ul. Wierusza Kowalskiego do posesji nr 105 w ramach zrównoważonej mobilności miejskiej w Miejskim Obszarze Funkcjonalnym Suwałk (Etap I). 2. Szczegółowy zakres zamówienia został opisany w programie funkcjonalno-użytkowym (PFU) i koncepcji zagospodarowania terenu - załącznik nr 10 do SWZ. 3. Zgodnie z art. 101 ust. 4 ustawy, w miejscu gdzie przedmiot zamówienia opisany jest za pomocą norm, ocen technicznych, specyfikacji technicznych i systemów referencji technicznych, Zamawiający dopuszcza rozwiązania równoważne opisywanym. Ponadto należy przyjąć, że wszystkim takim odniesieniom towarzyszą wyrazy \"lub równoważne\". Wskazanie równoważności oferowanego rozwiązania zgodnie z art. 101 ust. 5 ustawy i na zasadach tam określonych spoczywa na Wykonawcy, w takim przypadku Wykonawca obowiązany jest udowodnić, poprzez dołączenie do oferty stosownych przedmiotowych środków dowodowych, o których mowa w art. 104-107 ustawy Pzp, że proponowane rozwiązania w równoważnym stopniu spełniają wymagania określone w opisie przedmiotu zamówienia. 4. W przypadku, gdy w PFU zostały użyte znaki towarowe, oznacza to, że są podane przykładowo i określają jedynie minimalne oczekiwane parametry jakościowe oraz wymagany standard. Wykonawca może zastosować materiały lub urządzenia równoważne, lecz o parametrach technicznych i jakościowych podobnych lub lepszych, których zastosowanie w żaden sposób nie wpłynie negatywnie na prawidłowe funkcjonowanie rozwiązań przyjętych w PFU. Wykonawca, który zastosuje urządzenia lub materiały równoważne będzie obowiązany wykazać w trakcie realizacji zamówienia, że zastosowane przez niego materiały i urządzenia spełniają wymagania określone przez Zamawiającego. 5. Dokumentacja projektowa w zakresie opisu proponowanych materiałów i urządzeń powinna być wykonana zgodnie z art. 99 ustawy Pzp. 6. Dokumentacja techniczna winna uwzględniać zapisy art. 100 Ustawy Pzp. tj. „W przypadku zamówień przeznaczonych do użytku osób fizycznych, w tym pracowników zamawiającego, opis przedmiotu zamówienia sporz",
+"url": "https://ted.europa.eu/en/notice/-/detail/840999-2026",
+"hits": [
+"concesión + bicicletas",
+"concessão + bicicletas"
+],
+"docs": "https://ezamowienia.gov.pl/mp-client/search/list/ocds-148610-533969a5-dc0b-4d95-b1b5-2133b4592336",
+"crit": {
+"type-lot": [
+"price",
+"quality"
+],
+"description-lot": {
+"pol": [
+"C = (C minimalna/C badana) × 60 punktów, przy czym 1% odpowiada 1 pkt",
+"Ocenie podlega okres gwarancji i rękojmi w skali 0, 20, 40 - punktów, przy czym 1% odpowiada 1 pkt. Przy obliczaniu liczby punktów w kryterium gwarancja i rękojmia (G) Zamawiający zastosuje następujące wyliczenie: - za okres udzielenia gwarancji i rękojmi wynoszący co najmniej 5 lat – 0 punktów, - za okres udzielenia gwarancji i rękojmi wynoszący co najmniej 6 pełnych lat – 20 punktów, - za okres udzielenia gwarancji i rękojmi wynoszący co najmniej 7 pełnych lat i więcej – 40 punktów Punkty będą przyznawane za pełne lata np. za gwarancję i rękojmię zaoferowaną przez Wykonawcę w wysokości 6 lat i 7 miesięcy – 20 punktów. Minimalny okres gwarancji i rękojmi wynosi 5 lat. Jeżeli Wykonawca w Formularzu ofertowym nie wskaże żadnego okresu gwarancji i rękojmi Zamawiający przyjmie, że oferuje on minimalny okres gwarancji i rękojmi wynoszący 5 lat i przyzna 0 pkt. Jeżeli Wykonawca w Formularzu ofertowym zadeklaruje okres gwarancji i rękojmi mniejszy niż 5 lat Zamawiający odrzuci jego ofertę jako niezgodną z warunkami zamówienia."
+]
+}
+}
+},
+{
+"pn": "841141-2026",
+"date": "2026-12-03",
+"title": "Czechia – Construction work – Most v ul. Bystrá, X 525 – novostavba, č. akce 1000006",
+"type": "cn-standard",
+"buyer": "Technická správa komunikací hl. m. Prahy, a.s.",
+"city": "Praha 7",
+"cc": "CZE",
+"place": "CZ010",
+"cpv": [
+"45000000",
+"45221000",
+"45221110",
+"45221111",
+"45233000",
+"45233100",
+"45233120",
+"45233140"
+],
+"value": 119300000.0,
+"cur": "CZK",
+"award": 119300000.0,
+"awardCur": "CZK",
+"duration": "270 DAY",
+"framework": "none",
+"nature": "works",
+"procedure": "neg-w-call",
+"desc": "Předmětem zakázky je demolice stávajícího mostu X-525 v ulici Bystrá a výstavba nového přemostění dálnice D10 (ulice Novopacká). Zakázka bude realizována metodou Design-Build. Předmět zakázky je podrobně specifikován v předloze smlouvy.",
+"url": "https://ted.europa.eu/en/notice/-/detail/841141-2026",
+"hits": [
+"concesión + bicicletas",
+"concessão + bicicletas"
+],
+"docs": "https://nen.nipez.cz/Zadavaci_postup/N006-26-V00034897",
+"crit": {
+"type-lot": [
+"price",
+"quality",
+"quality",
+"quality",
+"quality"
+],
+"name-lot": {
+"ces": [
+"Nabídková cena",
+"Doba dopravních omezení na D10",
+"Doba pro splnění milníku",
+"Technické řešení (obsahuje 3 subkritéria)",
+"Zkušenosti klíčového personálu"
+]
+},
+"description-lot": {
+"ces": [
+"V tomto kritériu bude předmětem hodnocení nabídková cena uvedená účastníkem v Dopisu nabídky.",
+"V tomto kritériu bude předmětem hodnocení doba dopravních omezení na Dálnici D10 uvedená účastníkem v Dopisu nabídky. Bližší podmínky pro předložení údajů k tomuto kritériu jsou stanoveny v předloze Dopisu nabídky.",
+"V tomto kritériu bude předmětem hodnocení doba pro splnění stanoveného milníku uvedená účastníkem v Dopisu nabídky. Bližší podmínky pro předložení údajů k tomuto kritériu jsou stanoveny v předloze Dopisu nabídky.",
+"V tomto kritériu budou předmětem hodnocení vybrané technické aspekty Díla, zejména s ohledem na předpokládané náklady na údržbu, uvedené účastníkem v Dopisu nabídky. Bližší podmínky pro předložení údajů k jednotlivým subkritériím tohoto kritéria jsou stanoveny v předloze Dopisu nabídky. Váhy subkritérií, resp. max. počty bodů jsou stanoveny s ohledem na předpokládaný objem nákladů na údržbu, resp. náročnost údržby obecně, ve vztahu k jednotlivým aspektům technického řešení.",
+"V tomto kritériu budou předmětem hodnocení zkušenosti členů klíčového personálu uvedené účastníkem v Dopisu nabídky. Bližší podmínky pro předložení údajů k tomuto kritériu jsou stanoveny v předloze Dopisu nabídky."
+]
+},
+"number-lot": [
+"40",
+"20",
+"10",
+"20",
+"10"
+],
+"number-weight-lot": [
+"per-exa",
+"per-exa",
+"per-exa",
+"per-exa",
+"per-exa"
+]
+}
+},
+{
+"pn": "841537-2026",
+"date": "2026-12-03",
+"title": "Hungary – Construction work – Győr, Pápai úti kerékpárút építése",
+"type": "cn-standard",
+"buyer": "Győr Megyei Jogú Város Önkormányzata",
+"city": "Győr",
+"cc": "HUN",
+"place": "HU221",
+"cpv": [
+"45000000",
+"45233162",
+"45233221",
+"45233290"
+],
+"duration": "240 DAY",
+"framework": "none",
+"nature": "works",
+"procedure": "open",
+"deadline": "2027-01-21",
+"desc": "A kiviteli munkák során kiépítésre kerül 1337 fm hosszúságú kétirányú kerékpárút aszfalt burkolattal, az átvezetéseknél és a kezdőszelvény csatlakozásnál térkő burkolattal, mely a meglevő térkő burkolatú kerékpárút csatlakozástól a Pápai út aszfalt burkolatához történő csatlakozásig épül. A Pápai úton jelzőlámpás forgalomirányítás mellett történik meg az átvezetés. A kerékpárút magassági vonalvezetése a terepviszonyok és a növényzet figyelembevételével 3 és 5 ezrelék közötti esésviszonnyal kerül kialakításra. A 2x1 sávos haladósávos kerékpárút legkisebb szélessége 2,55 m + kétoldali 2x0,05 m szegélysor. Kétoldali padkaszélesség 1-1 méter. A Pápai úti csatlakozásnál egyirányú átvezetés létesül 1,40 m szélességben felfestve. A kerékpárút egyirányú (váltakozó) lejtésű. Az aszfalt burkolatú kerékpárút pályaszerkezeti felépítése az alábbi: - 4 cm vtg. AC11 jelű aszfalt kopóréteg, - 4 cm vtg. AC11 jelű aszfalt kötőréteg, - 20 cm vtg. CKt-4 jelű stabilizált alap (20 m-enként dilatálva), - 15 cm vtg. homokos kavics A térkő burkolatú kerékpárút pályaszerkezeti felépítése az alábbi: - 6 cm vtg. térkő burkolat készítése (vörös színű zökkenőmentes térkőből), - 3 cm vtg. Z0/5 zúzalék ágyazat, - 20 cm vtg. CKt-4 jelű stabilizált alap, - 15 cm vtg. homokos kavics. A csapadékvíz az egyirányú lejtésű burkolaton lefolyva a zöldterületeken elszikkad. Helyenként vízelvezető szikkasztó árok is létesül 0,3 m méter mélyen 1,2 m fenékszélességgel. A kerékpárúthoz útburkolati jelek, közúti jelzőtáblák, helyenként korlátok készülnek. A Pápai úti átvezetés jelzőlámpás irányítást kap, melyhez kiépül a konzolos jelzőláma a pápai út fölé teljes tartozékokkal, működtető rendszerrel, és az átvezetés két oldalára. A kerékpárút mentén teljes hosszban, 1790 méter hosszúságban, 2940 fm kábel fektetésével közvilágítási hálózat kiépítésére kerül sor. 52 db közvilágítási kandeláber (50 db 5m magas és 2 db 9 m magas oszlop) lámpakar, lámpatest és lámpafej felszerelésével, LED világítással. A kerékpárút mellett a biológiai aktivitás érték megtartására tekintettel fásítás, cserjésítés és füvesítés is megvalósul. A nyitott kerékpársáv a Pápai úton valósul meg az úttest mindkét oldalán 251,30 m hosszban tartós burkolati jelek felfestésével. A kerékpársáv építése előtt az útburkolat marását követően a nem megfelelő útalap lokális cseréjét el kell végezni (70,00 m2), melynek pályaszerkezete az alábbi: - 5 cm vtg. AC11 (mF) jelű aszfalt kopóréteg, - 7 cm vtg. AC22 (F) jelű aszfalt kötőréteg, - 9 cm vtg",
+"url": "https://ted.europa.eu/en/notice/-/detail/841537-2026",
+"hits": [
+"concesión + bicicletas",
+"concessão + bicicletas"
+],
+"docs": "https://ekr.gov.hu/eljarastar/eljaras/EKR001048052026",
+"crit": {
+"type-lot": [
+"quality",
+"quality",
+"quality",
+"price"
+],
+"description-lot": {
+"hun": [
+"2. M.2.1) alkalmassági követelmény körében előírt szakember jogosultság megszerzéséhez szükséges szakmai tapasztalaton felüli többlet tapasztalata (egész hónapokban kifejezve, az ajánlati elem min. értéke 0 hónap, legkedvezőbb szintje 24 hónap)",
+"3. M.2.2) alkalmassági követelmény körében előírt szakember jogosultság megszerzéséhez szükséges szakmai tapasztalaton felüli többlet tapasztalata (egész hónapokban kifejezve, az ajánlati elem min. értéke 0 hónap, legkedvezőbb szintje 24 hónap)",
+"4. Az ajánlatkérő által kötelezően előírt min. 36 hónapon felüli többlet jótállási idő vállalása (egész hónapokban megadva (az ajánlati elem minimum értéke 0 hónap, legkedvezőbb szintje 24 hónap)",
+"1. Ajánlati ár tartalékkeret nélkül (nettó HUF)"
+]
+},
+"number-lot": [
+"10",
+"10",
+"10",
+"70"
+],
+"number-weight-lot": [
+"poi-exa",
+"poi-exa",
+"poi-exa",
+"poi-exa"
+]
+}
+},
+{
+"pn": "840211-2026",
+"date": "2026-12-03",
+"title": "Belgium – Architectural and related services – Geel Werft/ Boerenkrijgstraat - Bouwen van een kantoorgebouw en sociale woningen - aanstellen ontwerpteam",
+"type": "cn-standard",
+"buyer": "LeefGoed BV",
+"city": "Geel",
+"cc": "BEL",
+"place": "BE213",
+"cpv": [
+"71000000",
+"71200000",
+"71220000",
+"71221000",
+"71230000",
+"71240000",
+"71250000",
+"71251000"
+],
+"duration": "70 MONTH",
+"framework": "none",
+"nature": "services",
+"procedure": "restricted",
+"desc": "Toelichting: Woonmaatschappij LeefGoed wenst een ontwerpteam aan te stellen voor de realisatie van een kantoorgebouw gecombineerd met een woningproject voor sociale huisvesting, inclusief ondergrondse parkeergarage en omgevingsaanleg. Het ontwerp bestaat uit een gemengd bouwprogramma, bestaande uit: - Kantoor LeefGoed: richtoppervlakte: 1.650m2 bruto (dienstruimtes en circulatie inbegrepen) - Magazijn LeefGoed: richtoppervlakte: 650m2 bruto - Sociale huurappartementen: richtoppervlakte: 4.600m2 bruto - 38 appartementen vooropgesteld (circulatie en terrassen inbegrepen) - Gemeenschappelijke kelder voor stalling auto’s en fietsen, meterlokalen, bergingen, technische ruimtes, bergingen, circulatie: richtoppervlakte 2.600m2 bruto - Het detailleerde bouwprogramma en aantal woongelegenheden maakt deel uit van het ontwerp- en onderzoekstraject van deze opdracht en is dus opgegeven louter ten titel van inlichting.",
+"url": "https://ted.europa.eu/en/notice/-/detail/840211-2026",
+"hits": [
+"concessie + fietsen"
+],
+"docs": "https://cloud.3p.eu/Downloads/1/1190/203/2026",
+"crit": {
+"type-lot": [
+"cost",
+"quality",
+"quality"
+],
+"description-lot": {
+"nld": [
+"Prijs",
+"Kwaliteit ontwerp: stedenbouwkundig concept",
+"Kwaliteit ontwerp: kantoor en wooneenheden"
+]
+},
+"number-lot": [
+"40",
+"20",
+"40"
+],
+"number-weight-lot": [
+"poi-exa",
+"poi-exa",
+"poi-exa"
+]
+}
+},
 {
 "pn": "836071-2026",
 "date": "2026-12-02",
@@ -2017151,27 +2020042,6 @@
 "url": "https://ted.europa.eu/en/notice/-/detail/428881-2016",
 "hits": [
 "koncese + kola"
-]
-},
-{
-"pn": "422529-2016",
-"date": "2016-12-01",
-"title": "Poland-Częstochowa: Bicycles",
-"type": "cn-standard",
-"buyer": "Miejski Zarząd Dróg i Transportu w Częstochowie",
-"city": "Częstochowa",
-"cc": "POL",
-"place": "PL22",
-"cpv": [
-"34430000"
-],
-"nature": "supplies",
-"procedure": "open",
-"url": "https://ted.europa.eu/en/notice/-/detail/422529-2016",
-"hits": [
-"rower miejski",
-"roweru miejskiego",
-"rowery miejskie"
 ]
 }
 ]
