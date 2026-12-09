@@ -1,69 +1,171 @@
 {
- "updatedAt": "2026-12-09T08:47Z",
+ "updatedAt": "2026-12-09T12:21Z",
  "since": "2026-11-18",
  "sources": {
   "uk-fts": {
    "ok": true,
-   "found": 0,
-   "at": "2026-12-09T08:47Z",
-   "secs": 22
+   "found": 1,
+   "at": "2026-12-09T12:21Z",
+   "secs": 18
   },
   "uk-cf": {
    "ok": true,
-   "found": 2,
-   "at": "2026-12-07T04:33Z",
+   "found": 1,
+   "at": "2026-12-09T12:21Z",
    "secs": 27
   },
   "ca-seao": {
    "ok": true,
-   "found": 7,
-   "at": "2026-12-07T04:33Z",
+   "found": 8,
+   "at": "2026-12-09T12:21Z",
    "secs": 8
   },
   "br-pncp": {
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-09T08:47Z",
-   "found": 0,
-   "secs": 432
+   "at": "2026-12-09T12:21Z",
+   "found": 1,
+   "secs": 425
   },
   "co-secop": {
    "ok": true,
    "found": 4,
-   "at": "2026-12-07T04:33Z",
-   "secs": 18
+   "at": "2026-12-09T12:21Z",
+   "secs": 26
   },
   "fr-boamp": {
    "ok": true,
-   "found": 9,
-   "at": "2026-12-07T04:33Z",
+   "found": 10,
+   "at": "2026-12-09T12:21Z",
    "secs": 12
   },
   "de-doe": {
    "ok": true,
    "found": 26,
-   "at": "2026-12-07T04:33Z",
-   "secs": 16
+   "at": "2026-12-09T12:21Z",
+   "secs": 15
   },
   "es-place": {
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-09T08:47Z",
+   "at": "2026-12-09T12:21Z",
    "found": 2,
-   "secs": 510
+   "secs": 508
   }
  },
  "state": {
   "br-pncp": {
-   "next_page": 438
+   "next_page": 451
   },
   "es-place": {
    "done_to": "2026-11-30"
   }
  },
  "notices": [
+  {
+   "src": "uk-fts",
+   "id": "uk-fts:ocds-h6vhtk-05ffcb",
+   "date": "2026-12-09",
+   "title": "Employee Benefits and Services",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116495-2026",
+   "buyer": "Kent County Council (t/a Procurement Services)",
+   "cc": "GBR",
+   "type": "award",
+   "text": "This Framework will provide a compliant, flexible, and outcomes-focused route to market for public sector organisations seeking to procure the delivery of employee benefits and services including but not limited to: •Childcare vouchers •Cycle to work scheme •Employee assistance programmes •Financial",
+   "seen": "2026-12-09T12:21Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-96c63c62-900c-4851-b277-2a86e828c34e",
+   "date": "2026-12-08",
+   "title": "Cafeterianeubau Schule an der Niers - TGA-Planung (HLS)",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=85237099-1ee5-4f2e-8156-695c843929b4",
+   "buyer": "Kreis Viersen - Abteilung 11/1",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Planungsleistung für den Neubau einer Cafeteria mit Verteiler-bzw. Frischeküche mit Ausgabetheke, Speisesaal für ca. 80 - 100 Kinder, Kühl-, Trocken- und Abfalllager, Putzmittelraum, Personalraum mit WC, eigenem Hausanschluss-/Haustechnikraum, einem zusätzlichen Lager für Spielgeräte und Fahrräder a",
+   "seen": "2026-11-30T04:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-a3f767fe-186c-4c77-93d6-1ba51f88bd4c",
+   "date": "2026-12-08",
+   "title": "Rahmenvereinbarung über die Bereitstellung von Fahrrädern im Wege des Dienstradleasings für die Beschäftigten der Stadt Waiblingen",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=b2424888-0fc7-42c7-bb1d-1d261f65b3b1",
+   "buyer": "Stadt Waiblingen",
+   "cc": "DEU",
+   "value": 1250000.0,
+   "cur": "EUR",
+   "type": "tender",
+   "text": "Die Stadt Waiblingen beabsichtigt den Abschluss einer Rahmenvereinbarung mit einem Wirtschaftsteilnehmer über die Bereitstellung von Fahrrädern im Wege des Dienstradleasings für ihre Beschäftigten. Gegenstand der Rahmenvereinbarung sind die Bereitstellung und Abwicklung von Fahrradleasingverträgen",
+   "seen": "2026-11-17T11:37Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-98e1b286-5606-4e99-80cf-1e758bf8d195",
+   "date": "2026-12-08",
+   "title": "Abschluss eines Rahmenvertrags zur Vereinbarung von Leasingverträgen für Mitarbeiter-Fahrrad- Leasing",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=be8e2712-2614-4abf-aedd-737352d2a99e",
+   "buyer": "MD Medizinischer Dienst Bayern",
+   "cc": "DEU",
+   "value": 1.0,
+   "cur": "EUR",
+   "type": "tender",
+   "text": "Der Medizinische Dienst Bayern beabsichtigt, die in den Vergabeunterlagen beschriebenen Leistungen durch den \"Abschluss eines Rahmenvertrags zur Vereinbarung von Leasingverträgen für Mitarbeiterfahrräder\" zu beschaffen. Der MD Bayern beabsichtigt, einen Rahmenvertrag mit einer Laufzeit von 24 Monat",
+   "seen": "2026-12-09T12:21Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-5ec81de8-a947-45c8-ba3d-eeca8aba4ecf",
+   "date": "2026-12-08",
+   "title": "Weiterentwicklung Projektmanagementleistung der Marketing- und Kommunikationsmaßnahmen \"Radnetz Deutschland\"",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=a9c3ef47-e451-4719-9a9a-5aac8ed7ad95",
+   "buyer": "Bundesamt für Logistik und Mobilität",
+   "cc": "DEU",
+   "value": 387605.02,
+   "cur": "EUR",
+   "type": "award",
+   "text": "Gegenstand der Ausschreibung sind Leistungen des Projekt- und Kommunikationsmanagements sowie die konzeptionelle Ausarbeitung und Umsetzung. Ziel ist es, die GS RN-D bei der Koordination und Weiterentwicklung des RN-D zu unterstützen, dessen Etablierung als nationales touristisches Leitprodukt vora",
+   "seen": "2026-12-09T12:21Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-6c1b0f71-8dc4-488c-949b-9fc2e23ce272",
+   "date": "2026-12-08",
+   "title": "Gemeinschaftsmaßnahme Gemeinde Teutschenthal/WAZV Saalkreis/MITNETZ Strom - Teutschenthal 2. BA Bergstraße / Am Anger",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=3591feb8-118f-4cf8-9b75-fc4eacc19421",
+   "buyer": "Gemeinde Teutschenthal",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Gewerk 0 - Baustelleneinrichtung und Verkehrssicherung Gewerk 1 - Erneuerung / Neubau Regenwasserkanalisation Gewerk 2 - Erneuerung / Dimensionserweiterung Trinkwasserleitungen Gewerk 3 - Straßenbau \"Am Anger\" / Restflächen \"Bergstraße\" Gewerk 4 - Ausweisung und Errichtung Fahrradstraße \"Bergstraße/",
+   "seen": "2026-12-09T12:21Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-770f9a44-ef4e-43b9-b399-965fb3c4e24f",
+   "date": "2026-12-07",
+   "title": "11-0188 Erfurt, Konrad-Zuse-Str. 11, Neugestaltung Eingangsbereich - Los 1 Rufanlage, Beleuchtung und Videoüberwachung",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=f0c461fd-597d-4245-828d-fe9945e3de5c",
+   "buyer": "Landesentwicklungsgesellschaft Thüringen mbH (LEG Thüringen)",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Rufanlage innen und außen - Tür-Kontroll-System inkl. Unterputzmontage - Codeschlossmodul für Tür-Kontroll-System - Versorgungs- und Steuergerät für Videoanlage - 80 Stck. Audio Innenstation zum Freisprechen Beleuchtung und Videoüberwachung - 2 Wanddurchbrüche inkl. Brandschutzabschottung - 2 Stck.",
+   "seen": "2026-11-25T11:43Z"
+  },
+  {
+   "src": "fr-boamp",
+   "id": "fr-boamp:26-118321",
+   "date": "2026-12-07",
+   "title": "Repérage, reconditionnement et distribution de cycles et packs sécurité vélo",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118321",
+   "buyer": "Département de la Haute-Savoie",
+   "cc": "FRA",
+   "type": "tender",
+   "place": "74",
+   "seen": "2026-12-09T12:21Z"
+  },
   {
    "src": "fr-boamp",
    "id": "fr-boamp:26-117504",
@@ -162,6 +264,21 @@
    "type": "award",
    "text": "Die NRW.BANK beabsichtigt auf dem Teil-Grundstück Düsseldorf, Haroldstraße 5, Gemarkung Neustadt, Flur 1, Flurstück 871 einen Neubau für den Standort Düsseldorf zu erstellen. Auf dem Gesamtgrundstück sollen neben dem Gebäude für die NRW.BANK auch ein Gebäude zur Unterbringung des Ministeriums der F",
    "seen": "2026-12-07T04:33Z"
+  },
+  {
+   "src": "br-pncp",
+   "id": "br-pncp:01988914000175-1-000015/2026",
+   "date": "2026-12-04",
+   "title": "O objeto da presente licitação é o registro de preços para futura e eventual aquisição de bens permanentes, compreendendo 34 (trinta e quatro) bicicletas elétricas de pedal assistido, 03 (três) unidades móveis de saúde do tipo veículo van para transporte de equipe e de pacientes, com capacidade míni",
+   "url": "https://pncp.gov.br/app/editais/01988914000175/2026/15",
+   "buyer": "MUNICIPIO DE CORONEL SAPUCAIA",
+   "cc": "BRA",
+   "place": "Coronel Sapucaia, MS",
+   "value": 1359669.5,
+   "cur": "BRL",
+   "deadline": "2026-12-22",
+   "type": "tender",
+   "seen": "2026-12-09T12:21Z"
   },
   {
    "src": "uk-fts",
@@ -303,6 +420,19 @@
    "type": "tender",
    "text": "Einfriedung, Fahrradstellplatz, Wegebau",
    "seen": "2026-12-07T04:33Z"
+  },
+  {
+   "src": "ca-seao",
+   "id": "ca-seao:ocds-ec9k95-20182603",
+   "date": "2026-12-03",
+   "title": "Abri vélos",
+   "url": "https://seao.gouv.qc.ca/",
+   "buyer": "CEGEP de Ste-Foy",
+   "cc": "CAN",
+   "value": 126300.0,
+   "cur": "CAD",
+   "type": "award",
+   "seen": "2026-12-09T12:21Z"
   },
   {
    "src": "fr-boamp",
@@ -748,18 +878,6 @@
   },
   {
    "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-96c63c62-900c-4851-b277-2a86e828c34e",
-   "date": "2026-11-27",
-   "title": "Cafeterianeubau Schule an der Niers - TGA-Planung (HLS)",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=5e3b83e6-5b80-4da4-85b1-55f0acaa10dd",
-   "buyer": "Kreis Viersen - Abteilung 11/1",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Planungsleistung für den Neubau einer Cafeteria mit Verteiler-bzw. Frischeküche mit Ausgabetheke, Speisesaal für ca. 80 - 100 Kinder, Kühl-, Trocken- und Abfalllager, Putzmittelraum, Personalraum mit WC, eigenem Hausanschluss-/Haustechnikraum, einem zusätzlichen Lager für Spielgeräte und Fahrräder a",
-   "seen": "2026-11-30T04:34Z"
-  },
-  {
-   "src": "de-doe",
    "id": "de-doe:ocds-mnwr74-168aa557-076b-49eb-a075-92589aa18080",
    "date": "2026-11-27",
    "title": "Cafeterianeubau Schule an der Niers - TGA-Planung (ELT)",
@@ -1091,18 +1209,6 @@
    "type": "tender",
    "text": "Id licitación: 2026_0087; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Murcia; Importe: 33546.6 EUR; Estado: ADJ",
    "seen": "2026-11-25T08:09Z"
-  },
-  {
-   "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-770f9a44-ef4e-43b9-b399-965fb3c4e24f",
-   "date": "2026-11-23",
-   "title": "11-0188 Erfurt, Konrad-Zuse-Str. 11, Neugestaltung Eingangsbereich - Los 1 Rufanlage, Beleuchtung und Videoüberwachung",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=f0c461fd-597d-4245-828d-fe9945e3de5c",
-   "buyer": "Landesentwicklungsgesellschaft Thüringen mbH (LEG Thüringen)",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Rufanlage innen und außen - Tür-Kontroll-System inkl. Unterputzmontage - Codeschlossmodul für Tür-Kontroll-System - Versorgungs- und Steuergerät für Videoanlage - 80 Stck. Audio Innenstation zum Freisprechen Beleuchtung und Videoüberwachung - 2 Wanddurchbrüche inkl. Brandschutzabschottung - 2 Stck.",
-   "seen": "2026-11-25T11:43Z"
   },
   {
    "src": "ca-seao",
@@ -2026,20 +2132,6 @@
    "cc": "DEU",
    "type": "tender",
    "text": "Die Gemeinde Weißenbrunn plant auf dem gemeindeeigenen Grundstück in Thonberg, die Errichtung eines Feuerwehrhauses für die Gemeindeteile Thonberg und Reuth. Das Gebäude ist als Gemeinschaftsanlage der beiden Feuerwehren, mit 3 Stellplätzen 12,50 m x 4,50 m geplant. Die Planung berücksichtigt die Mö",
-   "seen": "2026-11-17T11:37Z"
-  },
-  {
-   "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-a3f767fe-186c-4c77-93d6-1ba51f88bd4c",
-   "date": "2026-11-11",
-   "title": "Rahmenvereinbarung über die Bereitstellung von Fahrrädern im Wege des Dienstradleasings für die Beschäftigten der Stadt Waiblingen",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=05a9d37e-ffcd-4e82-8e64-5f370a1d6906",
-   "buyer": "Stadt Waiblingen",
-   "cc": "DEU",
-   "value": 1250000.0,
-   "cur": "EUR",
-   "type": "tender",
-   "text": "Die Stadt Waiblingen beabsichtigt den Abschluss einer Rahmenvereinbarung mit einem Wirtschaftsteilnehmer über die Bereitstellung von Fahrrädern im Wege des Dienstradleasings für ihre Beschäftigten. Gegenstand der Rahmenvereinbarung sind die Bereitstellung und Abwicklung von Fahrradleasingverträgen",
    "seen": "2026-11-17T11:37Z"
   },
   {
