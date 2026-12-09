@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-08T08:06Z",
- "since": "2026-11-17",
+ "updatedAt": "2026-12-09T08:47Z",
+ "since": "2026-11-18",
  "sources": {
   "uk-fts": {
    "ok": true,
    "found": 0,
-   "at": "2026-12-08T08:06Z",
-   "secs": 7
+   "at": "2026-12-09T08:47Z",
+   "secs": 22
   },
   "uk-cf": {
    "ok": true,
@@ -24,7 +24,7 @@
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-08T08:06Z",
+   "at": "2026-12-09T08:47Z",
    "found": 0,
    "secs": 432
   },
@@ -48,14 +48,16 @@
   },
   "es-place": {
    "ok": true,
-   "found": 4,
-   "at": "2026-12-08T08:06Z",
-   "secs": 75
+   "partial": true,
+   "note": "Slow portal: read part of it this run and carries on next run",
+   "at": "2026-12-09T08:47Z",
+   "found": 2,
+   "secs": 510
   }
  },
  "state": {
   "br-pncp": {
-   "next_page": 415
+   "next_page": 438
   },
   "es-place": {
    "done_to": "2026-11-30"
