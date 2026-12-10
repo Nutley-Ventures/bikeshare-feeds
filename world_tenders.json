@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-09T12:21Z",
- "since": "2026-11-18",
+ "updatedAt": "2026-12-10T08:57Z",
+ "since": "2026-11-19",
  "sources": {
   "uk-fts": {
    "ok": true,
-   "found": 1,
-   "at": "2026-12-09T12:21Z",
-   "secs": 18
+   "found": 3,
+   "at": "2026-12-10T08:57Z",
+   "secs": 26
   },
   "uk-cf": {
    "ok": true,
@@ -24,9 +24,9 @@
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-09T12:21Z",
-   "found": 1,
-   "secs": 425
+   "at": "2026-12-10T08:57Z",
+   "found": 0,
+   "secs": 441
   },
   "co-secop": {
    "ok": true,
@@ -50,14 +50,14 @@
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-09T12:21Z",
-   "found": 2,
-   "secs": 508
+   "at": "2026-12-10T08:57Z",
+   "found": 1,
+   "secs": 890
   }
  },
  "state": {
   "br-pncp": {
-   "next_page": 451
+   "next_page": 465
   },
   "es-place": {
    "done_to": "2026-11-30"
@@ -75,6 +75,32 @@
    "type": "award",
    "text": "This Framework will provide a compliant, flexible, and outcomes-focused route to market for public sector organisations seeking to procure the delivery of employee benefits and services including but not limited to: •Childcare vouchers •Cycle to work scheme •Employee assistance programmes •Financial",
    "seen": "2026-12-09T12:21Z"
+  },
+  {
+   "src": "uk-fts",
+   "id": "uk-fts:ocds-h6vhtk-0648ff",
+   "date": "2026-12-09",
+   "title": "Framework for the Supply and Maintenance of Gym and Studio Equipment - 289-NYC-RS",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116791-2026",
+   "buyer": "The North Yorkshire Council",
+   "cc": "GBR",
+   "value": 3433333.33,
+   "cur": "GBP",
+   "type": "award",
+   "text": "The Authority intends to appoint one or more appropriately qualified and experienced suppliers to deliver the design, supply, delivery, installation, commissioning, maintenance, and ongoing support of commercial gym and studio equipment across its portfolio of leisure and wellbeing facilities. The f",
+   "seen": "2026-12-10T08:57Z"
+  },
+  {
+   "src": "uk-fts",
+   "id": "uk-fts:ocds-h6vhtk-068059",
+   "date": "2026-12-09",
+   "title": "Roehampton Gate Café - Main Construction Works",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116588-2026",
+   "buyer": "The Royal Parks Ltd",
+   "cc": "GBR",
+   "type": "award",
+   "text": "This will be a two stage process with conditions of participation Stage 1 and ITT Stage 2. Further stages may be an option. The Royal Parks have identified the facilities located in the Roehampton Gate Car Park as being a priority for redevelopment. There is currently a small café building with ad",
+   "seen": "2026-12-10T08:57Z"
   },
   {
    "src": "de-doe",
@@ -165,6 +191,20 @@
    "type": "tender",
    "place": "74",
    "seen": "2026-12-09T12:21Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611582",
+   "date": "2026-12-07",
+   "title": "Obras contempladas en el Proyecto de carril bici y vial cívico del camí de Son Moro. TM Sant Llorenç des Cardassar",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WYhExrehpONSYrkJkLlFdw%3D%3D",
+   "cc": "ESP",
+   "value": 262535716.0,
+   "cur": "EUR",
+   "buyer": "Junta de Gobierno del Ayuntamiento de Sant Llorenç des Cardassar",
+   "type": "tender",
+   "text": "Id licitación: 2026/3163; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Sant Llorenç des Cardassar; Importe: 2625357.16 EUR; Estado: EV",
+   "seen": "2026-11-21T07:53Z"
   },
   {
    "src": "fr-boamp",
@@ -1296,20 +1336,6 @@
    "buyer": "Alcaldía del Ayuntamiento de Aljaraque",
    "type": "tender",
    "text": "Id licitación: Expte 11832/2026 Infraestructura bicicletas; Órgano de Contratación: Alcaldía del Ayuntamiento de Aljaraque; Importe: 47856.52 EUR; Estado: PUB",
-   "seen": "2026-11-21T07:53Z"
-  },
-  {
-   "src": "es-place",
-   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611582",
-   "date": "2026-11-20",
-   "title": "Obras contempladas en el Proyecto de carril bici y vial cívico del camí de Son Moro. TM Sant Llorenç des Cardassar",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WYhExrehpONSYrkJkLlFdw%3D%3D",
-   "cc": "ESP",
-   "value": 262535716.0,
-   "cur": "EUR",
-   "buyer": "Junta de Gobierno del Ayuntamiento de Sant Llorenç des Cardassar",
-   "type": "tender",
-   "text": "Id licitación: 2026/3163; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Sant Llorenç des Cardassar; Importe: 2625357.16 EUR; Estado: EV",
    "seen": "2026-11-21T07:53Z"
   },
   {
