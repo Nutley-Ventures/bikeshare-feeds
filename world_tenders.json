@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-10T08:57Z",
- "since": "2026-11-19",
+ "updatedAt": "2026-12-11T08:39Z",
+ "since": "2026-11-20",
  "sources": {
   "uk-fts": {
    "ok": true,
-   "found": 3,
-   "at": "2026-12-10T08:57Z",
-   "secs": 26
+   "found": 4,
+   "at": "2026-12-11T08:39Z",
+   "secs": 23
   },
   "uk-cf": {
    "ok": true,
@@ -21,12 +21,10 @@
    "secs": 8
   },
   "br-pncp": {
-   "ok": true,
-   "partial": true,
-   "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-10T08:57Z",
-   "found": 0,
-   "secs": 441
+   "ok": false,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "at": "2026-12-11T08:39Z",
+   "found": 5
   },
   "co-secop": {
    "ok": true,
@@ -50,20 +48,94 @@
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-10T08:57Z",
+   "at": "2026-12-11T08:39Z",
    "found": 1,
-   "secs": 890
+   "secs": 651
   }
  },
  "state": {
   "br-pncp": {
-   "next_page": 465
+   "next_page": 557
   },
   "es-place": {
    "done_to": "2026-11-30"
   }
  },
  "notices": [
+  {
+   "src": "uk-fts",
+   "id": "uk-fts:ocds-h6vhtk-07cf3a",
+   "date": "2026-12-10",
+   "title": "The People's Network E-bikes Fleet Operator",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116993-2026",
+   "buyer": "South Yorkshire Mayoral Combined Authority",
+   "cc": "GBR",
+   "value": 180000.0,
+   "cur": "GBP",
+   "deadline": "2027-01-18",
+   "type": "tender",
+   "text": "The Fleet Operator shall provide mobilisation and operational fleet management services in support of The People's Network E-bike Scheme. The services shall be delivered through two phases, Mobilisation Phase South Yorkshire (Barnsley, Doncaster, Rotherham & Sheffield and Operational Phase (Sheffiel",
+   "seen": "2026-12-11T08:39Z"
+  },
+  {
+   "src": "br-pncp",
+   "id": "br-pncp:21325226000132-1-000030/2026",
+   "date": "2026-12-10",
+   "title": "Registro de Preços para eventual e futura aquisição de veículos 100% elétricos, veículos híbridos plug-in (PHEV), motocicletas elétricas e bicicletas elétricas, destinados ao atendimento das necessidades dos entes integrantes da Central de Compras Compartilhadas do CONSMEPI- Consórcio Intermunicipal",
+   "url": "https://pncp.gov.br/app/editais/21325226000132/2026/30",
+   "buyer": "CONSORCIO INTERMUNICIPAL MULTISSETORIAL DO MEDIO RIO PIRACICABA",
+   "cc": "BRA",
+   "place": "João Monlevade, MG",
+   "value": 6576274.32,
+   "cur": "BRL",
+   "deadline": "2027-01-04",
+   "type": "tender",
+   "seen": "2026-12-11T08:39Z"
+  },
+  {
+   "src": "br-pncp",
+   "id": "br-pncp:45699626000176-1-000639/2026",
+   "date": "2026-12-10",
+   "title": "AQUISIÇÃO BICICLETAS BMX FREESTYLE",
+   "url": "https://pncp.gov.br/app/editais/45699626000176/2026/639",
+   "buyer": "MUNICIPIO DE CAMPOS DO JORDAO",
+   "cc": "BRA",
+   "place": "Campos do Jordão, SP",
+   "value": 27500.0,
+   "cur": "BRL",
+   "deadline": "2026-12-16",
+   "type": "tender",
+   "seen": "2026-12-11T08:39Z"
+  },
+  {
+   "src": "br-pncp",
+   "id": "br-pncp:75924290000169-1-000042/2026",
+   "date": "2026-12-10",
+   "title": "Aquisição de equipamentos para o bem-estar e a prática de atividade física (bicicletas ergométricas, mini bands, extensores, faixas largas, steps, colchonetes, halteres e caneleiras), destinados à Secretaria Municipal de Assistência Social do Município de Pérola D’Oeste, Estado do Paraná",
+   "url": "https://pncp.gov.br/app/editais/75924290000169/2026/42",
+   "buyer": "MUNICIPIO DE PEROLA D'OESTE",
+   "cc": "BRA",
+   "place": "Pérola d'Oeste, PR",
+   "value": 15043.6,
+   "cur": "BRL",
+   "deadline": "2026-12-17",
+   "type": "tender",
+   "seen": "2026-12-11T08:39Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21087802",
+   "date": "2026-12-10",
+   "title": "Contrato de obras de restauración y acondicionamiento del carril bici del Parque Fluvial de Fuengirola",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=dcpAkhFvRntxseVhcqrkhw%3D%3D",
+   "cc": "ESP",
+   "value": 6077889.0,
+   "cur": "EUR",
+   "buyer": "Junta de Gobierno del Ayuntamiento de Fuengirola",
+   "type": "tender",
+   "text": "Id licitación: CONTR-2026000107; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Fuengirola; Importe: 60778.89 EUR; Estado: PUB",
+   "seen": "2026-12-11T08:39Z"
+  },
   {
    "src": "uk-fts",
    "id": "uk-fts:ocds-h6vhtk-05ffcb",
@@ -101,6 +173,21 @@
    "type": "award",
    "text": "This will be a two stage process with conditions of participation Stage 1 and ITT Stage 2. Further stages may be an option. The Royal Parks have identified the facilities located in the Roehampton Gate Car Park as being a priority for redevelopment. There is currently a small café building with ad",
    "seen": "2026-12-10T08:57Z"
+  },
+  {
+   "src": "br-pncp",
+   "id": "br-pncp:45370707000128-1-000160/2026",
+   "date": "2026-12-09",
+   "title": "Aquisição de 04 (quatro) scooters elétricas, destinadas a premiações na campanha denominada “Natal Premiado 2026”.",
+   "url": "https://pncp.gov.br/app/editais/45370707000128/2026/160",
+   "buyer": "MUNICIPIO DE PITANGUEIRAS",
+   "cc": "BRA",
+   "place": "Pitangueiras, SP",
+   "value": 24000.0,
+   "cur": "BRL",
+   "deadline": "2026-12-17",
+   "type": "tender",
+   "seen": "2026-12-11T08:39Z"
   },
   {
    "src": "de-doe",
@@ -167,6 +254,20 @@
    "type": "tender",
    "text": "Gewerk 0 - Baustelleneinrichtung und Verkehrssicherung Gewerk 1 - Erneuerung / Neubau Regenwasserkanalisation Gewerk 2 - Erneuerung / Dimensionserweiterung Trinkwasserleitungen Gewerk 3 - Straßenbau \"Am Anger\" / Restflächen \"Bergstraße\" Gewerk 4 - Ausweisung und Errichtung Fahrradstraße \"Bergstraße/",
    "seen": "2026-12-09T12:21Z"
+  },
+  {
+   "src": "br-pncp",
+   "id": "br-pncp:03779133000104-1-000152/2026",
+   "date": "2026-12-08",
+   "title": "AQUISIÇÃO DE EQUIPAMENTOS ESPORTIVOS PARA A MODALIDADE CICLISMO (BICICLETA TAM. 48 A 49 (XS), BICICLETA TAM. 50 A 52 (S), BICICLETA TAM. 51 A 52 (S), BICICLETA TAM. 53 A 54 (M), MONOCICLO ARO 16, MONOCICLO ARO 20 E PEDAIS COM MEDIDOR DE POTÊNCIA) PARA AS UNIDADES DO SESI-SP",
+   "url": "https://pncp.gov.br/app/editais/03779133000104/2026/152",
+   "buyer": "SERVICO SOCIAL DA INDUSTRIA - SESI",
+   "cc": "BRA",
+   "place": "São Paulo, SP",
+   "cur": "BRL",
+   "deadline": "2026-12-16",
+   "type": "tender",
+   "seen": "2026-12-11T08:39Z"
   },
   {
    "src": "de-doe",
