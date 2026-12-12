@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-11T08:39Z",
- "since": "2026-11-20",
+ "updatedAt": "2026-12-12T08:29Z",
+ "since": "2026-11-21",
  "sources": {
   "uk-fts": {
    "ok": true,
-   "found": 4,
-   "at": "2026-12-11T08:39Z",
-   "secs": 23
+   "found": 5,
+   "at": "2026-12-12T08:29Z",
+   "secs": 33
   },
   "uk-cf": {
    "ok": true,
@@ -23,8 +23,8 @@
   "br-pncp": {
    "ok": false,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "at": "2026-12-11T08:39Z",
-   "found": 5
+   "at": "2026-12-12T08:29Z",
+   "found": 0
   },
   "co-secop": {
    "ok": true,
@@ -48,9 +48,9 @@
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-11T08:39Z",
+   "at": "2026-12-12T08:29Z",
    "found": 1,
-   "secs": 651
+   "secs": 433
   }
  },
  "state": {
@@ -62,6 +62,34 @@
   }
  },
  "notices": [
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20417484",
+   "date": "2026-12-11",
+   "title": "Obras de carril-bici en la Avda. Albert Einstein para conectar la senda fluvial del Piles, la senda de Peñafrancia y el carril-bici de la Avda. de la Pecuaria por procedimiento abierto simplificado con varios criterios de adjudicación",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ajUg0%2BhLtKWFlFRHfEzEaw%3D%3D",
+   "cc": "ESP",
+   "value": 30668636.0,
+   "cur": "EUR",
+   "buyer": "Alcaldía del Ayuntamiento de Gijón",
+   "type": "tender",
+   "text": "Id licitación: 12059E/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Gijón ; Importe: 306686.36 EUR; Estado: RES",
+   "seen": "2026-11-30T04:34Z"
+  },
+  {
+   "src": "uk-fts",
+   "id": "uk-fts:ocds-h6vhtk-07891b",
+   "date": "2026-12-11",
+   "title": "The People's Network E-bikes - Customer Subscription, Service, Technology and Fleet Management Platform Provider",
+   "url": "https://www.find-tender.service.gov.uk/Notice/117802-2026",
+   "buyer": "South Yorkshire Mayoral Combined Authority",
+   "cc": "GBR",
+   "value": 294000.0,
+   "cur": "GBP",
+   "type": "award",
+   "text": "The opportunity is for a technology and customer service platform supplier to support delivery of SYMCA’s new e-bikes project. The Platform Supplier shall provide and operate a digital platform that supports both the operational delivery of the scheme and the achievement of the wider programme objec",
+   "seen": "2026-12-12T08:29Z"
+  },
   {
    "src": "uk-fts",
    "id": "uk-fts:ocds-h6vhtk-07cf3a",
@@ -1170,20 +1198,6 @@
    "type": "tender",
    "text": "Id licitación: 22508/2025; Órgano de Contratación: Alcaldia del Ayuntamiento de San Javier; Importe: 152320 EUR; Estado: RES",
    "seen": "2026-11-17T11:37Z"
-  },
-  {
-   "src": "es-place",
-   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20417484",
-   "date": "2026-11-26",
-   "title": "Obras de carril-bici en la Avda. Albert Einstein para conectar la senda fluvial del Piles, la senda de Peñafrancia y el carril-bici de la Avda. de la Pecuaria por procedimiento abierto simplificado con varios criterios de adjudicación",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ajUg0%2BhLtKWFlFRHfEzEaw%3D%3D",
-   "cc": "ESP",
-   "value": 30668636.0,
-   "cur": "EUR",
-   "buyer": "Alcaldía del Ayuntamiento de Gijón",
-   "type": "tender",
-   "text": "Id licitación: 12059E/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Gijón ; Importe: 306686.36 EUR; Estado: ADJ",
-   "seen": "2026-11-30T04:34Z"
   },
   {
    "src": "es-place",
