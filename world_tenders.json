@@ -1,54 +1,54 @@
 {
- "updatedAt": "2026-12-13T08:43Z",
- "since": "2026-11-22",
+ "updatedAt": "2026-12-14T05:06Z",
+ "since": "2026-11-23",
  "sources": {
   "uk-fts": {
    "ok": true,
-   "found": 2,
-   "at": "2026-12-13T08:43Z",
-   "secs": 16
+   "found": 1,
+   "at": "2026-12-14T05:06Z",
+   "secs": 11
   },
   "uk-cf": {
    "ok": true,
    "found": 1,
-   "at": "2026-12-09T12:21Z",
-   "secs": 27
+   "at": "2026-12-14T05:06Z",
+   "secs": 29
   },
   "ca-seao": {
    "ok": true,
-   "found": 8,
-   "at": "2026-12-09T12:21Z",
-   "secs": 8
+   "found": 6,
+   "at": "2026-12-14T05:06Z",
+   "secs": 9
   },
   "br-pncp": {
    "ok": false,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "at": "2026-12-13T08:43Z",
+   "at": "2026-12-14T05:06Z",
    "found": 0
   },
   "co-secop": {
    "ok": true,
    "found": 4,
-   "at": "2026-12-09T12:21Z",
-   "secs": 26
+   "at": "2026-12-14T05:06Z",
+   "secs": 11
   },
   "fr-boamp": {
    "ok": true,
-   "found": 10,
-   "at": "2026-12-09T12:21Z",
-   "secs": 12
+   "found": 11,
+   "at": "2026-12-14T05:06Z",
+   "secs": 22
   },
   "de-doe": {
-   "ok": true,
-   "found": 26,
-   "at": "2026-12-09T12:21Z",
-   "secs": 15
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno 110] Connection timed out>",
+   "at": "2026-12-14T05:06Z",
+   "found": 0
   },
   "es-place": {
    "ok": true,
-   "found": 6,
-   "at": "2026-12-13T08:43Z",
-   "secs": 172
+   "found": 1,
+   "at": "2026-12-14T05:06Z",
+   "secs": 59
   }
  },
  "state": {
@@ -56,10 +56,37 @@
    "next_page": 557
   },
   "es-place": {
-   "done_to": "2026-12-12"
+   "done_to": "2026-12-13"
   }
  },
  "notices": [
+  {
+   "src": "fr-boamp",
+   "id": "fr-boamp:26-120282",
+   "date": "2026-12-13",
+   "title": "Programme d'aménagements cyclables 2026-2030 \"7 vallées à vélo\"",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120282",
+   "buyer": "Communauté de Communes des 7 Vallées",
+   "cc": "FRA",
+   "deadline": "2027-01-21",
+   "type": "tender",
+   "place": "62",
+   "seen": "2026-12-14T05:06Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19786707",
+   "date": "2026-12-13",
+   "title": "Contratación mixta de servicios y suministro consistente en la gestión y mantenimiento del sistema municipal de bicicleta pública y el suministro, en régimen de renting, de bicicletas eléctricas e infraestructuras asociadas en el municipio de Mislata.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6NAiFibUASc%2FbjW6njtWLw%3D%3D",
+   "cc": "ESP",
+   "value": 71894702.0,
+   "cur": "EUR",
+   "buyer": "Alcaldía del Ayuntamiento de Mislata",
+   "type": "tender",
+   "text": "Id licitación: 26-SE-11; Órgano de Contratación: Alcaldía del Ayuntamiento de Mislata; Importe: 718947.02 EUR; Estado: RES",
+   "seen": "2026-12-14T05:06Z"
+  },
   {
    "src": "es-place",
    "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20417484",
@@ -115,6 +142,31 @@
    "type": "tender",
    "text": "Id licitación: 1759/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Corral de Almaguer; Importe: 10710 EUR; Estado: PUB",
    "seen": "2026-12-13T08:43Z"
+  },
+  {
+   "src": "fr-boamp",
+   "id": "fr-boamp:26-119958",
+   "date": "2026-12-11",
+   "title": "Accord-cadre relatif à la location de vélos à assistance électrique, accessoires et remorques pour les stages de Géodata Paris à Forcalquier",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119958",
+   "buyer": "I.G.N.",
+   "cc": "FRA",
+   "type": "tender",
+   "place": "4, 84, 5, 83, 6, 13, 26",
+   "seen": "2026-12-14T05:06Z"
+  },
+  {
+   "src": "fr-boamp",
+   "id": "fr-boamp:26-120181",
+   "date": "2026-12-11",
+   "title": "Réaménagement d'un local en Maison du vélo au 4 rue de la Cloche d'Or sur la commune de Perpignan - Relance n°1 des lots n°3 et 5 issus du marché n°2025074",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120181",
+   "buyer": "Perpignan Méditerranée Métropole Communauté Urbaine",
+   "cc": "FRA",
+   "deadline": "2027-01-15",
+   "type": "tender",
+   "place": "66",
+   "seen": "2026-12-14T05:06Z"
   },
   {
    "src": "uk-fts",
