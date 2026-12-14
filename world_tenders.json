@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-14T05:06Z",
+ "updatedAt": "2026-12-14T09:15Z",
  "since": "2026-11-23",
  "sources": {
   "uk-fts": {
    "ok": true,
    "found": 1,
-   "at": "2026-12-14T05:06Z",
-   "secs": 11
+   "at": "2026-12-14T09:15Z",
+   "secs": 10
   },
   "uk-cf": {
    "ok": true,
@@ -23,7 +23,7 @@
   "br-pncp": {
    "ok": false,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "at": "2026-12-14T05:06Z",
+   "at": "2026-12-14T09:15Z",
    "found": 0
   },
   "co-secop": {
@@ -47,8 +47,8 @@
   "es-place": {
    "ok": true,
    "found": 1,
-   "at": "2026-12-14T05:06Z",
-   "secs": 59
+   "at": "2026-12-14T09:15Z",
+   "secs": 96
   }
  },
  "state": {
