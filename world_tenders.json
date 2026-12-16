@@ -1,58 +1,56 @@
 {
- "updatedAt": "2026-12-16T07:42Z",
+ "updatedAt": "2026-12-16T11:33Z",
  "since": "2026-11-25",
  "sources": {
   "uk-fts": {
    "ok": true,
    "found": 2,
-   "at": "2026-12-16T07:42Z",
-   "secs": 22
+   "at": "2026-12-16T11:33Z",
+   "secs": 20
   },
   "uk-cf": {
    "ok": true,
    "found": 1,
-   "at": "2026-12-14T05:06Z",
-   "secs": 29
+   "at": "2026-12-16T11:33Z",
+   "secs": 44
   },
   "ca-seao": {
    "ok": true,
    "found": 6,
-   "at": "2026-12-14T05:06Z",
-   "secs": 9
+   "at": "2026-12-16T11:33Z",
+   "secs": 6
   },
   "br-pncp": {
-   "ok": true,
-   "partial": true,
-   "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-16T07:42Z",
-   "found": 0,
-   "secs": 421
+   "ok": false,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "at": "2026-12-16T11:33Z",
+   "found": 0
   },
   "co-secop": {
    "ok": true,
-   "found": 4,
-   "at": "2026-12-14T05:06Z",
-   "secs": 11
+   "found": 3,
+   "at": "2026-12-16T11:33Z",
+   "secs": 7
   },
   "fr-boamp": {
    "ok": true,
    "found": 11,
-   "at": "2026-12-14T05:06Z",
-   "secs": 22
+   "at": "2026-12-16T11:33Z",
+   "secs": 12
   },
   "de-doe": {
-   "ok": false,
-   "error": "URLError: <urlopen error [Errno 110] Connection timed out>",
-   "at": "2026-12-14T05:06Z",
-   "found": 0
+   "ok": true,
+   "found": 23,
+   "at": "2026-12-16T11:33Z",
+   "secs": 15
   },
   "es-place": {
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-16T07:42Z",
-   "found": 2,
-   "secs": 531
+   "at": "2026-12-16T11:33Z",
+   "found": 1,
+   "secs": 437
   }
  },
  "state": {
@@ -146,6 +144,66 @@
    "seen": "2026-12-14T05:06Z"
   },
   {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-97760b8c-278f-4211-afbe-91d41e97dd48",
+   "date": "2026-12-13",
+   "title": "Rahmenvereinbarung über das Dienstradleasing für die Beschäftigten der Stadt Leipzig",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=ade3500c-c970-4abb-bf90-d60202ea075c",
+   "buyer": "Stadt Leipzig",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Mitarbeiterfahrradleasing im Wege der Entgeltumwandlung",
+   "seen": "2026-12-16T11:33Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-82e86d71-f1ea-408a-a3d8-7635613ca6fa",
+   "date": "2026-12-13",
+   "title": "Rahmenvertrag Fahrradleasing für Mitarbeitende der Kreisverwaltung Recklinghausen",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=bde58d01-86c2-415b-ac28-08026ce8bc4a",
+   "buyer": "Kreis Recklinghausen, Der Landrat",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Der Kreis Recklinghausen beabsichtigt, den hierzu berechtigten tariflich Beschäftigten sowie ihren hierzu berechtigten Beamtinnen und Beamten die Möglichkeit des Fahrradleasings im Wege der Entgelt- bzw. Besoldungsumwandlung anzubieten. Ziel der Leistung ist es, den berechtigten Beschäftigten eine r",
+   "seen": "2026-12-16T11:33Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-d3f54718-bb2a-4039-97ea-eb91e919f0f6",
+   "date": "2026-12-13",
+   "title": "Europaweite Vergabe von Planungs- und Bauleistungen für den Neubau der Feuerwehr Wilhelmsdorf",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=57d1cae1-0a50-4ee3-b18c-82e1747eb0fd",
+   "buyer": "Gemeinde Wilhelmsdorf",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Die Gemeinde Wilhelmsdorf im Landkreis Ravensburg plant den Neubau eines zentralen Feuerwehrhauses, in dem die vier Abteilungen Wilhelmsdorf, Esenhausen, Pfrungen und Zußdorf zusammengeführt werden. Am gemeinsamen Standort sollen die Einsatzkräfte ausrücken, gemeinsam üben und die für Ausbildung, Ju",
+   "seen": "2026-12-16T11:33Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-5412ccae-3e0b-4bd2-8375-6468de762a2f",
+   "date": "2026-12-12",
+   "title": "Freianlagenplanung Bezirkssportanlage Sprödental",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=9b7ed5c7-15ad-49d5-88ef-2a79b57f80b4",
+   "buyer": "Kommunalbetrieb Krefeld AöR",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Das in Anlehnung einer Kampfbahn Typ C vorhandene Rasengroßspielfeld mit Tennen-Umlaufbahn soll auf ein normgerechtes Kunststoffrasengroßspielfeld umgebaut werden. Bedingt durch die zur Verfügung stehende, geringe Fläche kann keine normgerechte Laufbahn des Typ C gebaut werden. Hier kann nur eine 2-",
+   "seen": "2026-12-16T11:33Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-8aafb5d8-83f2-4af7-a286-3f63ec1afec6",
+   "date": "2026-12-12",
+   "title": "VE20_mobile Trennwände",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=7a2e8c41-f12a-4d56-b877-34da008bb1f1",
+   "buyer": "Stadt Soest",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Die Stadtwerke Soest plant den Neubau eines Bürogebäudes mit der Unterbringung folgender Nutzungseinheiten: 1. Stadtwerke 2. VHS 3. Digitales Lern- und Arbeitszentrum 4. Stadtlabor 5. Abwasserabteilung Es handelt sich um ein teilunterkellertes, zweigeschossiges Gebäude mit Flachdach. Das Gebäude wi",
+   "seen": "2026-12-16T11:33Z"
+  },
+  {
    "src": "es-place",
    "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20417484",
    "date": "2026-12-11",
@@ -211,6 +269,98 @@
    "type": "tender",
    "place": "66",
    "seen": "2026-12-14T05:06Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-7e16efa6-6bb3-4718-8556-d6235a4bd59f",
+   "date": "2026-12-11",
+   "title": "Dienstrad-Leasing für Mitarbeitende der DAK-Gesundheit",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=3e9794c8-4198-454c-9087-cf3ee3c50397",
+   "buyer": "DAK-Gesundheit",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Im Rahmen einer Dienstradüberlassung stellt die DAK-G ihren bestellberechtigten Mitarbeitenden auf Wunsch ein Fahrrad ohne oder mit Motorunterstützung bis 25 km/h - sog. Pedelecs - oder ein Spezialrad (wie Dreirad, Tandem, Rollstuhlfahrrad und E-Bike für Mitarbeitende mit Beeinträchtigungen (im Fo",
+   "seen": "2026-11-17T11:37Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-55aad0a7-650f-48ae-96fd-818566b3487e",
+   "date": "2026-12-11",
+   "title": "Neubau Hortgebäude, St.-Jantzen-Ring 3-6, 18106 Rostock - Los 403 Lufttechnische Anlagen",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=bd486001-2bab-4f75-a5e5-9bcc205b90ab",
+   "buyer": "Eigenbetrieb Kommunale Objektbewirtschaftung und -entwicklung der Hanse- und Universitätsstadt Rostock",
+   "cc": "DEU",
+   "value": 8200000.0,
+   "cur": "EUR",
+   "type": "award",
+   "text": "Die Hanse- und Universitätsstadt Rostock plant den Neubau eines Hortgebäudes. Die künftige Bebauung besteht aus einem Baukörper mit einem 2-geschossigen Hortgebäude und einem 1-geschossigen Mensa-Anbau, die ohne Unterkellerung geplant werden. Das Hortgebäude nimmt in 7 Horträumen und 2 teilbaren För",
+   "seen": "2026-12-16T11:33Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-ac1c5bf0-65e7-46e5-b0c1-17292ab50173",
+   "date": "2026-12-11",
+   "title": "Notleiteranlage, BA II und III",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=eb93a2e2-c462-4a41-b734-95244e0dce8c",
+   "buyer": "Studierendenwerk München Oberbayern",
+   "cc": "DEU",
+   "value": 99284.0,
+   "cur": "EUR",
+   "type": "award",
+   "text": "Die Produktion und vor Ort Montage mehrerer (je Haus zwei) Notleiteranlagen mit Rückenschutzkorb, Zustiegspodesten und Geländern an einer Bestandsfassade mit WDVS. Lieferung und Montage von Fahrrad-Bügelparkern Gebäudehöhe 4 Geschosse + Dachgeschoss, Gerüststellung erfolgt bauseits.",
+   "seen": "2026-12-16T11:33Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-10212c8a-aa2b-4765-97d3-3d5124f8fa53",
+   "date": "2026-12-11",
+   "title": "Neubau Hortgebäude, St.-Jantzen-Ring 3-6, 18106 Rostock - Los 408 Gebäudeautomation",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=99ed0b60-d1f7-4698-af29-c752fb0a51a2",
+   "buyer": "Eigenbetrieb Kommunale Objektbewirtschaftung und -entwicklung der Hanse- und Universitätsstadt Rostock",
+   "cc": "DEU",
+   "value": 8200000.0,
+   "cur": "EUR",
+   "type": "award",
+   "text": "Die Hanse- und Universitätsstadt Rostock plant den Neubau eines Hortgebäudes. Die künftige Bebauung besteht aus einem Baukörper mit einem 2-geschossigen Hortgebäude und einem 1-geschossigen Mensa-Anbau, die ohne Unterkellerung geplant werden. Das Hortgebäude nimmt in 7 Horträumen und 2 teilbaren För",
+   "seen": "2026-12-16T11:33Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-eaff7c54-21f5-41c3-95c6-02262c49997c",
+   "date": "2026-12-11",
+   "title": "Neubau Hortgebäude, St.-Jantzen-Ring 3-6, 18106 Rostock - Los 402 Heizungsanlagen",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=991ef747-dd4a-49c7-b90f-483afd9cf7fc",
+   "buyer": "Eigenbetrieb Kommunale Objektbewirtschaftung und -entwicklung der Hanse- und Universitätsstadt Rostock",
+   "cc": "DEU",
+   "value": 8200000.0,
+   "cur": "EUR",
+   "type": "award",
+   "text": "Die Hanse- und Universitätsstadt Rostock plant den Neubau eines Hortgebäudes. Die künftige Bebauung besteht aus einem Baukörper mit einem 2-geschossigen Hortgebäude und einem 1-geschossigen Mensa-Anbau, die ohne Unterkellerung geplant werden. Das Hortgebäude nimmt in 7 Horträumen und 2 teilbaren För",
+   "seen": "2026-12-16T11:33Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-5db42bab-e5e4-4a9f-ba85-06931909e551",
+   "date": "2026-12-11",
+   "title": "GW 080 Außenanlagen - Erweiterung Campus in Rheinfelden (Baden)",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=9829f95e-1f5e-43fe-a22a-5c8b500b8a55",
+   "buyer": "Stadt Rheinfelden (Baden) - Gebäudemanagement",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "GW 080 Außenanlagen - Erweiterung Campus in Rheinfelden (Baden) Umfang der Leistungen: Ortbeton: ca. 660 m² Rasenplatten: ca. 330 m² Stufen: ca. 8 m L-Steine: ca. 9 m Fassadenrinnen: ca. 120 m Lichtstele: 1 Stk. Grabenarbei",
+   "seen": "2026-12-16T11:33Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-26e7d8a7-2a90-4281-87b7-04206e4937a7",
+   "date": "2026-12-11",
+   "title": "Planungsleistungen, Technische Ausrüstung",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=193aa107-9163-4724-9e81-8e1157c013be",
+   "buyer": "Landeshauptstadt München, Baureferat",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Technische Ausrüstung, Anlagengruppe 4, 5, 6 und 8 gem. §§ 53 ff. HOAI, LPH 2-3 und 5-6 und 8-9, für die Generalinstandsetzung und Erweiterung zu einer ganztagsgerechten 5-zügigen Grundschule mit 2-fach Sporthalle, Mensa, THV-Wohnung, Haus für Kinder 2-4-0 und Außenspielflächen an der Hirschbergstr.",
+   "seen": "2026-12-16T11:33Z"
   },
   {
    "src": "uk-fts",
@@ -315,6 +465,102 @@
    "seen": "2026-12-13T08:43Z"
   },
   {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-c7ad2693-4cdf-4327-ac6f-df42788ccd74",
+   "date": "2026-12-10",
+   "title": "Rahmenvereinbarung Dienstradleasing",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=d8c6f078-74b8-48f7-803b-9999979adcea",
+   "buyer": "Stadt Osnabrück - FD Öffentliche Aufträge",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Rahmenvereinbarung Dienstradleasing",
+   "seen": "2026-12-07T04:33Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-9f6fec61-b398-4c77-aaed-5d67c3347f12",
+   "date": "2026-12-10",
+   "title": "Fahrrad-Leasing",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=c873df48-aa66-4fde-86e3-2ee6ab41a754",
+   "buyer": "F&W Fördern & Wohnen AöR",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "F&W beabsichtigt den Abschluss einer Rahmenvereinbarung über das Leasing von verschiedenen Fahrrädern für ihre Mitarbeitenden.",
+   "seen": "2026-11-17T11:37Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-b55babbc-fc90-4d4d-854c-0c094fd19c65",
+   "date": "2026-12-10",
+   "title": "Dienstrad-Leasing bei der Stadtverwaltung Troisdorf",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=d95c4fac-aeb8-472c-8b8e-2818801ef918",
+   "buyer": "Stadt Troisdorf",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Die Stadt Troisdorf bietet bereits ein Dienstrad-Leasingmodell an und möchte dieses fortführen. Sie beabsichtigt, ihren Beschäftigten (sowohl Tarifangestellten als auch Beamten) ein zeitgemäßes Dienstrad-Leasing anzubieten. Während bestehende Strukturen verstetigt werden sollen, dient die Maßnahme p",
+   "seen": "2026-11-30T04:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-97257013-160c-4ad8-b70a-38b844f1921a",
+   "date": "2026-12-10",
+   "title": "Mobility Hub Jüchen Los 2 TGA",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=ebcf9c76-bfd5-4519-9f91-da1ef0cca7e8",
+   "buyer": "Zweckverband LANDFOLGE Garzweiler",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Vergabe Fachplanungsleistungen TGA",
+   "seen": "2026-12-16T11:33Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-01a25541-7e13-425c-8dab-26c617ade82e",
+   "date": "2026-12-10",
+   "title": "Rahmenvertrag Fahrradleasing mit Service",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=01a25543-5ec5-4c4b-8919-741236cd466d",
+   "buyer": "Landratsamt Bautzen",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Rahmenvertrag Fahrradleasing mit Service",
+   "seen": "2026-12-16T11:33Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-0bbaac48-9e50-45c9-859d-591e1c808791",
+   "date": "2026-12-10",
+   "title": "Aussenanlagen",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=61033534-49d0-4353-844d-426d37199ea4",
+   "buyer": "Kemptener Kommunalunternehmen",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Baustellensicherung / Verkehrssicherung; Roden von ca. 10 Sträuchern und ca. 350 m² flächigem Aufwuchs ca. 50 m vorhandene Zäune und 45 m Handläufe ausbauen; ca. 220 m Graniteinzeiler ausbauen und später wieder einbauen ca. 330 m2 Asphaltweg ausbauen Erdarbeiten zur Bodenmodellierung, Abtrag von ca.",
+   "seen": "2026-12-16T11:33Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-f1f6ace6-db3e-4bf3-bda6-d30c2bde7aab",
+   "date": "2026-12-10",
+   "title": "Einführung und Durchführung eines Fahrradleasingmodells",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=78a92fa4-5a35-4e2c-a776-681ea30113ac",
+   "buyer": "Münchner Wohnen GmbH",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Gegenstand ist die Einführung und Durchführung eines Fahrradleasingmodells für die berechtigten Beschäftigten der Münchner Wohnen GmbH und der Münchner Wohnen Service GmbH.Der Auftragnehmer erbringt bzw. koordiniert insbesondere Leasing, digitale Bestellung und Vertragsabwicklung, Aus- und Rückgabe,",
+   "seen": "2026-12-16T11:33Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-d08fe953-96b6-46cc-a74c-ff6d408fce58",
+   "date": "2026-12-10",
+   "title": "Interimsvergabe Dienst- und Fahrradbekleidung für Ordnungsämter",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=40fef21a-1321-4ec6-8ca0-693f5be20b75",
+   "buyer": "Zentraldienst der Polizei des Landes Brandenburg",
+   "cc": "DEU",
+   "type": "award",
+   "text": "Lieferung von verschiedenen Bekleidungsteilen und Zubehör für die Ordnungsämter der Länder Brandenburg und Berlin",
+   "seen": "2026-12-16T11:33Z"
+  },
+  {
    "src": "uk-fts",
    "id": "uk-fts:ocds-h6vhtk-05ffcb",
    "date": "2026-12-09",
@@ -366,6 +612,55 @@
    "deadline": "2026-12-17",
    "type": "tender",
    "seen": "2026-12-11T08:39Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-db1140ee-affb-4bd7-8f36-fab28bb29a08",
+   "date": "2026-12-09",
+   "title": "Tischlerarbeiten Türen - Neubau einer Wohnanlage für Studierende KIT Campus Ost",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=f85843e3-434d-46ea-a7cf-0fc0ac4b315f",
+   "buyer": "Studierendenwerk Karlsruhe AöR",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Der Auftraggeber / AG Studierendenwerk Karlsruhe AöR errichtet auf dem Gelände KIT Ost, ehemalige Mackensen Kaserne, mit der postalischen Anschrift Rintheimer Querallee 2c (Flurstück Nr. 22808/38) eine Wohnanlage für Studierende, bestehend aus einem Neubau und dem Umbau und Sanierung eines denkmalge",
+   "seen": "2026-11-17T11:37Z"
+  },
+  {
+   "src": "ca-seao",
+   "id": "ca-seao:ocds-ec9k95-20187656",
+   "date": "2026-12-09",
+   "title": "Acquisition de 16 vélos et accessoires pour le Service de police",
+   "url": "https://seao.gouv.qc.ca/",
+   "buyer": "Ville de Laval",
+   "cc": "CAN",
+   "value": 47455.98,
+   "cur": "CAD",
+   "type": "award",
+   "seen": "2026-12-16T11:33Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-88595a3d-7809-4847-93d3-e3d909d11e1a",
+   "date": "2026-12-09",
+   "title": "MKK-WVSS: Ausstattung Werkräume",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=41b36ac1-aae6-45a8-8f6a-75a14c607638",
+   "buyer": "Kreisausschuss des Main.Kinzig-Kreises",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Lieferung und betriebsfertige Montage der Ausstattungen des Werkraums, eines angrenzenden Sammlungs- und Maschinenraums sowie einer Fahrradwerkstatt im Erweiterungsbau des Erdgeschosses der Werner-von-Siemens-Schule in Maintal-Dörnigheim.",
+   "seen": "2026-12-16T11:33Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-e4133af7-0507-4131-977a-a93e2cc021fd",
+   "date": "2026-12-09",
+   "title": "Fahrradleasing für Mitarbeitende",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=fd39bc9f-1b12-4872-9cc6-5eda8871e247",
+   "buyer": "Universitätsklinikum Hamburg-Eppendorf",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Fahrradleasing für Mitarbeitende",
+   "seen": "2026-12-16T11:33Z"
   },
   {
    "src": "de-doe",
@@ -513,18 +808,6 @@
   },
   {
    "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-7e16efa6-6bb3-4718-8556-d6235a4bd59f",
-   "date": "2026-12-04",
-   "title": "Dienstrad-Leasing für Mitarbeitende der DAK-Gesundheit",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=b655ea2b-00db-4029-99c0-75cda126bb19",
-   "buyer": "DAK-Gesundheit",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Im Rahmen einer Dienstradüberlassung stellt die DAK-G ihren bestellberechtigten Mitarbeitenden auf Wunsch ein Fahrrad ohne oder mit Motorunterstützung bis 25 km/h - sog. Pedelecs - oder ein Spezialrad (wie Dreirad, Tandem, Rollstuhlfahrrad und E-Bike für Mitarbeitende mit Beeinträchtigungen (im Fo",
-   "seen": "2026-11-17T11:37Z"
-  },
-  {
-   "src": "de-doe",
    "id": "de-doe:ocds-mnwr74-32e3b1ca-1d43-47f0-8e6d-70651cb1fb55",
    "date": "2026-12-04",
    "title": "Neuorganisation und Revitalisierung des Standortes AOK- Darmstadt \"Rückbau, Entkernung, Schadstoffsanierung\"",
@@ -653,18 +936,6 @@
    "deadline": "2027-01-08",
    "type": "tender",
    "place": "44",
-   "seen": "2026-12-07T04:33Z"
-  },
-  {
-   "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-c7ad2693-4cdf-4327-ac6f-df42788ccd74",
-   "date": "2026-12-03",
-   "title": "Rahmenvereinbarung Dienstradleasing",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=5484df03-be63-4058-b889-1214348e8402",
-   "buyer": "Stadt Osnabrück - FD Öffentliche Aufträge",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Rahmenvereinbarung Dienstradleasing",
    "seen": "2026-12-07T04:33Z"
   },
   {
@@ -1035,18 +1306,6 @@
   },
   {
    "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-9f6fec61-b398-4c77-aaed-5d67c3347f12",
-   "date": "2026-11-29",
-   "title": "Fahrrad-Leasing",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=e53e2239-d579-4a94-acd7-f12f2726528f",
-   "buyer": "F&W Fördern & Wohnen AöR",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "F&W beabsichtigt den Abschluss einer Rahmenvereinbarung über das Leasing von verschiedenen Fahrrädern für ihre Mitarbeitenden.",
-   "seen": "2026-11-17T11:37Z"
-  },
-  {
-   "src": "de-doe",
    "id": "de-doe:ocds-mnwr74-26095968",
    "date": "2026-11-29",
    "title": "Wartung Lastenradverleihflotte für 36 Monate",
@@ -1067,18 +1326,6 @@
    "cc": "DEU",
    "type": "tender",
    "text": "Der Medizinische Dienst Sachsen-Anhalt ist ein unabhängiger Gutachterdienst. Im gesetzlichen Auftrag unterstützt und berät er die gesetzlichen Kranken- und Pflegekassen in sozialmedizinischen und pflegerischen Fragen. Der Medizinische Dienst Sachsen-Anhalt ist eine Körperschaft des öffentlichen Rec",
-   "seen": "2026-11-30T04:34Z"
-  },
-  {
-   "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-b55babbc-fc90-4d4d-854c-0c094fd19c65",
-   "date": "2026-11-29",
-   "title": "Dienstrad-Leasing bei der Stadtverwaltung Troisdorf",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26687e31-4910-4f10-87a7-ed54954dbfc7",
-   "buyer": "Stadt Troisdorf",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Die Stadt Troisdorf bietet bereits ein Dienstrad-Leasingmodell an und möchte dieses fortführen. Sie beabsichtigt, ihren Beschäftigten (sowohl Tarifangestellten als auch Beamten) ein zeitgemäßes Dienstrad-Leasing anzubieten. Während bestehende Strukturen verstetigt werden sollen, dient die Maßnahme p",
    "seen": "2026-11-30T04:34Z"
   },
   {
@@ -2115,18 +2362,6 @@
   },
   {
    "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-db1140ee-affb-4bd7-8f36-fab28bb29a08",
-   "date": "2026-11-15",
-   "title": "Tischlerarbeiten Türen - Neubau einer Wohnanlage für Studierende KIT Campus Ost",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=3dd0549b-12bd-4a12-b202-72107e394c67",
-   "buyer": "Studierendenwerk Karlsruhe AöR",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Der Auftraggeber / AG Studierendenwerk Karlsruhe AöR errichtet auf dem Gelände KIT Ost, ehemalige Mackensen Kaserne, mit der postalischen Anschrift Rintheimer Querallee 2c (Flurstück Nr. 22808/38) eine Wohnanlage für Studierende, bestehend aus einem Neubau und dem Umbau und Sanierung eines denkmalge",
-   "seen": "2026-11-17T11:37Z"
-  },
-  {
-   "src": "de-doe",
    "id": "de-doe:ocds-mnwr74-7fc644fd-c340-4c0e-b44b-e6869936ff82",
    "date": "2026-11-15",
    "title": "DLR Standort Zittau, GI Neubau Bürogeb. Versuchshalle DI, Dacharbeiten Fahrradunterstand (26-0060_B)",
@@ -2652,6 +2887,48 @@
    "type": "Aprobado",
    "text": "PRESTAR LOS SERVICIOS DE APOYO A LA GESTION PARA REALIZAR EL CONTROL, RETROALIMENTACION, ALISTAMIENTO, DIAGNOSTICO Y MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE LAS BICICLETAS INSTITUCIONALES DEL IDRD Y DE LOS USUARIOS DE LOS PROGRAMAS BICI; COMO TAMBIEN LA ENSENANZA Y EL APOYO EN LOS DIFERENTES EVENTO",
    "seen": "2026-11-25T11:43Z"
+  },
+  {
+   "src": "co-secop",
+   "id": "co-secop:CO1.REQ.10162759",
+   "title": "MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE LAS BICICLETAS ASIGNADAS A LOS GESTORES DE CONVIVENCIA PARA EL DESARROLLO DE SUS ACTIVIDADES EN LA SECRETARÍA DE SEGURIDAD Y CONVIVENCIA DEL MUNICIPIO DE MOSQU",
+   "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+   "buyer": "CUNDINAMARCA-ALCALDIA MUNICIPIO MOSQUERA",
+   "cc": "COL",
+   "place": "Mosquera, Cundinamarca",
+   "value": 10000000.0,
+   "cur": "COP",
+   "type": "Cancelado",
+   "text": "MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE LAS BICICLETAS ASIGNADAS A LOS GESTORES DE CONVIVENCIA PARA EL DESARROLLO DE SUS ACTIVIDADES EN LA SECRETARÍA DE SEGURIDAD Y CONVIVENCIA DEL MUNICIPIO DE MOSQUERA",
+   "seen": "2026-12-16T11:33Z"
+  },
+  {
+   "src": "co-secop",
+   "id": "co-secop:CO1.REQ.1295990",
+   "title": "Prestar servicios de apoyo a la Secretaría Distrital de Movilidad en el acompañamiento en bicicleta en el desarrollo de acciones de promoción del uso adecuado de la infraestructura vial; actividades d",
+   "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+   "buyer": "SECRETARÍA DISTRITAL DE MOVILIDAD",
+   "cc": "COL",
+   "place": "Bogotá, Distrito Capital de Bogotá",
+   "value": 13776000.0,
+   "cur": "COP",
+   "type": "Cancelado",
+   "text": "Prestar servicios de apoyo a la Secretaría Distrital de Movilidad en el acompañamiento en bicicleta en el desarrollo de acciones de promoción del uso adecuado de la infraestructura vial, actividades de monitoreo, control, cumplimiento de normas de tránsito y situaciones queafectan la movilidad, así",
+   "seen": "2026-12-16T11:33Z"
+  },
+  {
+   "src": "co-secop",
+   "id": "co-secop:CO1.REQ.8232627",
+   "title": "PRESTAR LOS SERVICIOS DE APOYO A LA GESTIÓN PARA PROMOVER EL ADECUADO USO DE LA BICICLETA A TRAVES DE LA ENSENANZA EL AFIANZAMIENTO DE HABILIDADES Y EL DESARROLLO DE EVENTOS REALIZADOS POR EL IDRD",
+   "url": "https://community.secop.gov.co/STS/Users/Login/Index",
+   "buyer": "IDRD - ENTIDAD OFICIAL.",
+   "cc": "COL",
+   "place": "Bogotá, Distrito Capital de Bogotá",
+   "value": 30220000.0,
+   "cur": "COP",
+   "type": "Cancelado",
+   "text": "PRESTAR LOS SERVICIOS DE APOYO A LA GESTIÓN PARA PROMOVER EL ADECUADO USO DE LA BICICLETA A TRAVES DE LA ENSENANZA EL AFIANZAMIENTO DE HABILIDADES Y EL DESARROLLO DE EVENTOS REALIZADOS POR EL IDRD A TRAVES DE LOS PROGRAMAS BICICLETA.",
+   "seen": "2026-12-16T11:33Z"
   }
  ]
 }
