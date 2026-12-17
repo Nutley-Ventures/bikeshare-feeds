@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-16T11:33Z",
- "since": "2026-11-25",
+ "updatedAt": "2026-12-17T07:42Z",
+ "since": "2026-11-26",
  "sources": {
   "uk-fts": {
    "ok": true,
-   "found": 2,
-   "at": "2026-12-16T11:33Z",
-   "secs": 20
+   "found": 4,
+   "at": "2026-12-17T07:42Z",
+   "secs": 32
   },
   "uk-cf": {
    "ok": true,
@@ -21,10 +21,12 @@
    "secs": 6
   },
   "br-pncp": {
-   "ok": false,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "at": "2026-12-16T11:33Z",
-   "found": 0
+   "ok": true,
+   "partial": true,
+   "note": "Slow portal: read part of it this run and carries on next run",
+   "at": "2026-12-17T07:42Z",
+   "found": 0,
+   "secs": 422
   },
   "co-secop": {
    "ok": true,
@@ -48,20 +50,34 @@
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-16T11:33Z",
+   "at": "2026-12-17T07:42Z",
    "found": 1,
-   "secs": 437
+   "secs": 431
   }
  },
  "state": {
   "br-pncp": {
-   "next_page": 623
+   "next_page": 688
   },
   "es-place": {
    "done_to": "2026-12-13"
   }
  },
  "notices": [
+  {
+   "src": "uk-fts",
+   "id": "uk-fts:ocds-h6vhtk-07d40c",
+   "date": "2026-12-16",
+   "title": "Lime Pit Lane MUGA and Bike Track Engagement Agreement",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119178-2026",
+   "buyer": "The Council of the City of Wakefield",
+   "cc": "GBR",
+   "value": 71040.0,
+   "cur": "GBP",
+   "type": "award",
+   "text": "Professional services in relation to the construction of a multi-use games area and bike/pump track.",
+   "seen": "2026-12-17T07:42Z"
+  },
   {
    "src": "uk-fts",
    "id": "uk-fts:ocds-h6vhtk-06de52",
