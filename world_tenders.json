@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-17T07:42Z",
- "since": "2026-11-26",
+ "updatedAt": "2026-12-18T13:23Z",
+ "since": "2026-11-27",
  "sources": {
   "uk-fts": {
    "ok": true,
-   "found": 4,
-   "at": "2026-12-17T07:42Z",
-   "secs": 32
+   "found": 8,
+   "at": "2026-12-18T13:23Z",
+   "secs": 27
   },
   "uk-cf": {
    "ok": true,
@@ -21,12 +21,10 @@
    "secs": 6
   },
   "br-pncp": {
-   "ok": true,
-   "partial": true,
-   "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-17T07:42Z",
-   "found": 0,
-   "secs": 422
+   "ok": false,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "at": "2026-12-18T13:23Z",
+   "found": 0
   },
   "co-secop": {
    "ok": true,
@@ -50,9 +48,9 @@
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-17T07:42Z",
-   "found": 1,
-   "secs": 431
+   "at": "2026-12-18T13:23Z",
+   "found": 2,
+   "secs": 444
   }
  },
  "state": {
@@ -64,6 +62,74 @@
   }
  },
  "notices": [
+  {
+   "src": "uk-fts",
+   "id": "uk-fts:ocds-h6vhtk-078f97",
+   "date": "2026-12-18",
+   "title": "Gloucestershire Joint E-Scooter and E-Bike Scheme - Preliminary Market Engagement",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120261-2026",
+   "buyer": "Gloucestershire County Council",
+   "cc": "GBR",
+   "cur": "GBP",
+   "deadline": "2027-02-26",
+   "type": "tender",
+   "text": "Gloucestershire Joint E-Scooter and E-Bike Scheme - Preliminary Market Engagement Gloucestershire County Council (GCC) is undertaking Preliminary Market Engagement in relation to the proposed Gloucestershire Joint E-Scooter and E-Bike Scheme. The Council is seeking evidence-based feedback from exper",
+   "seen": "2026-12-18T13:23Z"
+  },
+  {
+   "src": "uk-fts",
+   "id": "uk-fts:ocds-h6vhtk-07d588",
+   "date": "2026-12-17",
+   "title": "Cycle Hire Scheme",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119831-2026",
+   "buyer": "Cardiff Council",
+   "cc": "GBR",
+   "value": 40000000.0,
+   "cur": "GBP",
+   "deadline": "2027-01-22",
+   "type": "tender",
+   "text": "The Council is seeking a suitably experienced operator to supply, operate and fund a micro mobility and cycle hire scheme for the City of Cardiff. The scheme is to include, eBike and eCargo bike hire, with the possibility to also incorporate eScooter hire subject to future legislative changes during",
+   "seen": "2026-12-18T13:23Z"
+  },
+  {
+   "src": "uk-fts",
+   "id": "uk-fts:ocds-h6vhtk-06e55b",
+   "date": "2026-12-17",
+   "title": "Cycle Hire Scheme",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119822-2026",
+   "buyer": "Cardiff Council",
+   "cc": "GBR",
+   "type": "award",
+   "seen": "2026-12-18T13:23Z"
+  },
+  {
+   "src": "uk-fts",
+   "id": "uk-fts:ocds-h6vhtk-06734b",
+   "date": "2026-12-17",
+   "title": "DBC (SF) Electric Bike Hire Scheme in Hemel Hempstead",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119807-2026",
+   "buyer": "Dacorum Borough Council",
+   "cc": "GBR",
+   "cur": "GBP",
+   "type": "award",
+   "text": "Dacorum Borough Council, in partnership with Herts IQ – the county’s enterprise zone, is investing in a comprehensive e bike hire scheme for Hemel Hempstead. The Council proposes to procure a supplier to design, implement and operate the scheme for an initial three year period, with the potential fo",
+   "seen": "2026-12-18T13:23Z"
+  },
+  {
+   "src": "uk-fts",
+   "id": "uk-fts:ocds-h6vhtk-07d507",
+   "date": "2026-12-17",
+   "title": "COV - Provision and Operation of Coventry Shopmobility Services",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119611-2026",
+   "buyer": "Coventry City Council",
+   "cc": "GBR",
+   "value": 290000.0,
+   "cur": "GBP",
+   "deadline": "2027-01-29",
+   "type": "tender",
+   "text": "Coventry City Council is seeking to appoint a suitably qualified and experienced Supplier to manage and deliver the Shopmobility service in Coventry city centre. The service aims to support individuals with mobility difficulties by providing access to mobility scooters, wheelchairs and other approp",
+   "seen": "2026-12-18T13:23Z"
+  },
   {
    "src": "uk-fts",
    "id": "uk-fts:ocds-h6vhtk-07d40c",
