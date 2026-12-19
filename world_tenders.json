@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-18T13:23Z",
- "since": "2026-11-27",
+ "updatedAt": "2026-12-19T12:47Z",
+ "since": "2026-11-28",
  "sources": {
   "uk-fts": {
    "ok": true,
-   "found": 8,
-   "at": "2026-12-18T13:23Z",
-   "secs": 27
+   "found": 7,
+   "at": "2026-12-19T12:47Z",
+   "secs": 22
   },
   "uk-cf": {
    "ok": true,
@@ -22,8 +22,8 @@
   },
   "br-pncp": {
    "ok": false,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "at": "2026-12-18T13:23Z",
+   "error": "URLError: <urlopen error timed out>",
+   "at": "2026-12-19T12:47Z",
    "found": 0
   },
   "co-secop": {
@@ -46,11 +46,9 @@
   },
   "es-place": {
    "ok": true,
-   "partial": true,
-   "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-18T13:23Z",
-   "found": 2,
-   "secs": 444
+   "found": 6,
+   "at": "2026-12-19T12:47Z",
+   "secs": 304
   }
  },
  "state": {
@@ -58,7 +56,7 @@
    "next_page": 688
   },
   "es-place": {
-   "done_to": "2026-12-13"
+   "done_to": "2026-12-14"
   }
  },
  "notices": [
@@ -197,6 +195,34 @@
    "type": "tender",
    "text": "Id licitación: 2026000046/SERV/URB; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Burgos; Importe: 119897.41 EUR; Estado: RES",
    "seen": "2026-12-16T07:42Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20416101",
+   "date": "2026-12-14",
+   "title": "La prestación de los servicios de Coordinación de Seguridad y Salud (CSS) para el contrato principal denominado: Contrato mixto de obras y servicios para la realización del mantenimiento de la obra civil y obras necesarias para la explotación de los aparcamientos, recintos, locales, pistas deportiva",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=E%2Fgk5YFua25J8Trn0ZPzLw%3D%3D",
+   "cc": "ESP",
+   "value": 1583342.0,
+   "cur": "EUR",
+   "buyer": "Consejo de Administración de la Societat Municipal d'Aparcaments i Projectes S.A.",
+   "type": "tender",
+   "text": "Id licitación: OS 20/2026; Órgano de Contratación: Consejo de Administración de la Societat Municipal d'Aparcaments i Projectes S.A.; Importe: 15833.42 EUR; Estado: EV",
+   "seen": "2026-12-19T12:47Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20935616",
+   "date": "2026-12-14",
+   "title": "Servicio de transporte mediante camión-grúa de las estaciones de bicicletas del Servicio de Bicimad",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1rhbuV45PfcS7pcxhTeWOg%3D%3D",
+   "cc": "ESP",
+   "value": 6964416.0,
+   "cur": "EUR",
+   "buyer": "Empresa Municipal de Transportes de Madrid, S.A.",
+   "type": "tender",
+   "text": "Id licitación: 26/133/3; Órgano de Contratación: Empresa Municipal de Transportes de Madrid, S.A.; Importe: 69644.16 EUR; Estado: EV",
+   "seen": "2026-12-19T12:47Z"
   },
   {
    "src": "fr-boamp",
