@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-19T12:47Z",
- "since": "2026-11-28",
+ "updatedAt": "2026-12-20T12:53Z",
+ "since": "2026-11-29",
  "sources": {
   "uk-fts": {
    "ok": true,
-   "found": 7,
-   "at": "2026-12-19T12:47Z",
-   "secs": 22
+   "found": 4,
+   "at": "2026-12-20T12:53Z",
+   "secs": 13
   },
   "uk-cf": {
    "ok": true,
@@ -23,7 +23,7 @@
   "br-pncp": {
    "ok": false,
    "error": "URLError: <urlopen error timed out>",
-   "at": "2026-12-19T12:47Z",
+   "at": "2026-12-20T12:53Z",
    "found": 0
   },
   "co-secop": {
@@ -45,10 +45,10 @@
    "secs": 15
   },
   "es-place": {
-   "ok": true,
-   "found": 6,
-   "at": "2026-12-19T12:47Z",
-   "secs": 304
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno 110] Connection timed out>",
+   "at": "2026-12-20T12:53Z",
+   "found": 0
   }
  },
  "state": {
