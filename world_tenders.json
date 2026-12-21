@@ -1,54 +1,54 @@
 {
- "updatedAt": "2026-12-20T12:53Z",
- "since": "2026-11-29",
+ "updatedAt": "2026-12-21T04:07Z",
+ "since": "2026-11-30",
  "sources": {
   "uk-fts": {
    "ok": true,
-   "found": 4,
-   "at": "2026-12-20T12:53Z",
-   "secs": 13
+   "found": 1,
+   "at": "2026-12-21T04:07Z",
+   "secs": 10
   },
   "uk-cf": {
    "ok": true,
    "found": 1,
-   "at": "2026-12-16T11:33Z",
-   "secs": 44
+   "at": "2026-12-21T04:07Z",
+   "secs": 29
   },
   "ca-seao": {
    "ok": true,
-   "found": 6,
-   "at": "2026-12-16T11:33Z",
-   "secs": 6
+   "found": 4,
+   "at": "2026-12-21T04:07Z",
+   "secs": 7
   },
   "br-pncp": {
    "ok": false,
-   "error": "URLError: <urlopen error timed out>",
-   "at": "2026-12-20T12:53Z",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "at": "2026-12-21T04:07Z",
    "found": 0
   },
   "co-secop": {
    "ok": true,
-   "found": 3,
-   "at": "2026-12-16T11:33Z",
+   "found": 4,
+   "at": "2026-12-21T04:07Z",
    "secs": 7
   },
   "fr-boamp": {
    "ok": true,
-   "found": 11,
-   "at": "2026-12-16T11:33Z",
-   "secs": 12
+   "found": 12,
+   "at": "2026-12-21T04:07Z",
+   "secs": 20
   },
   "de-doe": {
    "ok": true,
-   "found": 23,
-   "at": "2026-12-16T11:33Z",
-   "secs": 15
+   "found": 25,
+   "at": "2026-12-21T04:07Z",
+   "secs": 16
   },
   "es-place": {
-   "ok": false,
-   "error": "URLError: <urlopen error [Errno 110] Connection timed out>",
-   "at": "2026-12-20T12:53Z",
-   "found": 0
+   "ok": true,
+   "found": 6,
+   "at": "2026-12-21T04:07Z",
+   "secs": 264
   }
  },
  "state": {
@@ -60,6 +60,43 @@
   }
  },
  "notices": [
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-c7ad2693-4cdf-4327-ac6f-df42788ccd74",
+   "date": "2026-12-20",
+   "title": "Rahmenvereinbarung Dienstradleasing",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=5fe9b7b0-b72f-4356-a04e-f63988ef6870",
+   "buyer": "Stadt Osnabrück - FD Öffentliche Aufträge",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Rahmenvereinbarung Dienstradleasing",
+   "seen": "2026-12-07T04:33Z"
+  },
+  {
+   "src": "fr-boamp",
+   "id": "fr-boamp:26-122315",
+   "date": "2026-12-19",
+   "title": "Acquisition et maintenance de vélos musculaires et à assistance électrique pour la Ville de Saint Etienne et Saint Etienne Métropole",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122315",
+   "buyer": "Ville de Saint Etienne",
+   "cc": "FRA",
+   "deadline": "2027-01-29",
+   "type": "tender",
+   "place": "42",
+   "seen": "2026-12-21T04:07Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-83509a5e-19d3-4073-bcd7-867b6527dec9",
+   "date": "2026-12-19",
+   "title": "Technischer Berater: Neubau Fahrradstation Bahnhof Buxtehude",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=3aaea5f3-5d9e-48c2-bc81-1d1570f92b8f",
+   "buyer": "Hansestadt Buxtehude",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Bei der Neugestaltung des Bahnhofsumfeldes in der Hansestadt Buxtehude handelt es sich um ein Gemeinschaftsprojekt der Hansestadt Buxtehude und der Deutsche Bahn AG mit der erklärten Absicht, die aktuelle Situation am Bahnhof im Interesse der Nutzerinnen und Nutzer deutlich aufzuwerten. - der abseit",
+   "seen": "2026-12-21T04:07Z"
+  },
   {
    "src": "uk-fts",
    "id": "uk-fts:ocds-h6vhtk-078f97",
@@ -73,6 +110,138 @@
    "type": "tender",
    "text": "Gloucestershire Joint E-Scooter and E-Bike Scheme - Preliminary Market Engagement Gloucestershire County Council (GCC) is undertaking Preliminary Market Engagement in relation to the proposed Gloucestershire Joint E-Scooter and E-Bike Scheme. The Council is seeking evidence-based feedback from exper",
    "seen": "2026-12-18T13:23Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-9f6fec61-b398-4c77-aaed-5d67c3347f12",
+   "date": "2026-12-18",
+   "title": "Fahrrad-Leasing",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=e30214dd-a2a4-429e-91ce-9dcaf39808cb",
+   "buyer": "F&W Fördern & Wohnen AöR",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "F&W beabsichtigt den Abschluss einer Rahmenvereinbarung über das Leasing von verschiedenen Fahrrädern für ihre Mitarbeitenden.",
+   "seen": "2026-11-17T11:37Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-9fea1dc7-b31a-48a4-864a-7f8862318113",
+   "date": "2026-12-18",
+   "title": "Fahrradleasing-Leistungen für Beschäftigte im öffentlichen Dienst im Landkreis Ansbach",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=075fc42e-09b5-403f-be16-9f2a2a058ec1",
+   "buyer": "Landratsamt Ansbach - Zentrale Vergabestelle",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Abschluss einer Rahmenvereinbarung über Fahrradleasing-Leistungen für Beschäftigte im öffentlichen Dienst im Landkreis Ansbach",
+   "seen": "2026-11-18T11:42Z"
+  },
+  {
+   "src": "fr-boamp",
+   "id": "fr-boamp:26-121893",
+   "date": "2026-12-18",
+   "title": "Accord-cadre à bons de commande mono-attributaire pour la gestion d'un service de location et de maintenance des vélos à assistance électrique",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121893",
+   "buyer": "Mauges Communauté",
+   "cc": "FRA",
+   "type": "tender",
+   "place": "49",
+   "seen": "2026-12-21T04:07Z"
+  },
+  {
+   "src": "fr-boamp",
+   "id": "fr-boamp:26-122732",
+   "date": "2026-12-18",
+   "title": "Marché de gestion, de maintenance, de stockage du service de location de vélos à assistance électrique (Vae) longue durée",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122732",
+   "buyer": "Bièvre Isère",
+   "cc": "FRA",
+   "type": "tender",
+   "place": "38",
+   "seen": "2026-12-21T04:07Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-49555b1b-6504-4d9e-87a9-bfe458a53f77",
+   "date": "2026-12-18",
+   "title": "Planung und Errichtung Parkhaus",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=8addd0b1-e661-4de7-8ac3-d1b05d83bf41",
+   "buyer": "Staatliches Bauamt Nürnberg",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Es ist geplant auf dem Baufeld der Friedrich Alexander Universität, FAU Campus in Erlangen, ein mehrgeschossiges Parkhaus für 600 Stellplätze über mehrere Ebenen zu errichten. Von den 600 Stellplätzen sollen 30% der Stellplätze mit Anschlüssen für Ladesäulen versehen werden, für alle weiteren Stellp",
+   "seen": "2026-12-21T04:07Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-234e1fd4-2ef8-41e9-88e9-0797dd58a8b8",
+   "date": "2026-12-18",
+   "title": "Neubau Kreishaus Dithmarschen in Heide // Städtebaulicher Realisierungswettbewerb",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=6ea86681-f2b4-4d6a-bb3f-3028f72917a9",
+   "buyer": "Kreis Dithmarschen",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Das Kreishaus des Kreises Dithmarschen ist im Jahr 1974 in Betrieb genommen worden und weist mittlerweile einen erheblichen Sanierungsstau sowie fehlende Flächen zur Unterbringung der in den letzten Jahrzehnten gewachsenen Verwaltung auf. Vor diesem Hintergrund wurden in den vergangenen Jahren versc",
+   "seen": "2026-12-21T04:07Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-6dd64af1-ac31-48a9-9ab6-8efa443d6f91",
+   "date": "2026-12-18",
+   "title": "Kindergarten St. Nikolaus Brunnthal, Garten- und Landschaftsbauarbeiten",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=a9d65862-c485-43a9-b6c7-37e42331e835",
+   "buyer": "HB Gemeinde Brunnthal",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Bordsteine abbrechen ca. 210 m Bit Belag aufbrechen ca. 50 m2 Betonsteinpflaster ausbauen ca. 305 m2 Bordsteine ausbauen ca. 276 m Boden entsorgen ca. 140 to. Boden abtragen ca. 740 m3 Oberboden einbauen ca. 1299 m2 Baumgruben ca. 23 Stück Substrat B ca. 115 m3 Schottertragschicht ca. 275 m3 Bordste",
+   "seen": "2026-12-21T04:07Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-ce3367c4-061a-4493-b785-168cbe680a91",
+   "date": "2026-12-18",
+   "title": "Neugestaltung der Frei- und Verkehrsanlagen in der Neustadt Burghausen, hier: Ausstattung",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=e244860c-f998-4556-b17a-cb1ca63858f5",
+   "buyer": "Stadt Burghausen",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Die Stadt Burghausen plant eine umfangreiche, hochwertige Neugestaltung der Frei- und Verkehrsanlagen in der Neustadt Burghausen, in Abschnitten der Badhöringer Straße, der Robert-Koch Straße und der Marktler-Straße, im erweiterten Umfeld des neuen Salzachzentrums. Ziel ist die Schaffung von neuen A",
+   "seen": "2026-12-21T04:07Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-a71a2e2f-c1d4-4fa3-baaa-fbda99e1b589",
+   "date": "2026-12-18",
+   "title": "10015490-Development of a green corridor project and street design training in Dakar",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=b4d9b5a0-18f6-4192-8d02-378cd4ccbd16",
+   "buyer": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH",
+   "cc": "DEU",
+   "type": "award",
+   "text": "The project Mobilité Verte au Sénégal (MoVe Senegal) is implemented by the Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH, in partnership with the Senegalese Ministry of Land and Air Transports, (MiTTA) which is the political counterpart, and the Executive Council for Sustainable",
+   "seen": "2026-12-21T04:07Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-61625b15-4c08-4881-9279-d023e074803c",
+   "date": "2026-12-18",
+   "title": "2026-021 Rahmenvertrag Dienstradleasing",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=61625b15-4c08-4881-9279-d023e074803c",
+   "buyer": "Kreis Nordfriesland",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Rahmenvertrag Dienstradleasing für die Beschäftigten des Kreises Nordfriesland",
+   "seen": "2026-12-21T04:07Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-b56aa092-d867-4a7d-80f8-6d19255a484f",
+   "date": "2026-12-18",
+   "title": "Rahmenliefervertrag über Dienstrad-Leasing für die Mitarbeitenden des Landratsamts Tübingen",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=ad5da411-7859-4b7e-9e91-dfa16b57c4ce",
+   "buyer": "Landratsamt Tübingen",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Rahmenvertrag über Dienstradleasing für die Mitarbeitenden des Landratsamts Tübingen",
+   "seen": "2026-12-21T04:07Z"
   },
   {
    "src": "uk-fts",
@@ -129,6 +298,92 @@
    "seen": "2026-12-18T13:23Z"
   },
   {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-b55babbc-fc90-4d4d-854c-0c094fd19c65",
+   "date": "2026-12-17",
+   "title": "Dienstrad-Leasing bei der Stadtverwaltung Troisdorf",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=5919cb89-7215-4ce5-be1c-f6a76d918d1a",
+   "buyer": "Stadt Troisdorf",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Die Stadt Troisdorf bietet bereits ein Dienstrad-Leasingmodell an und möchte dieses fortführen. Sie beabsichtigt, ihren Beschäftigten (sowohl Tarifangestellten als auch Beamten) ein zeitgemäßes Dienstrad-Leasing anzubieten. Während bestehende Strukturen verstetigt werden sollen, dient die Maßnahme p",
+   "seen": "2026-11-30T04:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-6c1b0f71-8dc4-488c-949b-9fc2e23ce272",
+   "date": "2026-12-17",
+   "title": "Gemeinschaftsmaßnahme Gemeinde Teutschenthal/WAZV Saalkreis/MITNETZ Strom - Teutschenthal 2. BA Bergstraße / Am Anger",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=3591feb8-118f-4cf8-9b75-fc4eacc19421",
+   "buyer": "Gemeinde Teutschenthal",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Gewerk 0 - Baustelleneinrichtung und Verkehrssicherung Gewerk 1 - Erneuerung / Neubau Regenwasserkanalisation Gewerk 2 - Erneuerung / Dimensionserweiterung Trinkwasserleitungen Gewerk 3 - Straßenbau \"Am Anger\" / Restflächen \"Bergstraße\" Gewerk 4 - Ausweisung und Errichtung Fahrradstraße \"Bergstraße/",
+   "seen": "2026-12-09T12:21Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-05b0ddfd-bf71-49a3-802a-479a44e28ec1",
+   "date": "2026-12-17",
+   "title": "Rahmenvertag 1 - Errichtung von Fahrradabstellanlagen - Lieferleistung/Metallbau",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=3a2eb67d-7423-4553-a1b4-94c3e3807fc2",
+   "buyer": "Kreis Minden-Lübbecke",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Rahmenvertag 1 - Errichtung von Fahrradabstellanlagen an Gebäuden und auf Liegenschaften des Kreises Minden-Lübbecke - Lieferleistung/Metallbau",
+   "seen": "2026-11-23T04:21Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-974ad078-e497-4841-99e4-5cec13739878",
+   "date": "2026-12-17",
+   "title": "Rahmenvertrag 2 - Errichtung von Fahrradabstellanlagen - Lieferleistung/Metallbau",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=50f0a16f-c8c2-4518-b8aa-dbaa587bbd9f",
+   "buyer": "Kreis Minden-Lübbecke",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Rahmenvertrag 2 - Errichtung von Fahrradabstellanlagen an Gebäuden und auf Liegenschaften des Kreises Minden-Lübbecke - Lieferleistung/Metallbau",
+   "seen": "2026-11-23T04:21Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-1e14b9a7-6b62-43ce-972c-93d35a7d6b54",
+   "date": "2026-12-17",
+   "title": "Rahmenvertrag 3 - Errichtung von Fahrradabstellanlagen - Tiefbau",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=5e891247-336f-4b1a-a9f8-26ef4d7a7fa2",
+   "buyer": "Kreis Minden-Lübbecke",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Rahmenvertrag 3 - Errichtung von Fahrradabstellanlagen an Gebäuden und auf Liegenschaften des Kreises Minden-Lübbecke - Tiefbau",
+   "seen": "2026-11-23T04:21Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-c51e7c38-fb80-4ed2-8abc-bee37a3ebc18",
+   "date": "2026-12-17",
+   "title": "1H0007, Neubau Feuerwehr Ahrweiler - Los 080 Straßen, Wege, Plätze",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=af943e1a-cb3d-4e65-b4ba-34637e1bb07a",
+   "buyer": "Aufbau- und Entwicklungsgesellschaft Bad Neuenahr-Ahrweiler mbH",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Ersatzneubau Feuerwehr Ahrweiler: Neubau eines Feuerwehrgerätehauses als Ersatz für den Feuerwehrstandort Ahrweiler. Das Gebäude umfasst eine Fahrzeughalle mit 12 Stellplätzen sowie Funktions-, Schulungs- und Verwaltungsbereiche. Der dreigeschossige Baukörper mit Unter-, Erd- und Obergeschoss hat e",
+   "seen": "2026-12-21T04:07Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-aaa0f888-1e58-4115-8707-0558023d601e",
+   "date": "2026-12-17",
+   "title": "Bike-Leasing",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=e2be21bf-96f8-4c8d-959e-ccad57c56ff3",
+   "buyer": "Kreis Rendsburg - Eckernförde",
+   "cc": "DEU",
+   "value": 249622.2,
+   "cur": "EUR",
+   "type": "award",
+   "text": "Gegenstand der Ausschreibung ist der Abschluss einer Rahmenvereinbarung mit einem Auftragnehmer (AN) über das Leasing von Fahrrädern, den damit einhergehenden Dienstleistungen sowie im Rahmen eines Zusatzangebots Inspektion / Wartung und Vollkaskoversicherung inkl. 24h-Mobilitätsgarantie der Fahr",
+   "seen": "2026-12-21T04:07Z"
+  },
+  {
    "src": "uk-fts",
    "id": "uk-fts:ocds-h6vhtk-07d40c",
    "date": "2026-12-16",
@@ -141,6 +396,96 @@
    "type": "award",
    "text": "Professional services in relation to the construction of a multi-use games area and bike/pump track.",
    "seen": "2026-12-17T07:42Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-faf45661-5fa5-4e99-be5e-339a08c21e83",
+   "date": "2026-12-16",
+   "title": "VE 3130 Schlosserarbeiten inkl. Fahrradständer",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=79d922c9-699e-49c9-894c-efd703b6a1af",
+   "buyer": "HafenCity Hamburg GmbH",
+   "cc": "DEU",
+   "value": 225689.0,
+   "cur": "EUR",
+   "type": "tender",
+   "text": "Die HafenCity Hamburg GmbH plant die Realisierung eines Bürogebäudes in Holzskelettbauweise am Standort \"Am Dalmannkai\" als Null Emissionsbürogebäude mit einer Bruttogrundfläche von insgesamt ca. 8.600 m². Das Null-Emissionsbürogebäude soll in der Gesamtbilanz aus Errichtung, Betrieb und Rückbau, CO",
+   "seen": "2026-11-30T04:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-6c62f808-4d48-4345-8435-8b77a70e458f",
+   "date": "2026-12-16",
+   "title": "Offenes Verfahren zur Vergabe eines Rahmenvertrags über das Leasing von Fahrrädern für die Mitarbeitenden der Stadtverwaltung Ulm einschließlich des Eigenbetriebs Entsorgungsbetriebe der Stadt Ulm nach VgV und GWB",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=2b26fb7f-ccb4-40aa-9483-95f66fb1e01f",
+   "buyer": "Stadt Ulm - Zentrale Vergabestelle Liefer- und Dienstleistungen",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Vergabe eines Rahmenvertrags über das Leasing von Fahrrädern für die Mitarbeitenden der Stadtverwaltung Ulm einschließlich des Eigenbetriebs Entsorgungsbetriebe der Stadt Ulm",
+   "seen": "2026-11-17T11:37Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-56da7ad3-91e7-45fe-be92-140396961e09",
+   "date": "2026-12-16",
+   "title": "KoPart eG - Ausschreibung Rahmenvereinbarung für das Dienstfahrradleasing",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=20a3221d-e79c-4ae3-bb90-5414b51d68cd",
+   "buyer": "KoPart eG",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Die KoPart eG ist eine Genossenschaft, die ihre Mitglieder, insbesondere die Städte und Gemeinden in NRW und darüber hinaus, bei der Beschaffung unterstützt. Vorliegend schreibt sie für interessierte Mitglieder einen Rahmenvertrag zum Dienstfahrrad-Leasing aus. Dadurch sollen die positiven Auswirkun",
+   "seen": "2026-12-21T04:07Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-cd136da9-e3cf-4a1d-adef-24dabd6adc4b",
+   "date": "2026-12-16",
+   "title": "Neubau Kurgartenbrücke (6022) mit Uferwänden (6679) und Sohlgleite (6678) - Neubau Brücke mit Herstellung von Ufermauern und Gewässerbaumaßnahmen",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=50bd3081-25e3-4fd7-abf4-4b3d23fb0392",
+   "buyer": "Aufbau- und Entwicklungsgesellschaft Bad Neuenahr-Ahrweiler mbH",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Neubau der Kurgartenbrücke als einfeldrigen Stahlüberbau in integraler Bauweise. Der Brückenquerschnitt ist als Stahlhohlkasten auszubilden und in die Widerlager einzuspannen, die Gründung erfolgt mit Ortbetonpfählen. Die Nutzung ist für Kfz-, Fußgänger- und Fahrradverkehr vorgesehen. Im Zuge des Br",
+   "seen": "2026-12-21T04:07Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-cd43f399-9f60-4f4c-bf84-7f3f05256664",
+   "date": "2026-12-16",
+   "title": "Studierendenwohnheim Lörrach",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=ac669b45-3bd8-45a5-b3fc-e269720437d3",
+   "buyer": "Studierendenwerk Freiburg A. d. ö. R.",
+   "cc": "DEU",
+   "value": 268970.0,
+   "cur": "EUR",
+   "type": "tender",
+   "text": "Lüftungsinstallationen Neubau eines Studierendenwohnheims, Hangstraße 57, Lörrach Zimmerzahl: 122 Zimmer - 1 Lüftungsanlage Mehrzweckraum mit WRG, Luftmenge ca. 1.200 m³/h - 1 Abluftanlage Technikraum/Elektro/Fahrradraum, Luftmenge ca. 300 m³/h - 1 Abluftanlage Gemeinschaftsraum/Waschraum, Luftmeng",
+   "seen": "2026-12-21T04:07Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-4979512e-78b1-4f69-ad29-cf54e1040807",
+   "date": "2026-12-16",
+   "title": "Neubau Marion-Dönhoff-Schule (MDS) mit Stadtteilhaus",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=b48f5df8-5bcb-4396-9200-d3ba7bd98a11",
+   "buyer": "Stadt Wilhelmshaven, FB 30 Rechtsamt, Zentrale Vergabestelle",
+   "cc": "DEU",
+   "value": 8444130.0,
+   "cur": "EUR",
+   "type": "tender",
+   "text": "Der Bauherr beabsichtigt den Neubau der Marion-Dönhoff-Schule mit Stadtteilhaus an der Möwenstraße 40 in 26388 Wilhelmshaven zu errichten. Es sind drei rechteckige Gebäude in konventioneller Betonbauweise, Stahlbetondecken (außer Sporthallendach, dort Trapezblech auf Holzbindern) und genutzten Flach",
+   "seen": "2026-12-21T04:07Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-45301675-35c3-43e8-96a7-84a18d155e3b",
+   "date": "2026-12-16",
+   "title": "Rahmenvereinbarung zur Einrichtung eines Dienstrad-Leasing-Angebots",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=dccb0104-7462-400d-8b34-8c45893f00b5",
+   "buyer": "Stadt Gütersloh",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Rahmenvereinbarung zur Einrichtung eines Dienstrad-Leasing-Angebots für die rund 1.000 tariflich Beschäftigten sowie Beamtinnen und Beamte der Stadt Gütersloh",
+   "seen": "2026-12-21T04:07Z"
   },
   {
    "src": "uk-fts",
@@ -471,6 +816,21 @@
    "seen": "2026-12-16T11:33Z"
   },
   {
+   "src": "co-secop",
+   "id": "co-secop:CO1.REQ.11507525",
+   "date": "2026-12-11",
+   "title": "Contratar el servicio de diseño; suministro; instalación y dotación de estaciones de parqueo cubiertas para la micro movilidad (bicicletas; patinetas mecánicas y eléctricas)",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11360006",
+   "buyer": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+   "cc": "COL",
+   "place": "No Definido, Distrito Capital de Bogotá",
+   "value": 42290236.0,
+   "cur": "COP",
+   "type": "Publicado",
+   "text": "Contratar el servicio de diseño, suministro, instalación y dotación de estaciones de parqueo cubiertas para la micro movilidad (bicicletas, patinetas mecánicas y eléctricas), incluyendo mobiliario, así como la señalización, identificación y demarcación de estos espacios en la sedes Aduanilla de Paib",
+   "seen": "2026-12-21T04:07Z"
+  },
+  {
    "src": "uk-fts",
    "id": "uk-fts:ocds-h6vhtk-07cf3a",
    "date": "2026-12-10",
@@ -571,42 +931,6 @@
    "type": "tender",
    "text": "Id licitación: 12274/2026; Órgano de Contratación: Alcaldía del Ayuntamiento de Mairena del Aljarafe; Importe: 475800 EUR; Estado: RES",
    "seen": "2026-12-13T08:43Z"
-  },
-  {
-   "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-c7ad2693-4cdf-4327-ac6f-df42788ccd74",
-   "date": "2026-12-10",
-   "title": "Rahmenvereinbarung Dienstradleasing",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=d8c6f078-74b8-48f7-803b-9999979adcea",
-   "buyer": "Stadt Osnabrück - FD Öffentliche Aufträge",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Rahmenvereinbarung Dienstradleasing",
-   "seen": "2026-12-07T04:33Z"
-  },
-  {
-   "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-9f6fec61-b398-4c77-aaed-5d67c3347f12",
-   "date": "2026-12-10",
-   "title": "Fahrrad-Leasing",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=c873df48-aa66-4fde-86e3-2ee6ab41a754",
-   "buyer": "F&W Fördern & Wohnen AöR",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "F&W beabsichtigt den Abschluss einer Rahmenvereinbarung über das Leasing von verschiedenen Fahrrädern für ihre Mitarbeitenden.",
-   "seen": "2026-11-17T11:37Z"
-  },
-  {
-   "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-b55babbc-fc90-4d4d-854c-0c094fd19c65",
-   "date": "2026-12-10",
-   "title": "Dienstrad-Leasing bei der Stadtverwaltung Troisdorf",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=d95c4fac-aeb8-472c-8b8e-2818801ef918",
-   "buyer": "Stadt Troisdorf",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Die Stadt Troisdorf bietet bereits ein Dienstrad-Leasingmodell an und möchte dieses fortführen. Sie beabsichtigt, ihren Beschäftigten (sowohl Tarifangestellten als auch Beamten) ein zeitgemäßes Dienstrad-Leasing anzubieten. Während bestehende Strukturen verstetigt werden sollen, dient die Maßnahme p",
-   "seen": "2026-11-30T04:34Z"
   },
   {
    "src": "de-doe",
@@ -822,18 +1146,6 @@
    "cur": "EUR",
    "type": "award",
    "text": "Gegenstand der Ausschreibung sind Leistungen des Projekt- und Kommunikationsmanagements sowie die konzeptionelle Ausarbeitung und Umsetzung. Ziel ist es, die GS RN-D bei der Koordination und Weiterentwicklung des RN-D zu unterstützen, dessen Etablierung als nationales touristisches Leitprodukt vora",
-   "seen": "2026-12-09T12:21Z"
-  },
-  {
-   "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-6c1b0f71-8dc4-488c-949b-9fc2e23ce272",
-   "date": "2026-12-08",
-   "title": "Gemeinschaftsmaßnahme Gemeinde Teutschenthal/WAZV Saalkreis/MITNETZ Strom - Teutschenthal 2. BA Bergstraße / Am Anger",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=3591feb8-118f-4cf8-9b75-fc4eacc19421",
-   "buyer": "Gemeinde Teutschenthal",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Gewerk 0 - Baustelleneinrichtung und Verkehrssicherung Gewerk 1 - Erneuerung / Neubau Regenwasserkanalisation Gewerk 2 - Erneuerung / Dimensionserweiterung Trinkwasserleitungen Gewerk 3 - Straßenbau \"Am Anger\" / Restflächen \"Bergstraße\" Gewerk 4 - Ausweisung und Errichtung Fahrradstraße \"Bergstraße/",
    "seen": "2026-12-09T12:21Z"
   },
   {
@@ -1550,20 +1862,6 @@
   },
   {
    "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-faf45661-5fa5-4e99-be5e-339a08c21e83",
-   "date": "2026-11-27",
-   "title": "VE 3130 Schlosserarbeiten inkl. Fahrradständer",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=8794c361-8d67-4c42-aa5a-42891aab1dae",
-   "buyer": "HafenCity Hamburg GmbH",
-   "cc": "DEU",
-   "value": 225689.0,
-   "cur": "EUR",
-   "type": "tender",
-   "text": "Die HafenCity Hamburg GmbH plant die Realisierung eines Bürogebäudes in Holzskelettbauweise am Standort \"Am Dalmannkai\" als Null Emissionsbürogebäude mit einer Bruttogrundfläche von insgesamt ca. 8.600 m². Das Null-Emissionsbürogebäude soll in der Gesamtbilanz aus Errichtung, Betrieb und Rückbau, CO",
-   "seen": "2026-11-30T04:34Z"
-  },
-  {
-   "src": "de-doe",
    "id": "de-doe:ocds-mnwr74-ff3e1de6-202b-4ea1-9097-713aa5913d56",
    "date": "2026-11-27",
    "title": "Leasing von Dienstfahrrädern",
@@ -2098,30 +2396,6 @@
   },
   {
    "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-05b0ddfd-bf71-49a3-802a-479a44e28ec1",
-   "date": "2026-11-19",
-   "title": "Rahmenvertag 1 - Errichtung von Fahrradabstellanlagen - Lieferleistung/Metallbau",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=05b0ddfd-bf71-49a3-802a-479a44e28ec1",
-   "buyer": "Kreis Minden-Lübbecke",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Rahmenvertag 1 - Errichtung von Fahrradabstellanlagen an Gebäuden und auf Liegenschaften des Kreises Minden-Lübbecke - Lieferleistung/Metallbau",
-   "seen": "2026-11-23T04:21Z"
-  },
-  {
-   "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-974ad078-e497-4841-99e4-5cec13739878",
-   "date": "2026-11-19",
-   "title": "Rahmenvertrag 2 - Errichtung von Fahrradabstellanlagen - Lieferleistung/Metallbau",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=974ad078-e497-4841-99e4-5cec13739878",
-   "buyer": "Kreis Minden-Lübbecke",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Rahmenvertrag 2 - Errichtung von Fahrradabstellanlagen an Gebäuden und auf Liegenschaften des Kreises Minden-Lübbecke - Lieferleistung/Metallbau",
-   "seen": "2026-11-23T04:21Z"
-  },
-  {
-   "src": "de-doe",
    "id": "de-doe:ocds-mnwr74-928acc31-a22b-4634-8631-c7bb54d503ca",
    "date": "2026-11-19",
    "title": "Entwicklungs-, Liefer- und Montageleistungen des \"Velo Wave System\"",
@@ -2132,18 +2406,6 @@
    "cur": "EUR",
    "type": "award",
    "text": "Beschaffung eines Velo Wave System zur Steigerung der Sicherheit und des Komforts von Verkehrsteilnehmenden an Lichtsignalanlagen.",
-   "seen": "2026-11-23T04:21Z"
-  },
-  {
-   "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-1e14b9a7-6b62-43ce-972c-93d35a7d6b54",
-   "date": "2026-11-19",
-   "title": "Rahmenvertrag 3 - Errichtung von Fahrradabstellanlagen - Tiefbau",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=1e14b9a7-6b62-43ce-972c-93d35a7d6b54",
-   "buyer": "Kreis Minden-Lübbecke",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Rahmenvertrag 3 - Errichtung von Fahrradabstellanlagen an Gebäuden und auf Liegenschaften des Kreises Minden-Lübbecke - Tiefbau",
    "seen": "2026-11-23T04:21Z"
   },
   {
@@ -2330,18 +2592,6 @@
   },
   {
    "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-9fea1dc7-b31a-48a4-864a-7f8862318113",
-   "date": "2026-11-17",
-   "title": "Fahrradleasing-Leistungen für Beschäftigte im öffentlichen Dienst im Landkreis Ansbach",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=221a19fc-5269-4101-b349-663eb5ead7f9",
-   "buyer": "Landratsamt Ansbach - Zentrale Vergabestelle",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Abschluss einer Rahmenvereinbarung über Fahrradleasing-Leistungen für Beschäftigte im öffentlichen Dienst im Landkreis Ansbach",
-   "seen": "2026-11-18T11:42Z"
-  },
-  {
-   "src": "de-doe",
    "id": "de-doe:ocds-mnwr74-216ad359-ac42-4612-a33f-2da4a6ba0f28",
    "date": "2026-11-17",
    "title": "Karl-Kessler-Schule Neubau und Verbindungsbau: Landschaftsbauarbeiten",
@@ -2480,18 +2730,6 @@
    "cur": "EUR",
    "type": "award",
    "text": "Das Deutsche Zentrum für Luft- und Raumfahrt (DLR) beabsichtigt am Standort Zittau mit dem Neubau des Instituts DI für CO2-arme Industrieprozesse seine Kompetenzen in der Energieforschung zu erweitern. Der Neubau der ZiRa Pilotanlage dient der Entwicklung von emissionsreduzierten Industrie- und Kraf",
-   "seen": "2026-11-17T11:37Z"
-  },
-  {
-   "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-6c62f808-4d48-4345-8435-8b77a70e458f",
-   "date": "2026-11-15",
-   "title": "Offenes Verfahren zur Vergabe eines Rahmenvertrags über das Leasing von Fahrrädern für die Mitarbeitenden der Stadtverwaltung Ulm einschließlich des Eigenbetriebs Entsorgungsbetriebe der Stadt Ulm nach VgV und GWB",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=08c21f40-cec0-409b-9903-4ffdadcb11d6",
-   "buyer": "Stadt Ulm - Zentrale Vergabestelle Liefer- und Dienstleistungen",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Vergabe eines Rahmenvertrags über das Leasing von Fahrrädern für die Mitarbeitenden der Stadtverwaltung Ulm einschließlich des Eigenbetriebs Entsorgungsbetriebe der Stadt Ulm",
    "seen": "2026-11-17T11:37Z"
   },
   {
