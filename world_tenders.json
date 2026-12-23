@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-23T11:30Z",
+ "updatedAt": "2026-12-23T14:22Z",
  "since": "2026-12-02",
  "sources": {
   "uk-fts": {
    "ok": true,
-   "found": 0,
-   "at": "2026-12-23T11:30Z",
-   "secs": 30
+   "found": 1,
+   "at": "2026-12-23T14:22Z",
+   "secs": 31
   },
   "uk-cf": {
    "ok": true,
@@ -22,8 +22,8 @@
   },
   "br-pncp": {
    "ok": false,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "at": "2026-12-23T11:30Z",
+   "error": "URLError: <urlopen error timed out>",
+   "at": "2026-12-23T14:22Z",
    "found": 0
   },
   "co-secop": {
@@ -45,12 +45,10 @@
    "secs": 19
   },
   "es-place": {
-   "ok": true,
-   "partial": true,
-   "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-23T11:30Z",
-   "found": 3,
-   "secs": 661
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno 110] Connection timed out>",
+   "at": "2026-12-23T14:22Z",
+   "found": 0
   }
  },
  "state": {
@@ -62,6 +60,21 @@
   }
  },
  "notices": [
+  {
+   "src": "uk-fts",
+   "id": "uk-fts:ocds-h6vhtk-07cf3a",
+   "date": "2026-12-23",
+   "title": "The People's Network E-bikes Fleet Operator",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121947-2026",
+   "buyer": "South Yorkshire Mayoral Combined Authority",
+   "cc": "GBR",
+   "value": 180000.0,
+   "cur": "GBP",
+   "deadline": "2027-01-18",
+   "type": "tender",
+   "text": "The Fleet Operator shall provide mobilisation and operational fleet management services in support of The People's Network E-bike Scheme. The services shall be delivered through two phases, Mobilisation Phase South Yorkshire (Barnsley, Doncaster, Rotherham & Sheffield and Operational Phase (Sheffiel",
+   "seen": "2026-12-11T08:39Z"
+  },
   {
    "src": "de-doe",
    "id": "de-doe:ocds-mnwr74-32e3b1ca-1d43-47f0-8e6d-70651cb1fb55",
@@ -999,21 +1012,6 @@
    "type": "Publicado",
    "text": "Contratar el servicio de diseño, suministro, instalación y dotación de estaciones de parqueo cubiertas para la micro movilidad (bicicletas, patinetas mecánicas y eléctricas), incluyendo mobiliario, así como la señalización, identificación y demarcación de estos espacios en la sedes Aduanilla de Paib",
    "seen": "2026-12-21T04:07Z"
-  },
-  {
-   "src": "uk-fts",
-   "id": "uk-fts:ocds-h6vhtk-07cf3a",
-   "date": "2026-12-10",
-   "title": "The People's Network E-bikes Fleet Operator",
-   "url": "https://www.find-tender.service.gov.uk/Notice/116993-2026",
-   "buyer": "South Yorkshire Mayoral Combined Authority",
-   "cc": "GBR",
-   "value": 180000.0,
-   "cur": "GBP",
-   "deadline": "2027-01-18",
-   "type": "tender",
-   "text": "The Fleet Operator shall provide mobilisation and operational fleet management services in support of The People's Network E-bike Scheme. The services shall be delivered through two phases, Mobilisation Phase South Yorkshire (Barnsley, Doncaster, Rotherham & Sheffield and Operational Phase (Sheffiel",
-   "seen": "2026-12-11T08:39Z"
   },
   {
    "src": "br-pncp",
