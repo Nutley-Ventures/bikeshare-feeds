@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-23T14:22Z",
- "since": "2026-12-02",
+ "updatedAt": "2026-12-24T14:23Z",
+ "since": "2026-12-03",
  "sources": {
   "uk-fts": {
    "ok": true,
    "found": 1,
-   "at": "2026-12-23T14:22Z",
-   "secs": 31
+   "at": "2026-12-24T14:23Z",
+   "secs": 29
   },
   "uk-cf": {
    "ok": true,
@@ -23,7 +23,7 @@
   "br-pncp": {
    "ok": false,
    "error": "URLError: <urlopen error timed out>",
-   "at": "2026-12-23T14:22Z",
+   "at": "2026-12-24T14:23Z",
    "found": 0
   },
   "co-secop": {
@@ -45,10 +45,12 @@
    "secs": 19
   },
   "es-place": {
-   "ok": false,
-   "error": "URLError: <urlopen error [Errno 110] Connection timed out>",
-   "at": "2026-12-23T14:22Z",
-   "found": 0
+   "ok": true,
+   "partial": true,
+   "note": "Slow portal: read part of it this run and carries on next run",
+   "at": "2026-12-24T14:23Z",
+   "found": 3,
+   "secs": 502
   }
  },
  "state": {
@@ -74,6 +76,48 @@
    "type": "tender",
    "text": "The Fleet Operator shall provide mobilisation and operational fleet management services in support of The People's Network E-bike Scheme. The services shall be delivered through two phases, Mobilisation Phase South Yorkshire (Barnsley, Doncaster, Rotherham & Sheffield and Operational Phase (Sheffiel",
    "seen": "2026-12-11T08:39Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20935616",
+   "date": "2026-12-23",
+   "title": "Servicio de transporte mediante camión-grúa de las estaciones de bicicletas del Servicio de Bicimad",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1rhbuV45PfcS7pcxhTeWOg%3D%3D",
+   "cc": "ESP",
+   "value": 6964416.0,
+   "cur": "EUR",
+   "buyer": "Empresa Municipal de Transportes de Madrid, S.A.",
+   "type": "tender",
+   "text": "Id licitación: 26/133/3; Órgano de Contratación: Empresa Municipal de Transportes de Madrid, S.A.; Importe: 69644.16 EUR; Estado: EV",
+   "seen": "2026-12-19T12:47Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/17987180",
+   "date": "2026-12-23",
+   "title": "Contrato de obra de carril bici desde el Barrio San Vicente hasta el núcleo (2ª fase), en Guadalcázar (Córdoba). Obra incluida en el Plan de Aldeas 2024-2027",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=i5kmHPPyyc0aF6cS8TCh%2FA%3D%3D",
+   "cc": "ESP",
+   "value": 11636276.0,
+   "cur": "EUR",
+   "buyer": "Diputado delegado de Infraestructuras, Sostenibilidad y Agricultura",
+   "type": "tender",
+   "text": "Id licitación: 686/25; Órgano de Contratación: Diputado delegado de Infraestructuras, Sostenibilidad y Agricultura; Importe: 116362.76 EUR; Estado: RES",
+   "seen": "2026-12-24T14:23Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611761",
+   "date": "2026-12-23",
+   "title": "Suministro de una estación de préstamo y bicicletas eléctricas para ampliación de Bicinrivas en el municipio de Rivas-Vaciamadrid.",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FfiUc0FJLO2cTfjQf3USOg%3D%3D",
+   "cc": "ESP",
+   "value": 165053.0,
+   "cur": "EUR",
+   "buyer": "Junta de Gobierno del Ayuntamiento de Rivas Vaciamadrid",
+   "type": "tender",
+   "text": "Id licitación: 41920/2026; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Rivas Vaciamadrid; Importe: 165053 EUR; Estado: RES",
+   "seen": "2026-12-24T14:23Z"
   },
   {
    "src": "de-doe",
@@ -724,20 +768,6 @@
    "buyer": "Consejo de Administración de la Societat Municipal d'Aparcaments i Projectes S.A.",
    "type": "tender",
    "text": "Id licitación: OS 20/2026; Órgano de Contratación: Consejo de Administración de la Societat Municipal d'Aparcaments i Projectes S.A.; Importe: 15833.42 EUR; Estado: EV",
-   "seen": "2026-12-19T12:47Z"
-  },
-  {
-   "src": "es-place",
-   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20935616",
-   "date": "2026-12-14",
-   "title": "Servicio de transporte mediante camión-grúa de las estaciones de bicicletas del Servicio de Bicimad",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1rhbuV45PfcS7pcxhTeWOg%3D%3D",
-   "cc": "ESP",
-   "value": 6964416.0,
-   "cur": "EUR",
-   "buyer": "Empresa Municipal de Transportes de Madrid, S.A.",
-   "type": "tender",
-   "text": "Id licitación: 26/133/3; Órgano de Contratación: Empresa Municipal de Transportes de Madrid, S.A.; Importe: 69644.16 EUR; Estado: EV",
    "seen": "2026-12-19T12:47Z"
   },
   {
