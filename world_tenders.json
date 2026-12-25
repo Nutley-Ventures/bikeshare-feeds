@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-24T14:23Z",
- "since": "2026-12-03",
+ "updatedAt": "2026-12-25T14:18Z",
+ "since": "2026-12-04",
  "sources": {
   "uk-fts": {
    "ok": true,
    "found": 1,
-   "at": "2026-12-24T14:23Z",
-   "secs": 29
+   "at": "2026-12-25T14:18Z",
+   "secs": 16
   },
   "uk-cf": {
    "ok": true,
@@ -22,8 +22,8 @@
   },
   "br-pncp": {
    "ok": false,
-   "error": "URLError: <urlopen error timed out>",
-   "at": "2026-12-24T14:23Z",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "at": "2026-12-25T14:18Z",
    "found": 0
   },
   "co-secop": {
@@ -46,11 +46,9 @@
   },
   "es-place": {
    "ok": true,
-   "partial": true,
-   "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-24T14:23Z",
-   "found": 3,
-   "secs": 502
+   "found": 4,
+   "at": "2026-12-25T14:18Z",
+   "secs": 432
   }
  },
  "state": {
@@ -58,7 +56,7 @@
    "next_page": 688
   },
   "es-place": {
-   "done_to": "2026-12-14"
+   "done_to": "2026-12-24"
   }
  },
  "notices": [
@@ -207,6 +205,20 @@
    "type": "tender",
    "text": "Die Wirtschaftseinheit WE 131286 befindet sich im Besitz der Bundesanstalt für Immobilienaufgaben (BImA) und besteht aus einem Mehrfamilienhaus mit 17 WE, KG-4 OG, Roonstr. 15 56068 Koblenz, Flurstück-Nr. 1351/12 und 1352, Gebäudebaujahr 1958, Wände gemauert, Dachkonstuktion Satteldach L-förmiger re",
    "seen": "2026-12-23T11:30Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20806499",
+   "date": "2026-12-22",
+   "title": "Suministro, instalación, integración y puesta en marcha de un paso de peatones inteligente con contaje de peatones por visión artificial, preferencia semafórica y aforamiento (conteo y clasificación en vehículos, incluidas bicicletas) en la Avenida de los Almendros a la altura del Parque Lineal en R",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=BXPIa%2BjdDXg36J9Lctlsuw%3D%3D",
+   "cc": "ESP",
+   "value": 5524994.0,
+   "cur": "EUR",
+   "buyer": "Junta de Gobierno del Ayuntamiento de Rivas Vaciamadrid",
+   "type": "tender",
+   "text": "Id licitación: 51875/2026; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Rivas Vaciamadrid; Importe: 55249.94 EUR; Estado: EV",
+   "seen": "2026-12-25T14:18Z"
   },
   {
    "src": "es-place",
