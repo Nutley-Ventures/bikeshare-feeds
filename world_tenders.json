@@ -1,54 +1,54 @@
 {
- "updatedAt": "2026-12-27T13:59Z",
- "since": "2026-12-06",
+ "updatedAt": "2026-12-28T11:34Z",
+ "since": "2026-12-07",
  "sources": {
   "uk-fts": {
    "ok": true,
    "found": 0,
-   "at": "2026-12-27T13:59Z",
+   "at": "2026-12-28T11:34Z",
    "secs": 1
   },
   "uk-cf": {
    "ok": true,
    "found": 1,
-   "at": "2026-12-23T11:30Z",
-   "secs": 30
+   "at": "2026-12-28T11:34Z",
+   "secs": 29
   },
   "ca-seao": {
    "ok": true,
-   "found": 3,
-   "at": "2026-12-23T11:30Z",
-   "secs": 9
+   "found": 2,
+   "at": "2026-12-28T11:34Z",
+   "secs": 8
   },
   "br-pncp": {
    "ok": false,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "at": "2026-12-27T13:59Z",
+   "at": "2026-12-28T11:34Z",
    "found": 0
   },
   "co-secop": {
    "ok": true,
-   "found": 4,
-   "at": "2026-12-23T11:30Z",
+   "found": 5,
+   "at": "2026-12-28T11:34Z",
    "secs": 9
   },
   "fr-boamp": {
    "ok": true,
-   "found": 11,
-   "at": "2026-12-23T11:30Z",
-   "secs": 17
+   "found": 10,
+   "at": "2026-12-28T11:34Z",
+   "secs": 15
   },
   "de-doe": {
    "ok": true,
-   "found": 32,
-   "at": "2026-12-23T11:30Z",
-   "secs": 19
+   "found": 28,
+   "at": "2026-12-28T11:34Z",
+   "secs": 17
   },
   "es-place": {
    "ok": true,
    "found": 0,
-   "at": "2026-12-27T13:59Z",
-   "secs": 67
+   "at": "2026-12-28T11:34Z",
+   "secs": 184
   }
  },
  "state": {
@@ -56,10 +56,174 @@
    "next_page": 688
   },
   "es-place": {
-   "done_to": "2026-12-26"
+   "done_to": "2026-12-27"
   }
  },
  "notices": [
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-64d7998f-5c14-46e7-8017-9419d8fcf4c8",
+   "date": "2026-12-25",
+   "title": "Leasing von Fahrrädern und E-Bikes, Rahmenvereinbarung",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=4befddfa-66ef-422d-9bbf-163258f245b0",
+   "buyer": "Bw Bekleidungsmanagement GmbH",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Rahmenvereinbarung über das Leasing von Fahrrädern und E-Bikes in einem Zeitraum von 36 Monaten mit einmaliger Verlängerungsoption von 12 Monaten. Die auf der Rahmenvereinbarung beruhenden Einzelleasingverträge haben jeweils eine feste Laufzeit von 36 Monaten.",
+   "seen": "2026-12-28T11:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-82e86d71-f1ea-408a-a3d8-7635613ca6fa",
+   "date": "2026-12-24",
+   "title": "Rahmenvertrag Fahrradleasing für Mitarbeitende der Kreisverwaltung Recklinghausen",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=0efa3191-a62f-4c36-aad0-58038a976f75",
+   "buyer": "Kreis Recklinghausen, Der Landrat",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Der Kreis Recklinghausen beabsichtigt, den hierzu berechtigten tariflich Beschäftigten sowie ihren hierzu berechtigten Beamtinnen und Beamten die Möglichkeit des Fahrradleasings im Wege der Entgelt- bzw. Besoldungsumwandlung anzubieten. Ziel der Leistung ist es, den berechtigten Beschäftigten eine r",
+   "seen": "2026-12-16T11:33Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-e4133af7-0507-4131-977a-a93e2cc021fd",
+   "date": "2026-12-24",
+   "title": "Fahrradleasing für Mitarbeitende",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=a680e612-b68c-464a-894d-550c17df648c",
+   "buyer": "Universitätsklinikum Hamburg-Eppendorf",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Fahrradleasing für Mitarbeitende",
+   "seen": "2026-12-16T11:33Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-9a31478f-2487-4520-a591-674145db41e8",
+   "date": "2026-12-24",
+   "title": "Rahmenvereinbarung Dienstradleasing",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=c31b648f-006b-48af-8b63-5d199875fe86",
+   "buyer": "Medizinischer Dienst Sachsen-Anhalt KdöR",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Der Medizinische Dienst Sachsen-Anhalt ist ein unabhängiger Gutachterdienst. Im gesetzlichen Auftrag unterstützt und berät er die gesetzlichen Kranken- und Pflegekassen in sozialmedizinischen und pflegerischen Fragen. Der Medizinische Dienst Sachsen-Anhalt ist eine Körperschaft des öffentlichen Rec",
+   "seen": "2026-11-30T04:34Z"
+  },
+  {
+   "src": "fr-boamp",
+   "id": "fr-boamp:26-124334",
+   "date": "2026-12-24",
+   "title": "Fourniture de vélos avec ou sans assistance électrique et de trottinettes électriques",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124334",
+   "buyer": "Ville de Paris - DFA- SDA",
+   "cc": "FRA",
+   "type": "tender",
+   "place": "75, 92, 93, 94",
+   "seen": "2026-12-28T11:34Z"
+  },
+  {
+   "src": "fr-boamp",
+   "id": "fr-boamp:26-124542",
+   "date": "2026-12-24",
+   "title": "M-2026-02 - Valorisation de l'entrée Est de l'itinéraire Coeur de France à vélo-canal de Berry- Marseilles-lès-Aubigny",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124542",
+   "buyer": "Syndicat du Canal de Berry (18)",
+   "cc": "FRA",
+   "deadline": "2027-01-25",
+   "type": "tender",
+   "place": "18",
+   "seen": "2026-12-28T11:34Z"
+  },
+  {
+   "src": "fr-boamp",
+   "id": "fr-boamp:26-124367",
+   "date": "2026-12-24",
+   "title": "Travaux de voirie des liaisons cyclables dans le cadre du « PLAN VELO 2027 - 2032 » pour la période 2027-2031",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124367",
+   "buyer": "Agglomération Région Compiègne",
+   "cc": "FRA",
+   "deadline": "2027-01-28",
+   "type": "tender",
+   "place": "60",
+   "seen": "2026-12-28T11:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-799234ca-1e99-40e0-9bdd-4989a70d332d",
+   "date": "2026-12-24",
+   "title": "Neugestaltung der Dockkoogspitze in Husum, 2. BA in 3 Abschnitten (Wegebau und Pflasterflächen, Landschaftsbau und Spielplatzflächen sowie Neubau Wasserleitungen)",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=caa1be83-9479-4ce3-9726-1958565125ee",
+   "buyer": "Stadt Husum",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Die Badestelle an der Husumer Dockkoogspitze soll im Zuge der Maßnahme \"Neugestaltung der Dockkoogspitze\" aufgewertet und um zeitgemäße Nutzungen und Funktionen erweitert werden. Die bauliche Umsetzung der Gesamtmaßnahme ist in mehrere Bauabschnitte unterteilt. In dem 1. Bauabschnitt (Baujahr 2026)",
+   "seen": "2026-12-28T11:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-01a29d0c-ff17-4d10-9248-de3dda119a2f",
+   "date": "2026-12-24",
+   "title": "Fahrradleasing für die Beschäftigten der Klinikum Chemnitz gGmbH",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=01a29d13-c652-4771-9b4c-f6c11f73497c",
+   "buyer": "Klinikum Chemnitz gGmbH, c/o Klinikum Chemnitz Logistik- u. Wirtschaftsgesellschaft mbH",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Fahrradleasing für die Beschäftigten der Klinikum Chemnitz gGmbH",
+   "seen": "2026-12-28T11:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-6911e301-7495-415c-ad08-8c44d656ae29",
+   "date": "2026-12-24",
+   "title": "Planungsleistung Technische Gebäudeausrüstung für die Anlagengruppen 1-3, 4- 5 und 8 gemäß § 53 - 56 HOAI für die Sanierung und Instandsetzung von Wohngebäuden - Zeppelinstraße 7-10 in 14471 Potsdam",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=6ea9604f-4528-4f25-81b7-d6604497cbda",
+   "buyer": "ProPotsdam GmbH",
+   "cc": "DEU",
+   "type": "award",
+   "text": "Die Zeppelinstraße 7-10 befindet sich im Stadtteil Potsdam West. Bei dem Objekt Zeppelinstraße 7-10 handelt es sich um Wohngebäude in WBS 70 Plattenbauweise aus dem Jahr 1989. Die gesamte Wohnanlage besteht aus zwei 5-geschossigen Blöcken, einem Block mit zwei Aufgängen und 20 Wohnungen und einem Bl",
+   "seen": "2026-12-28T11:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-265fe358-17b7-467e-b1c0-ab1dabb8b232",
+   "date": "2026-12-24",
+   "title": "Leasing - WIRO Wohnen in Rostock Wohnungsgesellschaft mbH, Rahmenvertrag - Leasing von Dienstfahrrädern für die Mitarbeiter",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=7a68d621-08df-49cf-b101-89231755a46b",
+   "buyer": "WIRO Wohnen in Rostock Wohnungsgesellschaft mbH",
+   "cc": "DEU",
+   "value": 1040864.4,
+   "cur": "EUR",
+   "type": "award",
+   "text": "Rahmenvertrag - Leasing von Dienstfahrrädern für die Mitarbeiter",
+   "seen": "2026-12-28T11:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-69df2f60-fae7-436d-a2b7-6d44184382ba",
+   "date": "2026-12-24",
+   "title": "Velo Wave - LSA-Ertüchtigung IV",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=bb360169-faa3-455b-85c6-93ed7c1ea8c9",
+   "buyer": "Stadt Münster - Zentrale Rechtsdienstleistungen und Vergabemanagement",
+   "cc": "DEU",
+   "value": 171414.0,
+   "cur": "EUR",
+   "type": "award",
+   "text": "Entwicklungs- und Lieferleistungen zur Erweiterung Bestandssystems der Verkehrsinfrastruktur (LSA 16270, LSA 03050, Th. Kamera für LSA 03050)",
+   "seen": "2026-12-28T11:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-21b533bc-aa19-430e-a1bf-becfd2a1f018",
+   "date": "2026-12-24",
+   "title": "Velo Wave - LSA-Ertüchtigung V",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=c3a5900d-c67e-4011-bd5d-2a47b09b9607",
+   "buyer": "Stadt Münster - Zentrale Rechtsdienstleistungen und Vergabemanagement",
+   "cc": "DEU",
+   "value": 125960.0,
+   "cur": "EUR",
+   "type": "award",
+   "text": "Entwicklungs- und Lieferleistungen zur Erweiterung Bestandssystems der Verkehrsinfrastruktur (LSA 16260, LSA 01123)",
+   "seen": "2026-12-28T11:34Z"
+  },
   {
    "src": "uk-fts",
    "id": "uk-fts:ocds-h6vhtk-07cf3a",
@@ -116,6 +280,140 @@
    "type": "tender",
    "text": "Id licitación: 41920/2026; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Rivas Vaciamadrid; Importe: 165053 EUR; Estado: RES",
    "seen": "2026-12-24T14:23Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-05b0ddfd-bf71-49a3-802a-479a44e28ec1",
+   "date": "2026-12-23",
+   "title": "Rahmenvertag 1 - Errichtung von Fahrradabstellanlagen - Lieferleistung/Metallbau",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=580c6707-6a52-41df-b95c-2913f92d747c",
+   "buyer": "Kreis Minden-Lübbecke",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Rahmenvertag 1 - Errichtung von Fahrradabstellanlagen an Gebäuden und auf Liegenschaften des Kreises Minden-Lübbecke - Lieferleistung/Metallbau",
+   "seen": "2026-11-23T04:21Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-52aa3dd4-5b23-45eb-b0f0-af1c51048a39",
+   "date": "2026-12-23",
+   "title": "Werra-Meißner-Kreis_Fahrradleasing (Rahmenvereinbarung)",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=1747acc9-eff8-4844-b681-339e20c2392f",
+   "buyer": "Werra-Meißner-Kreis, Der Kreisausschuss",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Fahrradleasing (Rahmenvereinbarung)",
+   "seen": "2026-12-07T04:33Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-837717e8-2b63-4088-8edc-360e2e87e4fc",
+   "date": "2026-12-23",
+   "title": "Jobrad-Fahrradleasing II",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=5a5e475b-614e-45fd-911f-6bf7984c67f7",
+   "buyer": "Stadt Pforzheim - Zentrale Vergabestelle",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Leasing von Fahrrädern und Überlassung an die Beschäftigten der Stadt Pforzheim im Rahmen einer Entgeltumwandlung",
+   "seen": "2026-12-02T11:13Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-033d5c98-01bf-4042-bece-c99e4149852e",
+   "date": "2026-12-23",
+   "title": "Rahmenvereinbarung Fahrradleasing für die Mitarbeitenden des Landkreises Stade",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=e6ccda75-e817-4a43-b275-24f05a4d30d0",
+   "buyer": "Landkreis Stade",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Rahmenvereinbarung Fahrradleasing für die Mitarbeitenden des Landkreises Stade",
+   "seen": "2026-11-23T04:21Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-2bf57c0e-079a-48df-b54d-305ad2673f00",
+   "date": "2026-12-23",
+   "title": "601 Fahrradschrott",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=a00ed163-effa-4b0b-85ad-6281af146cfc",
+   "buyer": "Stadt Frankfurt am Main, Amt für Straßenbau und Erschließung",
+   "cc": "DEU",
+   "value": 84033.61,
+   "cur": "EUR",
+   "type": "tender",
+   "text": "Fahrradschrottentsorgung",
+   "seen": "2026-12-28T11:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-053f68b6-ef6b-472d-807d-010a21b58bc0",
+   "date": "2026-12-23",
+   "title": "Beschaffung von Planungs- und Generalunternehmerleistungen - alle Gewerke - für das Bauvorhaben Briesmannstraße in Cottbus - 3. BA",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=91465032-768a-4605-8f32-5ced381f015d",
+   "buyer": "Gebäudewirtschaft Cottbus GmbH",
+   "cc": "DEU",
+   "type": "tender",
+   "text": "Der AG plant im Rahmen einer GU-Vergabe die Errichtung eines Wohnhauses, als dritten von für dieZukunft geplanten drei Bauabschnitten auf dem aktuell freien Grundstück zwischen Ostrower Straße, Briesmannstraße und Franz-Mehring-Straße in Cottbus. Dieser Bauabschnitt wurde mit diversen Besonderheite",
+   "seen": "2026-12-28T11:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-07054147-4ed8-411e-a2b4-f36933ee9688",
+   "date": "2026-12-23",
+   "title": "Rahmenvertrag Fahrradleasing",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=0a87d89c-5981-4c8e-8ecd-4643d2ebaec0",
+   "buyer": "Stadtverwaltung Schmalkalden",
+   "cc": "DEU",
+   "type": "award",
+   "text": "Gegenstand der Rahmenvereinbarung ist die Bereitstellung von Fahrrädern im Wege des Leasings gemäß TV-Fahrradleasing zum Zwecke der Überlassung an die Beschäftigten der Stadtverwaltung Schmalkalden zur dienstlichen und privaten Nutzung.",
+   "seen": "2026-12-28T11:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-bd465eb9-adf1-4651-aa70-503999c8f847",
+   "date": "2026-12-23",
+   "title": "Tragwerksplanung Parkhaus am Lodererplatz",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=f672f94b-4dce-444e-8c88-fed1b78ae77d",
+   "buyer": "Große Kreisstadt Erding",
+   "cc": "DEU",
+   "type": "award",
+   "text": "Die Große Kreisstadt Erding beabsichtigt den Neubau eines Parkhauses, in dem auf dem Dach Gewerbeflächen und im EG zusätzliche Flächen eingelagert werden sollen. Der Standort an der Lebzelterstraße weist eine überbaute Fläche im Bereich von über 3.000m² auf 3 bis 5 Geschossen auf. Die Baufläche befi",
+   "seen": "2026-12-28T11:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-e3f20c39-c026-4354-b2f8-cfe20c71b810",
+   "date": "2026-12-23",
+   "title": "Elektroanlagenplanung Parkhaus am Lodererplatz",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=f9a2dd43-331f-41a6-8201-ae93c9ae1452",
+   "buyer": "Große Kreisstadt Erding",
+   "cc": "DEU",
+   "type": "award",
+   "text": "Die Große Kreisstadt Erding beabsichtigt den Neubau eines Parkhauses, in dem auf dem Dach Gewerbeflächen und im EG zusätzliche Flächen eingelagert werden sollen. Der Standort an der Lebzelterstraße weist eine überbaute Fläche im Bereich von über 3.000m² auf 3 bis 5 Geschossen auf. Die Baufläche befi",
+   "seen": "2026-12-28T11:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-15b51aaf-d404-4d21-bb41-f3c822573cba",
+   "date": "2026-12-23",
+   "title": "Objektplanung und Teilleistungen Verkehrsanlagenplanung Parkhaus am Lodererplatz",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=a5536c39-00a4-462e-bd98-0c84627d2056",
+   "buyer": "Große Kreisstadt Erding",
+   "cc": "DEU",
+   "type": "award",
+   "text": "Die Große Kreisstadt Erding beabsichtigt den Neubau eines Parkhauses, in dem auf dem Dach Gewerbeflächen und im EG zusätzliche Flächen eingelagert werden sollen. Der Standort an der Lebzelterstraße weist eine überbaute Fläche im Bereich von über 3.000m² auf 3 bis 5 Geschossen auf. Die Baufläche befi",
+   "seen": "2026-12-28T11:34Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-21e84a5a-c7a2-4739-9b11-98c491189a32",
+   "date": "2026-12-23",
+   "title": "Landschaftsbauarbeiten",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=963b9ad7-a004-41d1-9a6a-7f8524b1e823",
+   "buyer": "Landratsamt Eichstätt",
+   "cc": "DEU",
+   "type": "award",
+   "text": "Erweiterung des Gymnasiums Gaimersheim auf ein fünfzügiges G9-Gymnasium inkl. der Fachräume, sowie die Errichtung einer Einfachsporthalle. -ca. 2.000 m2 Betonplatten aus Bestand ausbauen -ca. 400 m2 Betonplatten aus Bestand ausbauen in Innenhoflage -ca. 160 lfm Betonfertigteile (Sitzelemente) aus",
+   "seen": "2026-12-28T11:34Z"
   },
   {
    "src": "de-doe",
@@ -273,6 +571,21 @@
    "type": "tender",
    "text": "Id licitación: 728/2026; Órgano de Contratación: Junta de Gobierno del Ayuntamiento de Ceutí; Importe: 58179.19 EUR; Estado: PUB",
    "seen": "2026-12-23T11:30Z"
+  },
+  {
+   "src": "co-secop",
+   "id": "co-secop:CO1.REQ.11540941",
+   "date": "2026-12-21",
+   "title": "2026000104",
+   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11393255",
+   "buyer": "EMPRESA DE ACUEDUCTO, ALCANTARILLADO Y ASEO DE FUNZA EMAAF E.S.P",
+   "cc": "COL",
+   "place": "Funza, Cundinamarca",
+   "value": 87545250.0,
+   "cur": "COP",
+   "type": "Publicado",
+   "text": "PRESTACIÓN DEL SERVICIO DE MANTENIMIENTO MECÁNICO PREVENTIVO Y CORRECTIVO PARA VEHÍCULOS, COMPACTADORES, RETROEXCAVADORA, MOTOCICLETAS, BICICLETAS Y BICICLOS DE LA EMAAF E.S.P., QUE INCLUYEN EL SUMINISTRO DE REPUESTOS, LUBRICANTES, GRASAS, REFRIGERANTES Y DEMÁS INSUMOS ASOCIADOS.",
+   "seen": "2026-12-28T11:34Z"
   },
   {
    "src": "de-doe",
@@ -534,18 +847,6 @@
    "type": "tender",
    "text": "Gewerk 0 - Baustelleneinrichtung und Verkehrssicherung Gewerk 1 - Erneuerung / Neubau Regenwasserkanalisation Gewerk 2 - Erneuerung / Dimensionserweiterung Trinkwasserleitungen Gewerk 3 - Straßenbau \"Am Anger\" / Restflächen \"Bergstraße\" Gewerk 4 - Ausweisung und Errichtung Fahrradstraße \"Bergstraße/",
    "seen": "2026-12-09T12:21Z"
-  },
-  {
-   "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-05b0ddfd-bf71-49a3-802a-479a44e28ec1",
-   "date": "2026-12-17",
-   "title": "Rahmenvertag 1 - Errichtung von Fahrradabstellanlagen - Lieferleistung/Metallbau",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=3a2eb67d-7423-4553-a1b4-94c3e3807fc2",
-   "buyer": "Kreis Minden-Lübbecke",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Rahmenvertag 1 - Errichtung von Fahrradabstellanlagen an Gebäuden und auf Liegenschaften des Kreises Minden-Lübbecke - Lieferleistung/Metallbau",
-   "seen": "2026-11-23T04:21Z"
   },
   {
    "src": "de-doe",
@@ -831,18 +1132,6 @@
    "cc": "DEU",
    "type": "tender",
    "text": "Mitarbeiterfahrradleasing im Wege der Entgeltumwandlung",
-   "seen": "2026-12-16T11:33Z"
-  },
-  {
-   "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-82e86d71-f1ea-408a-a3d8-7635613ca6fa",
-   "date": "2026-12-13",
-   "title": "Rahmenvertrag Fahrradleasing für Mitarbeitende der Kreisverwaltung Recklinghausen",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=bde58d01-86c2-415b-ac28-08026ce8bc4a",
-   "buyer": "Kreis Recklinghausen, Der Landrat",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Der Kreis Recklinghausen beabsichtigt, den hierzu berechtigten tariflich Beschäftigten sowie ihren hierzu berechtigten Beamtinnen und Beamten die Möglichkeit des Fahrradleasings im Wege der Entgelt- bzw. Besoldungsumwandlung anzubieten. Ziel der Leistung ist es, den berechtigten Beschäftigten eine r",
    "seen": "2026-12-16T11:33Z"
   },
   {
@@ -1280,18 +1569,6 @@
   },
   {
    "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-e4133af7-0507-4131-977a-a93e2cc021fd",
-   "date": "2026-12-09",
-   "title": "Fahrradleasing für Mitarbeitende",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=fd39bc9f-1b12-4872-9cc6-5eda8871e247",
-   "buyer": "Universitätsklinikum Hamburg-Eppendorf",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Fahrradleasing für Mitarbeitende",
-   "seen": "2026-12-16T11:33Z"
-  },
-  {
-   "src": "de-doe",
    "id": "de-doe:ocds-mnwr74-96c63c62-900c-4851-b277-2a86e828c34e",
    "date": "2026-12-08",
    "title": "Cafeterianeubau Schule an der Niers - TGA-Planung (HLS)",
@@ -1655,18 +1932,6 @@
   },
   {
    "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-52aa3dd4-5b23-45eb-b0f0-af1c51048a39",
-   "date": "2026-12-02",
-   "title": "Werra-Meißner-Kreis_Fahrradleasing (Rahmenvereinbarung)",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=a1ee2b47-a04f-4a3c-89a5-33a162d72c7c",
-   "buyer": "Werra-Meißner-Kreis, Der Kreisausschuss",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Fahrradleasing (Rahmenvereinbarung)",
-   "seen": "2026-12-07T04:33Z"
-  },
-  {
-   "src": "de-doe",
    "id": "de-doe:ocds-mnwr74-2c8e624e-3b24-4dd2-a3b1-b8b58298c028",
    "date": "2026-12-02",
    "title": "V 32-26 KVV Fahrradvermietsystem",
@@ -1765,18 +2030,6 @@
    "deadline": "2026-12-16",
    "type": "tender",
    "place": "4, 84, 5, 83, 6, 13, 26",
-   "seen": "2026-12-02T11:13Z"
-  },
-  {
-   "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-837717e8-2b63-4088-8edc-360e2e87e4fc",
-   "date": "2026-12-01",
-   "title": "Jobrad-Fahrradleasing II",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=0f02b707-0da9-467f-8757-99629f4ed451",
-   "buyer": "Stadt Pforzheim - Zentrale Vergabestelle",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Leasing von Fahrrädern und Überlassung an die Beschäftigten der Stadt Pforzheim im Rahmen einer Entgeltumwandlung",
    "seen": "2026-12-02T11:13Z"
   },
   {
@@ -1904,18 +2157,6 @@
    "cc": "DEU",
    "type": "tender",
    "text": "Wartung Lastenradverleihflotte für 36 Monate",
-   "seen": "2026-11-30T04:34Z"
-  },
-  {
-   "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-9a31478f-2487-4520-a591-674145db41e8",
-   "date": "2026-11-29",
-   "title": "Rahmenvereinbarung Dienstradleasing",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=aa632eab-779d-46f1-b8c9-61148a8759b1",
-   "buyer": "Medizinischer Dienst Sachsen-Anhalt KdöR",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Der Medizinische Dienst Sachsen-Anhalt ist ein unabhängiger Gutachterdienst. Im gesetzlichen Auftrag unterstützt und berät er die gesetzlichen Kranken- und Pflegekassen in sozialmedizinischen und pflegerischen Fragen. Der Medizinische Dienst Sachsen-Anhalt ist eine Körperschaft des öffentlichen Rec",
    "seen": "2026-11-30T04:34Z"
   },
   {
@@ -2360,18 +2601,6 @@
    "cc": "DEU",
    "type": "tender",
    "text": "Gegenstand dieser Ausschreibung ist eine Dienstleistungsrahmenvereinbarung mit einem Anbieter von Fahrradleasingmodellen, die sämtliche Leistungen umfasst, die im Zusammenhang mit einem Mitarbeiter-Fahrradleasing stehen.",
-   "seen": "2026-11-23T04:21Z"
-  },
-  {
-   "src": "de-doe",
-   "id": "de-doe:ocds-mnwr74-033d5c98-01bf-4042-bece-c99e4149852e",
-   "date": "2026-11-22",
-   "title": "Rahmenvereinbarung Fahrradleasing für die Mitarbeitenden des Landkreises Stade",
-   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=15b53e8b-4df9-417a-94a6-710b227fe979",
-   "buyer": "Landkreis Stade",
-   "cc": "DEU",
-   "type": "tender",
-   "text": "Rahmenvereinbarung Fahrradleasing für die Mitarbeitenden des Landkreises Stade",
    "seen": "2026-11-23T04:21Z"
   },
   {
