@@ -94,7 +94,7 @@
   "city": "Frankfurt(Oder)",
   "date": "2026-10-19",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -254,7 +254,7 @@
   "city": "Rotterdam",
   "date": "2026-09-09",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 403: Forbidden"
  },
@@ -528,7 +528,7 @@
   "city": "Grudziądz",
   "date": "2026-06-03",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
@@ -569,7 +569,7 @@
   "city": "Grudziądz",
   "date": "2026-05-21",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
@@ -605,7 +605,7 @@
   "city": "Grudziądz",
   "date": "2026-05-18",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
@@ -763,7 +763,7 @@
   "city": "Grudziądz",
   "date": "2026-04-17",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
@@ -1017,7 +1017,7 @@
   "city": "St. Wendel",
   "date": "2026-02-11",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -1062,7 +1062,7 @@
   "city": "St. Wendel",
   "date": "2026-01-19",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -1389,7 +1389,7 @@
   "city": "Ottersberg",
   "date": "2025-07-25",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -1443,7 +1443,7 @@
   "city": "Assen",
   "date": "2025-07-10",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 403: Forbidden"
  },
@@ -1479,7 +1479,7 @@
   "city": "Ottersberg",
   "date": "2025-06-26",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -1560,7 +1560,7 @@
   "city": "Memmingen",
   "date": "2025-05-28",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -1656,7 +1656,7 @@
   "city": "Ottersberg",
   "date": "2025-04-07",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -1755,7 +1755,7 @@
   "city": "Ottersberg",
   "date": "2025-03-03",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -1845,7 +1845,7 @@
   "city": "Essen",
   "date": "2025-01-29",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -2184,7 +2184,7 @@
   "city": "Grenoble",
   "date": "2024-07-17",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "<urlopen error [Errno -5] No address associated with hostname>"
  },
@@ -2435,7 +2435,7 @@
   "city": "Bremen",
   "date": "2024-04-18",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -2453,7 +2453,7 @@
   "city": "Siena",
   "date": "2024-04-15",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "<urlopen error timed out>"
  },
@@ -2471,7 +2471,7 @@
   "city": "Ottersberg",
   "date": "2024-04-11",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -2515,7 +2515,7 @@
   "city": "Ottersberg",
   "date": "2024-03-19",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -2524,7 +2524,7 @@
   "city": "Fürstenfeldbruck",
   "date": "2024-03-15",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "URL can't contain control characters. '/aJs /EFormsBekVuUrl?z_param=287727' (found at least ' ')"
  },
@@ -2551,7 +2551,7 @@
   "city": "RENNES",
   "date": "2024-02-23",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "<urlopen error timed out>"
  },
@@ -2921,7 +2921,7 @@
   "city": "Kiel",
   "date": "2026-08-10",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -2966,7 +2966,7 @@
   "city": "Boulogne-Sur-Mer",
   "date": "2026-07-27",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.agysoft.marches-publics.info'. ("
  },
@@ -3147,7 +3147,7 @@
   "city": "Łomża",
   "date": "2026-03-03",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
@@ -3315,7 +3315,7 @@
   "city": "Bydgoszcz",
   "date": "2025-12-04",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
@@ -3324,7 +3324,7 @@
   "city": "Bydgoszcz",
   "date": "2025-11-26",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
@@ -3333,7 +3333,7 @@
   "city": "Bydgoszcz",
   "date": "2025-11-19",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
@@ -3342,7 +3342,7 @@
   "city": "Bydgoszcz",
   "date": "2025-11-07",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
@@ -3369,7 +3369,7 @@
   "city": "Bydgoszcz",
   "date": "2025-10-23",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
@@ -3378,7 +3378,7 @@
   "city": "Essen",
   "date": "2025-10-15",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 404: Not Found"
  },
@@ -3883,7 +3883,7 @@
   "city": "Bonn",
   "date": "2025-01-07",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 400: Bad Request"
  },
@@ -3928,7 +3928,7 @@
   "city": "Bydgoszcz",
   "date": "2024-12-02",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
@@ -4144,7 +4144,7 @@
   "city": "Rotterdam",
   "date": "2024-07-04",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "HTTP Error 403: Forbidden"
  },
@@ -4207,7 +4207,7 @@
   "city": "Trofa",
   "date": "2024-05-16",
   "files": [],
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "status": "error",
   "note": "<urlopen error timed out>"
  },
@@ -4491,5 +4491,46 @@
   "checked": "2026-12-21",
   "status": "manual",
   "note": "portal page with no public file links (login or search needed)"
+ },
+ "892935-2026": {
+  "doc": "https://platformazakupowa.pl/pn/mosir.kielce",
+  "city": "Kielce",
+  "date": "2026-12-22",
+  "files": [],
+  "checked": "2026-12-28",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "887416-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100215268",
+  "city": "Seini",
+  "date": "2026-12-21",
+  "files": [],
+  "checked": "2026-12-28",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "888811-2026": {
+  "doc": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100215209",
+  "city": "Beclean",
+  "date": "2026-12-21",
+  "files": [],
+  "checked": "2026-12-28",
+  "status": "manual",
+  "note": "portal page with no public file links (login or search needed)"
+ },
+ "886276-2026": {
+  "doc": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1917967",
+  "city": "Grenoble",
+  "date": "2026-12-21",
+  "files": [
+   {
+    "name": "depot-pli.pdf",
+    "url": "https://www.marches-publics.info/kiosque/depot-pli.pdf",
+    "bytes": 1768351
+   }
+  ],
+  "checked": "2026-12-28",
+  "status": "downloaded"
  }
 }
