@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-28T17:16Z",
- "since": "2026-12-07",
+ "updatedAt": "2026-12-29T15:28Z",
+ "since": "2026-12-08",
  "sources": {
   "uk-fts": {
    "ok": true,
    "found": 0,
-   "at": "2026-12-28T17:16Z",
-   "secs": 1
+   "at": "2026-12-29T15:28Z",
+   "secs": 2
   },
   "uk-cf": {
    "ok": true,
@@ -23,7 +23,7 @@
   "br-pncp": {
    "ok": false,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "at": "2026-12-28T17:16Z",
+   "at": "2026-12-29T15:28Z",
    "found": 0
   },
   "co-secop": {
@@ -46,9 +46,9 @@
   },
   "es-place": {
    "ok": true,
-   "found": 0,
-   "at": "2026-12-28T17:16Z",
-   "secs": 60
+   "found": 3,
+   "at": "2026-12-29T15:28Z",
+   "secs": 261
   }
  },
  "state": {
@@ -56,10 +56,52 @@
    "next_page": 688
   },
   "es-place": {
-   "done_to": "2026-12-27"
+   "done_to": "2026-12-28"
   }
  },
  "notices": [
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20797762",
+   "date": "2026-12-28",
+   "title": "Contratación administrativa del servicio para la organización y gestión del evento denominado \"Fiesta de la Bicicleta 2027\"",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aTWFKVrVfz5QFSeKCRun4Q%3D%3D",
+   "cc": "ESP",
+   "value": 2791402.0,
+   "cur": "EUR",
+   "buyer": "Concejalía Delegada de Deportes del Ayuntamiento de Santa Cruz de Tenerife",
+   "type": "tender",
+   "text": "Id licitación: SCT2026000269; Órgano de Contratación: Concejalía Delegada de Deportes del Ayuntamiento de Santa Cruz de Tenerife; Importe: 27914.02 EUR; Estado: ADJ",
+   "seen": "2026-11-20T07:56Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21166482",
+   "date": "2026-12-28",
+   "title": "Mejora y pavimentación de acceso a edificio multiusos municipal de Almoharín (sendero peatonal, carril bici y espacios recreativos).",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ETeMdlL3lclVYjgxA4nMUw%3D%3D",
+   "cc": "ESP",
+   "value": 10390659.0,
+   "cur": "EUR",
+   "buyer": "Alcaldia del Ayuntamiento de Almoharín",
+   "type": "tender",
+   "text": "Id licitación: 185/2026; Órgano de Contratación: Alcaldia del Ayuntamiento de Almoharín; Importe: 103906.59 EUR; Estado: PUB",
+   "seen": "2026-12-29T15:28Z"
+  },
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009132",
+   "date": "2026-12-28",
+   "title": "Obras de urbanización de acera y carril bici en la Carretera de Fuensaldaña",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CY9AxNgQsaKGCFcHcNGIlQ%3D%3D",
+   "cc": "ESP",
+   "value": 23034077.0,
+   "cur": "EUR",
+   "buyer": "Concejalía del Área de Urbanismo y Vivienda del Ayuntamiento de Valladolid",
+   "type": "tender",
+   "text": "Id licitación: 24/2026; Órgano de Contratación: Concejalía del Área de Urbanismo y Vivienda del Ayuntamiento de Valladolid; Importe: 2303407.7 EUR; Estado: PUB",
+   "seen": "2026-12-29T15:28Z"
+  },
   {
    "src": "de-doe",
    "id": "de-doe:ocds-mnwr74-64d7998f-5c14-46e7-8017-9419d8fcf4c8",
@@ -2738,20 +2780,6 @@
    "buyer": "Cambridgeshire and Peterborough Combined Authority",
    "cc": "GBR",
    "type": "award",
-   "seen": "2026-11-20T07:56Z"
-  },
-  {
-   "src": "es-place",
-   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20797762",
-   "date": "2026-11-19",
-   "title": "Contratación administrativa del servicio para la organización y gestión del evento denominado \"Fiesta de la Bicicleta 2027\"",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aTWFKVrVfz5QFSeKCRun4Q%3D%3D",
-   "cc": "ESP",
-   "value": 2791402.0,
-   "cur": "EUR",
-   "buyer": "Concejalía Delegada de Deportes del Ayuntamiento de Santa Cruz de Tenerife",
-   "type": "tender",
-   "text": "Id licitación: SCT2026000269; Órgano de Contratación: Concejalía Delegada de Deportes del Ayuntamiento de Santa Cruz de Tenerife; Importe: 27914.02 EUR; Estado: EV",
    "seen": "2026-11-20T07:56Z"
   },
   {
