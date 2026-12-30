@@ -1,56 +1,56 @@
 {
- "updatedAt": "2026-12-30T14:43Z",
+ "updatedAt": "2026-12-30T23:07Z",
  "since": "2026-12-09",
  "sources": {
   "uk-fts": {
    "ok": true,
    "found": 0,
-   "at": "2026-12-30T14:43Z",
+   "at": "2026-12-30T23:07Z",
    "secs": 5
   },
   "uk-cf": {
    "ok": true,
    "found": 1,
-   "at": "2026-12-28T11:34Z",
-   "secs": 29
+   "at": "2026-12-30T23:07Z",
+   "secs": 31
   },
   "ca-seao": {
    "ok": true,
    "found": 2,
-   "at": "2026-12-28T11:34Z",
+   "at": "2026-12-30T23:07Z",
    "secs": 8
   },
   "br-pncp": {
    "ok": false,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "at": "2026-12-30T14:43Z",
+   "at": "2026-12-30T23:07Z",
    "found": 0
   },
   "co-secop": {
    "ok": true,
    "found": 5,
-   "at": "2026-12-28T11:34Z",
-   "secs": 9
+   "at": "2026-12-30T23:07Z",
+   "secs": 8
   },
   "fr-boamp": {
    "ok": true,
    "found": 10,
-   "at": "2026-12-28T11:34Z",
-   "secs": 15
+   "at": "2026-12-30T23:07Z",
+   "secs": 13
   },
   "de-doe": {
    "ok": true,
-   "found": 28,
-   "at": "2026-12-28T11:34Z",
-   "secs": 17
+   "found": 22,
+   "at": "2026-12-30T23:07Z",
+   "secs": 16
   },
   "es-place": {
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-30T14:43Z",
-   "found": 3,
-   "secs": 436
+   "at": "2026-12-30T23:07Z",
+   "found": 4,
+   "secs": 470
   }
  },
  "state": {
@@ -62,6 +62,20 @@
   }
  },
  "notices": [
+  {
+   "src": "es-place",
+   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009132",
+   "date": "2026-12-30",
+   "title": "Obras de urbanización de acera y carril bici en la Carretera de Fuensaldaña",
+   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CY9AxNgQsaKGCFcHcNGIlQ%3D%3D",
+   "cc": "ESP",
+   "value": 23034077.0,
+   "cur": "EUR",
+   "buyer": "Concejalía del Área de Urbanismo y Vivienda del Ayuntamiento de Valladolid",
+   "type": "tender",
+   "text": "Id licitación: 24/2026; Órgano de Contratación: Concejalía del Área de Urbanismo y Vivienda del Ayuntamiento de Valladolid; Importe: 2303407.7 EUR; Estado: EV",
+   "seen": "2026-12-29T15:28Z"
+  },
   {
    "src": "es-place",
    "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21222598",
@@ -105,6 +119,30 @@
    "seen": "2026-12-30T14:43Z"
   },
   {
+   "src": "fr-boamp",
+   "id": "fr-boamp:26-125371",
+   "date": "2026-12-29",
+   "title": "Réaménagement d'un local en Maison du vélo au 4 rue de la Cloche d'Or sur la commune de Perpignan - Relance n°1 des lots n°3 et 5 issus du marché n°2025074",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125371",
+   "buyer": "Perpignan Méditerranée Métropole Communauté Urbaine",
+   "cc": "FRA",
+   "type": "tender",
+   "place": "66",
+   "seen": "2026-12-30T23:07Z"
+  },
+  {
+   "src": "de-doe",
+   "id": "de-doe:ocds-mnwr74-21398e5e-a8e2-4757-8402-b666f647f8ba",
+   "date": "2026-12-29",
+   "title": "Rahmenvertrag Fahrrad-Leasing",
+   "url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=cb1ed5a9-14a6-4b5f-92f1-7c23d6c00f20",
+   "buyer": "Bezirk Niederbayern",
+   "cc": "DEU",
+   "type": "award",
+   "text": "Rahmenvereinbarung über ein Fahrrad-Leasing für Mitarbeitende des Bezirks Niederbayern vom 01.10.2026 bis 30.06.2029",
+   "seen": "2026-12-30T23:07Z"
+  },
+  {
    "src": "es-place",
    "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20797762",
    "date": "2026-12-28",
@@ -130,20 +168,6 @@
    "buyer": "Alcaldia del Ayuntamiento de Almoharín",
    "type": "tender",
    "text": "Id licitación: 185/2026; Órgano de Contratación: Alcaldia del Ayuntamiento de Almoharín; Importe: 103906.59 EUR; Estado: PUB",
-   "seen": "2026-12-29T15:28Z"
-  },
-  {
-   "src": "es-place",
-   "id": "es-place:https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009132",
-   "date": "2026-12-28",
-   "title": "Obras de urbanización de acera y carril bici en la Carretera de Fuensaldaña",
-   "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CY9AxNgQsaKGCFcHcNGIlQ%3D%3D",
-   "cc": "ESP",
-   "value": 23034077.0,
-   "cur": "EUR",
-   "buyer": "Concejalía del Área de Urbanismo y Vivienda del Ayuntamiento de Valladolid",
-   "type": "tender",
-   "text": "Id licitación: 24/2026; Órgano de Contratación: Concejalía del Área de Urbanismo y Vivienda del Ayuntamiento de Valladolid; Importe: 2303407.7 EUR; Estado: PUB",
    "seen": "2026-12-29T15:28Z"
   },
   {
