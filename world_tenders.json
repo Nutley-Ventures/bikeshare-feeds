@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-30T23:07Z",
- "since": "2026-12-09",
+ "updatedAt": "2026-12-31T14:54Z",
+ "since": "2026-12-10",
  "sources": {
   "uk-fts": {
    "ok": true,
    "found": 0,
-   "at": "2026-12-30T23:07Z",
-   "secs": 5
+   "at": "2026-12-31T14:54Z",
+   "secs": 7
   },
   "uk-cf": {
    "ok": true,
@@ -23,7 +23,7 @@
   "br-pncp": {
    "ok": false,
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "at": "2026-12-30T23:07Z",
+   "at": "2026-12-31T14:54Z",
    "found": 0
   },
   "co-secop": {
@@ -48,9 +48,9 @@
    "ok": true,
    "partial": true,
    "note": "Slow portal: read part of it this run and carries on next run",
-   "at": "2026-12-30T23:07Z",
+   "at": "2026-12-31T14:54Z",
    "found": 4,
-   "secs": 470
+   "secs": 441
   }
  },
  "state": {
